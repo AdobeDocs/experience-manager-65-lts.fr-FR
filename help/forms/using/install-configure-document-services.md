@@ -24,10 +24,10 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 1b62d0d980c9916d03ed6a14d7e42a4923967243
+source-git-commit: c86e7e4775aa1172534730228f065db573e40e10
 workflow-type: tm+mt
-source-wordcount: '10979'
-ht-degree: 96%
+source-wordcount: '11577'
+ht-degree: 91%
 ---
 # Installer et configurer des services de document {#installing-and-configuring-document-services}
 
@@ -201,7 +201,7 @@ Si vous utilisez un système d’exploitation UNIX, installez les packages 32 b
   * ld-linux.so.2
   * libexpat.so.1
 
-* Sous Red Hat® Enterprise Linux® 9, la version 32 bits d’OpenOffice nécessite `libcrypt.so.1`, qui n’est pas installé par défaut. S’il est manquant, OpenOffice ne démarre pas avec le `soffice.bin: error while loading shared libraries: libcrypt.so.1: cannot open shared object file: No such file or directory` d’erreur et les conversions OpenOffice en PDF échouent. Installez le package `libxcrypt-compat` (32 bits) pour fournir la bibliothèque :
+* Sous Red Hat® Enterprise Linux® 9, la version 32 bits d’OpenOffice nécessite `libcrypt.so.1`, qui n’est pas installé par défaut. S’il est manquant, OpenOffice ne parvient pas à démarrer avec l’erreur `soffice.bin: error while loading shared libraries: libcrypt.so.1: cannot open shared object file: No such file or directory` et les conversions OpenOffice en PDF échouent. Installez le package `libxcrypt-compat` (32 bits) pour fournir la bibliothèque :
 
   `sudo dnf install -y libxcrypt-compat.i686`
 
@@ -219,11 +219,13 @@ Si vous prévoyez d’utiliser le service PDF Generator pour convertir des forma
 >* Adobe Acrobat, Microsoft® Word, Excel et PowerPoint sont disponibles uniquement pour Microsoft® Windows. Si vous utilisez le système d’exploitation UNIX, installez OpenOffice pour convertir les fichiers de texte enrichi et les fichiers Microsoft® Office pris en charge en documents PDF.
 >* Fermez toutes les boîtes de dialogue qui s’affichent après l’installation d’Adobe Acrobat et d’un logiciel tiers pour tous les utilisateurs configurés pour utiliser le service PDF Generator.
 >* Démarrez tous les logiciels installés au moins une fois. Fermez toutes les boîtes de dialogue pour tous les utilisateurs configurés pour utiliser le service PDF Generator.
->* [Vérifiez la date d’expiration de vos numéros de série Adobe Acrobat](https://helpx.adobe.com/fr/enterprise/kb/volume-license-expiration-check.html) et définissez une date pour mettre à jour la licence ou [migrez votre numéro de série](https://www.adobe.com/fr/devnet-docs/acrobatetk/tools/AdminGuide/licensing.html#migrating-your-serial-number) selon la date d’expiration.
+>* [Vérifiez la date d’expiration de vos numéros de série Adobe Acrobat](https://helpx.adobe.com/fr/enterprise/kb/volume-license-expiration-check.html) et définissez une date pour mettre à jour la licence ou [migrez votre numéro de série](https://www.adobe.com/devnet-docs/acrobatetk/tools/AdminGuide/licensing.html#migrating-your-serial-number) selon la date d’expiration.
 
 Après l’installation d’Acrobat, ouvrez Microsoft® Word. Sur l’onglet **Acrobat**, cliquez sur **Créer un fichier PDF** et convertissez un fichier .doc ou.docx disponible sur votre ordinateur en document PDF. Si la conversion fonctionne, AEM Forms est prêt à utiliser Acrobat avec le service PDF Generator.
 
 ### Installer Adobe Acrobat Pro DC
+
+Les procédures de cette section décrivent les licences à utilisation restreinte (FRL) pour **Adobe Acrobat Pro DC**. Pour plus d&#39;informations sur FRL, consultez le [guide de déploiement hors ligne des FRL](https://helpx.adobe.com/business/enterprise/deploy-apps-updates/manage-feature-restricted-licenses/frl-offline-deployment-guide.html).
 
 #### Prérequis
 
@@ -285,6 +287,10 @@ Ces étapes supposent que vous disposiez des privilèges d’administration néc
 
 Ces étapes doivent être effectuées avec un accès d’*administration système* à Adobe Admin Console.
 
+>[!NOTE]
+>
+>Les packages FRL s’exécutent généralement selon un cycle de renouvellement d’abonnement annuel (1 an). Lorsque la licence doit être renouvelée, créez un nouveau package FRL, supprimez la licence expirée du serveur AEM Forms, puis déployez et activez le nouveau package. Pour obtenir des instructions détaillées, voir [Licence Adobe Acrobat expirée ou désactivée sur le serveur AEM Forms](#troubleshooting).
+
 ###### Étape 1 : Se connecter à Adobe Admin Console
 
 1. Ouvrez un navigateur web et accédez à [Adobe Admin Console](https://adminconsole.adobe.com/).
@@ -389,7 +395,7 @@ Après avoir désinstallé la version précédente, vous devez télécharger et 
 
    > **Important :**
    > * Remplacez `<JSON_FILE_NAME>.json` par le nom de fichier *exact* du fichier JSON dans le package extrait.
-   > * Le nom de fichier JSON est sensible à la casse.
+   > * Le nom de fichier JSON respecte la casse.
    > * Vérifiez deux fois le nom du fichier pour détecter les fautes de frappe.
 
    **Sortie attendue :**
@@ -435,6 +441,10 @@ Ces étapes supposent que vous disposiez des privilèges d’administration néc
 
 Ces étapes doivent être effectuées avec un accès d’*administration système* à Adobe Admin Console.
 
+>[!NOTE]
+>
+>Les packages FRL s’exécutent généralement selon un cycle de renouvellement d’abonnement annuel (1 an). Lorsque la licence doit être renouvelée, créez un nouveau package FRL, supprimez la licence expirée du serveur AEM Forms, puis déployez et activez le nouveau package. Pour obtenir des instructions détaillées, voir [Licence Adobe Acrobat expirée ou désactivée sur le serveur AEM Forms](#troubleshooting).
+
 ###### Étape 1 : Se connecter à Adobe Admin Console
 
 1. Ouvrez un navigateur web et accédez à [Adobe Admin Console](https://adminconsole.adobe.com/).
@@ -539,7 +549,7 @@ Après avoir désinstallé la version précédente, vous devez télécharger et 
 
    > **Important :**
    > * Remplacez `<JSON_FILE_NAME>.json` par le nom de fichier *exact* du fichier JSON dans le package extrait.
-   > * Le nom de fichier JSON est sensible à la casse.
+   > * Le nom de fichier JSON respecte la casse.
    > * Vérifiez deux fois le nom du fichier pour détecter les fautes de frappe.
 
    **Sortie attendue :**
@@ -591,6 +601,10 @@ Ces étapes supposent que vous disposiez des privilèges d’administration néc
 
 Ces étapes doivent être effectuées avec un accès d’*administration système* à Adobe Admin Console.
 
+>[!NOTE]
+>
+>Les packages FRL s’exécutent généralement selon un cycle de renouvellement d’abonnement annuel (1 an). Lorsque la licence doit être renouvelée, créez un nouveau package FRL, supprimez la licence expirée du serveur AEM Forms, puis déployez et activez le nouveau package. Pour obtenir des instructions détaillées, voir [Licence Adobe Acrobat expirée ou désactivée sur le serveur AEM Forms](#troubleshooting).
+
 ###### Étape 1 : Se connecter à Adobe Admin Console
 
 1. Ouvrez un navigateur web et accédez à [Adobe Admin Console](https://adminconsole.adobe.com/).
@@ -695,7 +709,7 @@ Après avoir désinstallé la version précédente, vous devez télécharger et 
 
    > **Important :**
    > * Remplacez `<JSON_FILE_NAME>.json` par le nom de fichier *exact* du fichier JSON dans le package extrait.
-   > * Le nom de fichier JSON est sensible à la casse.
+   > * Le nom de fichier JSON respecte la casse.
    > * Vérifiez deux fois le nom du fichier pour détecter les fautes de frappe.
 
    **Sortie attendue :**
@@ -748,6 +762,10 @@ Ces étapes supposent que vous disposiez des privilèges d’administration néc
 
 Ces étapes doivent être effectuées avec un accès d’*administration système* à Adobe Admin Console.
 
+>[!NOTE]
+>
+>Les packages FRL s’exécutent généralement selon un cycle de renouvellement d’abonnement annuel (1 an). Lorsque la licence doit être renouvelée, créez un nouveau package FRL, supprimez la licence expirée du serveur AEM Forms, puis déployez et activez le nouveau package. Pour obtenir des instructions détaillées, voir [Licence Adobe Acrobat expirée ou désactivée sur le serveur AEM Forms](#troubleshooting).
+
 ###### Étape 1 : Se connecter à Adobe Admin Console
 
 1. Ouvrez un navigateur web et accédez à [Adobe Admin Console](https://adminconsole.adobe.com/).
@@ -852,7 +870,7 @@ Après avoir désinstallé la version précédente, vous devez télécharger et 
 
    > **Important :**
    > * Remplacez `<JSON_FILE_NAME>.json` par le nom de fichier *exact* du fichier JSON dans le package extrait.
-   > * Le nom de fichier JSON est sensible à la casse.
+   > * Le nom de fichier JSON respecte la casse.
    > * Vérifiez deux fois le nom du fichier pour détecter les fautes de frappe.
 
    **Sortie attendue :**
@@ -935,7 +953,7 @@ Définissez des variables d’environnement pour Java Development Kit 64 bits, 
 
 >[!NOTE]
 >
->* Toutes les variables d’environnement et les chemins respectifs sont sensibles à la casse.
+>* Toutes les variables d’environnement et les chemins respectifs respectent la casse.
 >* JAVA_HOME et Acrobat_PATH (Windows uniquement) sont des variables d’environnement obligatoires.
 >* La variable d’environnement OpenOffice_PATH est définie sur le dossier d’installation et non pas sur le chemin d’accès au fichier exécutable.
 >* Ne définissez pas de variables d’environnement pour des applications Microsoft® Office telles que Word, PowerPoint, Excel et Project, ni pour AutoCAD. Si ces applications sont installées sur le serveur, le service Generate PDF les démarre automatiquement.
@@ -1069,7 +1087,7 @@ Copiez la police Unicode vers l’un des répertoires suivants, en fonction de v
 
 Le module complémentaire AEM Forms est une application déployée sur AEM. Le package contient les services de documents AEM Forms et d’autres fonctionnalités AEM Forms. Pour installer le package, procédez comme suit :
 
-1. Ouvrez la [Distribution de logiciels](https://experience.adobe.com/downloads). Vous avez besoin d’un Adobe ID pour vous connecter à la Distribution de logiciels.
+1. Ouvrez la [Distribution de logiciels](https://experience.adobe.com/downloads). Vous avez besoin d’un Adobe ID pour vous connecter à Software Distribution.
 1. Sélectionnez **[!UICONTROL Adobe Experience Manager]** situé dans le menu d’en-tête.
 1. Dans la section **[!UICONTROL Filtres]** :
    1. Sélectionnez **[!UICONTROL Forms]** dans la liste déroulante **[!UICONTROL Solution]**.
@@ -1080,7 +1098,7 @@ Le module complémentaire AEM Forms est une application déployée sur AEM. Le p
 
    Vous pouvez également télécharger le package via le lien direct répertorié dans l’article [Version d’AEM Forms](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=fr).
 
-1. Une fois le package installé, vous êtes invité à redémarrer l’instance AEM. **N’arrêtez pas le serveur immédiatement.** Avant d’arrêter le serveur AEM Forms, attendez que les messages ServiceEvent REGISTERED et ServiceEvent UNREGISTERED cessent d’apparaître dans le fichier `[AEM-Installation-Directory]/crx-quickstart/logs/error`.log et que le journal soit stable.
+1. Une fois le package installé, vous êtes invité à redémarrer l’instance AEM. **N&#39;arrêtez pas immédiatement le serveur.** Avant d’arrêter le serveur AEM Forms, attendez que les messages ServiceEvent REGISTERED et ServiceEvent UNREGISTERED cessent d’apparaître dans le fichier `[AEM-Installation-Directory]/crx-quickstart/logs/error`.log et que le journal soit stable.
 
 ## Configurations post-installation {#post-installation-configurations}
 
@@ -1129,18 +1147,18 @@ Pour exécuter des conversions de documents multithread lorsqu’AEM Forms s’e
 
 >[!NOTE]
 >
-> Dans ce mode, plusieurs instances de **® Word** (doc/docx) et **Excel** (xls/xlsx) s’exécutent sous le même utilisateur et gèrent les conversions simultanément. **® PowerPoint** (ppt/pptx) ne prend pas en charge ce mode. PDF Generator ne lance qu’une seule instance PowerPoint à la fois. Les conversions multithread ne sont donc pas prises en charge pour PowerPoint.
+> Dans ce mode, plusieurs instances de **Microsoft® Word** (doc/docx) et **Excel** (xls/xlsx) s’exécutent sous le même utilisateur et gèrent les conversions simultanément. **Microsoft® PowerPoint** (ppt/pptx) ne prend pas en charge ce mode. PDF Generator ne lance qu’une seule instance PowerPoint à la fois. Les conversions multithread ne sont donc pas prises en charge pour PowerPoint.
 
 Pour activer les conversions multithread pour Word et Excel, procédez comme suit :
 
-1. Configurez un [compte utilisateur local](#configure-a-local-user-account-to-run-the-pdf-generator-service) pour PDF Generator.
+1. Configurez un [compte d’utilisateur local](#configure-a-local-user-account-to-run-the-pdf-generator-service) pour PDF Generator.
 1. Connectez-vous à l’instance de création AEM et accédez à **[!UICONTROL Adobe Experience Manager]** > **[!UICONTROL Outils]** > **[!UICONTROL Forms]** > **[!UICONTROL Configuration de PDF Generator]**. L’URL par défaut est <http://localhost:4502/libs/fd/pdfg/config/ui.html>.
 1. Dans l’onglet **[!UICONTROL Configuration générale]**, définissez les options suivantes (configurez PDFMaker pour Word et Native2PDF pour Excel) :
 
-   * **Activer le mode Utilisateur unique pour PDFMaker:** **true**
-   * **Taille du pool de processus pour un seul utilisateur PDFMaker :** à définir selon vos besoins. Cette valeur correspond au nombre maximal d’instances Word pouvant exécuter des conversions en même temps.
-   * **Activer le mode Utilisateur unique pour Native2PDF :** **true**
-   * **Native2PDF Single User Process Pool Taille :** à définir selon vos besoins. Cette valeur correspond au nombre maximal d’instances Excel qui peuvent exécuter des conversions en même temps.
+   * **Activer le mode Utilisateur unique pour PDFMaker :** **true**
+   * **Taille du pool de processus pour un seul utilisateur PDFMaker :** Définie selon les besoins. Cette valeur correspond au nombre maximal d’instances Word pouvant exécuter des conversions en même temps.
+   * **Activer Le Mode Utilisateur Unique Pour Native2PDF :** **true**
+   * **Taille du pool de processus pour un seul utilisateur Native2PDF :** Définie selon les besoins. Cette valeur correspond au nombre maximal d’instances Excel qui peuvent exécuter des conversions en même temps.
 
 1. Redémarrez le serveur AEM Forms.
 
@@ -1384,7 +1402,7 @@ Avant d’effectuer les vérifications suivantes, assurez-vous que l’[outil Sy
 
 **Microsoft® Windows**
 
-* Assurez-vous que la [version 32 bits prise en charge &#x200B;](/help/sites-deploying/technical-requirements.md) de Microsoft Office est installée et que les boîtes de dialogue d’ouverture sont annulées pour toutes les applications.
+* Assurez-vous que la [version 32 bits prise en charge ](/help/sites-deploying/technical-requirements.md) de Microsoft Office est installée et que les boîtes de dialogue d’ouverture sont annulées pour toutes les applications.
 * Assurez-vous qu’un utilisateur ou qu’une utilisatrice de PDF Generator est ajouté(e) à l’interface utilisateur de configuration du PDF.
 * Assurez-vous que l’utilisateur ou l’utilisatrice de PDF Generator est membre du groupe d’administrateurs et que le privilège [Remplacer un jeton de niveau processus](#grant-the-replace-a-process-level-token-privilege) est défini pour l’utilisateur ou l’utilisatrice.
 * Assurez-vous que l’utilisateur ou l’utilisatrice est configuré(e) dans l’interface utilisateur de PDF Generator et qu’il ou elle effectue les actions suivantes :
@@ -1403,7 +1421,7 @@ Avant d’effectuer les vérifications suivantes, assurez-vous que l’[outil Sy
 * Créez une variable d’environnement `OpenOffice_PATH` et définissez-la pour qu’elle pointe vers l’installation OpenOffice définie dans la [console](https://linuxize.com/post/how-to-set-and-list-environment-variables-in-linux/) ou le profil dt (arborescence des appareils).
 * En cas de problèmes lors de l’installation d’OpenOffice, assurez-vous que les [bibliothèques 32 bits](#extrarequirements) requises pour l’installation d’OpenOffice sont disponibles.
 
-* Sous Red Hat® Enterprise Linux® 9, la version 32 bits d’OpenOffice nécessite `libcrypt.so.1`, qui n’est pas installé par défaut. S’il est manquant, OpenOffice ne démarre pas avec le `soffice.bin: error while loading shared libraries: libcrypt.so.1: cannot open shared object file: No such file or directory` d’erreur et les conversions OpenOffice en PDF échouent. Installez le package `libxcrypt-compat` (32 bits) pour fournir la bibliothèque :
+* Sous Red Hat® Enterprise Linux® 9, la version 32 bits d’OpenOffice nécessite `libcrypt.so.1`, qui n’est pas installé par défaut. S’il est manquant, OpenOffice ne parvient pas à démarrer avec l’erreur `soffice.bin: error while loading shared libraries: libcrypt.so.1: cannot open shared object file: No such file or directory` et les conversions OpenOffice en PDF échouent. Installez le package `libxcrypt-compat` (32 bits) pour fournir la bibliothèque :
 
   `sudo dnf install -y libxcrypt-compat.i686`
 
@@ -1494,16 +1512,15 @@ Avant d’effectuer les vérifications suivantes, assurez-vous que l’[outil Sy
 
 +++Expiration de la licence d’Adobe Acrobat installé sur le serveur AEM Forms
 
-* Si vous disposez d’une licence Adobe Acrobat existante qui a expiré, [téléchargez la dernière version d’Adobe Application Manager](https://helpx.adobe.com/fr/creative-suite/kb/aam-troubleshoot-download-install.html), et migrez votre numéro de série. Avant la [migration de votre numéro de série](https://www.adobe.com/fr/devnet-docs/acrobatetk/tools/AdminGuide/licensing.html#migrating-your-serial-number).
+* Si vous disposez d’une licence Adobe Acrobat existante qui a expiré, [téléchargez la dernière version d’Adobe Application Manager](https://helpx.adobe.com/fr/creative-suite/kb/aam-troubleshoot-download-install.html), et migrez votre numéro de série. Avant la [migration de votre numéro de série](https://www.adobe.com/devnet-docs/acrobatetk/tools/AdminGuide/licensing.html#migrating-your-serial-number).
 
-  * Utilisez les commandes ci-dessous pour générer prov.xml et sérialisez à nouveau l’installation existante à l’aide du fichier prov.xml au lieu des commandes fournies dans l’article [migration de votre numéro de série](https://www.adobe.com/fr/devnet-docs/acrobatetk/tools/AdminGuide/licensing.html#migrating-your-serial-number).
+  * Utilisez les commandes ci-dessous pour générer prov.xml et sérialisez à nouveau l’installation existante à l’aide du fichier prov.xml au lieu des commandes fournies dans l’article [migration de votre numéro de série](https://www.adobe.com/devnet-docs/acrobatetk/tools/AdminGuide/licensing.html#migrating-your-serial-number).
 
         ```
         
         adobe_prtk --tool=VolumeSerialize --generate --serial=&lt;serialnum> [--leid=&lt;LEID>] [--regsuppress=ss] [--eulasuppress] [--locales=limited list of locales in xx_XX format or ALL>] [--provfile=&lt;Absolute path to prov.xml>]
         
         ```
-
     
   * Sérialisez en volume le package (resérialisez l’installation existante à l’aide du fichier prov.xml et du nouveau numéro de série) : exécutez la commande suivante à partir du dossier d’installation PRTK en tant qu’administrateur ou administratrice pour sérialiser et activer les packages déployés sur les machines client :
 
@@ -1511,14 +1528,62 @@ Avant d’effectuer les vérifications suivantes, assurez-vous que l’[outil Sy
         adobe_prtk --tool=VolumeSerialize --provfile=C:\prov.xml –stream
         
         ```
-
-    * Pour les installations à grande échelle, utilisez [Acrobat Customization Wizard](https://www.adobe.com/fr/devnet-docs/acrobatetk/tools/Wizard/index.html) pour supprimer les versions précédentes de Reader et Acrobat. Personnalisez le programme d’installation et déployez-le sur tous les ordinateurs de votre organisation.
+    
+* Pour les installations à grande échelle, utilisez [Acrobat Customization Wizard](https://www.adobe.com/devnet-docs/acrobatetk/tools/Wizard/index.html) pour supprimer les versions précédentes de Reader et Acrobat. Personnalisez le programme d’installation et déployez-le sur tous les ordinateurs de votre organisation.
 
 +++
 
 +++ Le serveur AEM Forms se trouve dans un environnement hors ligne ou sécurisé et Internet n’est pas disponible pour activer Acrobat.
 
 * Vous pouvez vous connecter dans les 7 jours suivant le premier lancement de votre produit Adobe pour terminer une activation et une inscription en ligne ou utiliser un appareil compatible avec Internet et le numéro de série de votre produit pour terminer ce processus. Pour obtenir des instructions détaillées, voir [Activation hors ligne](https://exception.licenses.adobe.com/aoes/aoes/v1/t1?locale=fr).
+
++++
+
++++ Licence Adobe Acrobat expirée ou désactivée sur le serveur AEM Forms
+
+Lorsque la licence restreinte de fonctionnalité (FRL) d’Adobe Acrobat sur le serveur AEM Forms expire ou est désactivée, PDF Generator ne peut pas utiliser Acrobat PDFMaker pour convertir des documents Microsoft® Office. La conversion revient à OpenOffice et, si OpenOffice n’est pas configuré, échoue avec les erreurs suivantes :
+
+*Message d&#39;erreur du convertisseur principal :
+ALC-PDG-010-012-PDFMaker a signalé une erreur lors de l&#39;impression du document.*
+
+*Message d&#39;erreur du convertisseur de secours :
+ALC-PDG-011-030-Submitted OpenOffice Document n’a pas pu être converti en PDF. OpenOffice n&#39;est pas installé sur ce système ou la variable d&#39;environnement OpenOffice_PATH n&#39;est pas définie sur le chemin correct.*
+
+Pour résoudre le problème, vérifiez le statut de la licence et réactivez la licence :
+
+1. Connectez-vous au serveur AEM Forms en tant qu’administrateur et ouvrez l’invite de commandes en tant qu’administrateur.
+1. Accédez au répertoire dans lequel vous avez extrait le package FRL. Par exemple, `C:\AcrobatFRL`.
+1. Exécutez la commande suivante pour vérifier le statut de la licence :
+
+   ```cmd
+   adobe-licensing-toolkit.exe -l
+   ```
+
+1. Si la licence a expiré, remplacez le package FRL. Les packages FRL s’exécutent généralement selon un cycle de renouvellement d’abonnement annuel (1 an).
+   1. Dans le [Adobe Admin Console](https://adminconsole.adobe.com/), créez et téléchargez un nouveau package FRL. Pour plus d’informations, consultez les étapes 2 à 7 de la section [Installation d’Adobe Acrobat Pro DC](#install-adobe-acrobat-pro-dc).
+   1. Exécutez la commande suivante pour supprimer la licence expirée :
+
+      ```cmd
+      adobe-licensing-toolkit.exe --precondition --uninstall --all
+      ```
+
+      >[!NOTE]
+      >
+      >Pour effacer toutes les données de licence du serveur à la place, exécutez `adobe-licensing-toolkit.exe --deactivate --all`.
+
+   1. Extrayez le nouveau package FRL dans un répertoire du serveur et accédez à ce répertoire.
+
+1. Exécutez la commande suivante pour activer la licence. Remplacez `ngl-preconditioning-data.json` par le nom exact et sensible à la casse du fichier JSON dans votre package FRL.
+
+   ```cmd
+   adobe-licensing-toolkit.exe -p -i -f ngl-preconditioning-data.json
+   ```
+
+1. Ouvrez Adobe Acrobat et installez toutes les mises à jour disponibles.
+1. Redémarrez le serveur AEM Forms pour arrêter les processus Acrobat PDFMaker en cours d’exécution.
+1. Convertissez un document Microsoft® Office en document PDF pour vérifier que PDF Generator utilise Acrobat pour la conversion.
+
+Pour plus d&#39;informations sur les packages FRL et Adobe Licensing Toolkit, consultez le [Guide de déploiement hors ligne des FRL](https://helpx.adobe.com/business/enterprise/deploy-apps-updates/manage-feature-restricted-licenses/frl-offline-deployment-guide.html).
 
 +++
 
