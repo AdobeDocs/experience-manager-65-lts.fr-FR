@@ -54,7 +54,7 @@ Ce package contient une configuration cloud qui prend en charge les versions de 
 | Microsoft® Dynamics 365 | 1710 (9.1.0.3020) | **Pris en charge** |
 | Adobe Analytics | API REST v1.4 | **Pris en charge** |
 
-**Considérations relatives à l’installation du package :**
+**Considérations relatives à l&#39;installation du package :**
 
 * Installez le package sur un serveur propre, qui ne comporte pas d’autres packages de démonstration ou d’anciennes versions de packages de démonstration.
 * Installez le package sur un serveur OSGI, exécuté en mode Création.
@@ -100,7 +100,7 @@ Cette section contient des informations sur l’installation du package de démo
 
 ### À partir de la distribution logicielle {#from-software-distribution}
 
-1. Ouvrez la [Distribution de logiciels](https://experience.adobe.com/downloads). Vous avez besoin d’un Adobe ID pour vous connecter à la Distribution de logiciels.
+1. Ouvrez la [Distribution de logiciels](https://experience.adobe.com/downloads). Vous avez besoin d’un Adobe ID pour vous connecter à Software Distribution.
 1. Sélectionnez **[!UICONTROL Adobe Experience Manager]** situé dans le menu d’en-tête.
 1. Dans la section **[!UICONTROL Filtres]** :
    1. Sélectionnez **[!UICONTROL Forms]** dans la liste déroulante **[!UICONTROL Solution]**.
@@ -137,7 +137,7 @@ Pour installer la nouvelle version du package, suivez les étapes définies dans
 
 1. Accédez à *https://&lt;serveur_aem>:&lt;port>/crx/packmgr/index.jsp*.
 1. Recherchez l’ancien fichier **we-gov-forms.pkg.all-&lt;version>.zip**.
-1. Sélectionnez l’option **Plus**.
+1. Select de l’option **Plus**.
 1. Dans la liste déroulante, sélectionnez l’option **Désinstaller**.
 
    ![Désinstaller le package WeGov](assets/uninstall_wegov_forms_package.jpg)
@@ -154,16 +154,16 @@ Cette section contient des informations détaillées et des instructions sur la 
 1. Connectez-vous en tant qu’administrateur ou administratrice pour effectuer les tâches ci-dessous.
 1. Faites défiler la page jusqu’à la fin pour charger tous les groupes d’utilisateurs ou d’utilisatrices.
 1. Recherchez **workflow**.
-1. Sélectionnez le groupe **workflow-users**, puis cliquez sur **Propriétés**.
+1. Select le groupe **workflow-users** et cliquez sur **Propriétés**.
 1. Accédez à l’onglet Membres .
-1. Dans le champ **Sélectionner un utilisateur ou un groupe**, saisissez `wegov`.
-1. Faites votre choix dans la liste déroulante **Utilisateurs Forms We.Gov**.
+1. Dans le champ **Utilisateur ou groupe Select**, saisissez `wegov`.
+1. Select dans la liste déroulante **Utilisateurs We.Gov Forms**.
 
    ![Modifier les paramètres de groupe pour les utilisateurs et utilisatrices du workflow](assets/edit_group_settings.jpg)
 
 1. Cliquez sur **Enregistrer et fermer** dans la barre de menus.
 1. Répétez les étapes 2 à 7 en recherchant **analytics**, en sélectionnant le groupe **Administrateurs Analytics** et en ajoutant le groupe **Utilisateurs We.Gov Forms** en tant que membre.
-1. Répétez les étapes 2 à 7 en recherchant **utilisateurs forms**, en sélectionnant le groupe **forms-power-users**, puis en ajoutant le groupe **Utilisateurs We.Gov Forms** en tant que membre.
+1. Répétez les étapes 2 à 7 en recherchant **utilisateurs de formulaires**, en sélectionnant le groupe **forms-power-users** et en ajoutant le groupe **Utilisateurs de Forms We.Gov** en tant que membre.
 1. Répétez les étapes 2 à 7 en recherchant **forms-users**, en sélectionnant le groupe **forms-users**, puis en ajoutant cette fois le groupe **Utilisateurs We.Gov** en tant que membre.
 
 ### Configuration du serveur d’e-mail {#email-server-configuration}
@@ -180,7 +180,7 @@ Cette section contient des informations détaillées et des instructions sur la 
    1. **Nom d’hôte du serveur SMTP** : par exemple, (smtp.gmail.com)
    1. **Port du serveur** : par exemple (465) pour gmail utilisant SSL
    1. **Utilisateur SMTP** : demo@ &lt;nom_entreprise> .com
-   1. **Adresse de l’expéditeur** : aemformsdemo@adobe.com
+   1. **Adresse De L’Expéditeur** : aemformsdemo@adobe.com
 
    ![Configurer SMTP](assets/configure_smtp.jpg)
 
@@ -205,8 +205,8 @@ Cette section contient des informations détaillées sur la configuration du pro
    1. Validité de 10 ans
    1. valeur de mot de passe de « password »
 
-1. La clé privée est le *localhostprivate.der*.
-1. Le certificat est le *localhost.crt*.
+1. La clé privée est *localhostprivate.der*.
+1. Le certificat est *localhost.crt*.
 1. Cliquez sur **Suivant**.
 1. Définissez le nom d’hôte HTTPS sur *localhost*.
 1. Définissez Port sur un port exposé par le système.
@@ -231,12 +231,12 @@ Cette section contient des détails et des instructions sur la configuration clo
    >Pour éviter tout problème de configuration, assurez-vous que l’URL utilisée pour accéder au serveur AEM correspond à l’URL configurée dans l’URI de redirection OAuth d’Adobe Sign.
    >Par exemple, *https://&lt;aemserver>:&lt;port>/mnt/overlay/adobesign/cloudservices/adobesign/properties.html*
 
-1. Sélectionnez la configuration **We.gov Adobe Sign**.
+1. Select de la configuration **We.gov Adobe Sign**.
 1. Cliquez sur **Propriétés**.
 1. Accédez à l’onglet « Paramètres ».
 1. Saisissez l’URL oAuth. Par exemple, `https://secure.na1.echosign.com/public/oauth` (à titre d’illustration uniquement).
 1. Indiquez l’ID client et le secret client configurés à partir de l’instance Adobe Sign configurée.
-1. Cliquez sur **Se connecter à Adobe Sign**.
+1. Cliquez sur **Connexion à Adobe Sign**.
 1. Une fois la connexion établie, cliquez sur **Enregistrer et fermer** pour terminer l’intégration.
 
 ### (Facultatif) Configuration cloud de MS® Dynamics {#ms-dynamics-cloud-configuration}
@@ -245,8 +245,8 @@ Cette section contient des détails et des instructions sur la configuration clo
 
 **Références :**
 
-1. [Configuration de ® Dynamics OData](/help/forms/using/ms-dynamics-odata-configuration.md)
-1. [Configuration de ® Dynamics pour AEM Forms](https://experienceleague.adobe.com/fr/docs/experience-manager-learn/forms/adaptive-forms/using-ms-dynamics-with-aem-forms#)
+1. [Configuration de Microsoft® Dynamics OData](/help/forms/using/ms-dynamics-odata-configuration.md)
+1. [Configuration de Microsoft® Dynamics pour AEM Forms](https://experienceleague.adobe.com/fr/docs/experience-manager-learn/forms/adaptive-forms/using-ms-dynamics-with-aem-forms#)
 
 #### Service cloud OData de MS® Dynamics {#ms-dynamics-odata-cloud-service}
 
@@ -277,7 +277,7 @@ Cette section contient des détails et des instructions sur la configuration clo
       1. En-tête d’authentification (**porteur d’autorisation**)
       1. Ressource, par exemple : `https://msdynamicsserver.api.crm3.dynamics.com`
 
-   1. Cliquez sur C **Se connecter à OAuth**.
+   1. Cliquez sur C **Connexion à OAuth**.
 
 1. Une fois l’authentification terminée, cliquez sur **Enregistrer et fermer** pour terminer l’intégration.
 
@@ -299,8 +299,8 @@ Les étapes détaillées dans cette section vous aident à localiser l’ID clie
    1. Veillez à conserver une copie de la clé ; vous ne pourrez pas la visualiser ultérieurement dans Azure ou AEM.
 
 1. Pour localiser l’URL de ressource/l’URL racine du service, accédez au tableau de bord de l’instance MS® Dynamics.
-1. Dans la barre de navigation supérieure, cliquez sur **Ventes** ou sur votre propre type d’instance, puis sur **Sélectionner les paramètres**.
-1. Près de l’angle inférieur droit, cliquez sur **Personnalisations** et **Ressources pour les développeurs**.
+1. Dans la barre de navigation supérieure, cliquez sur **Ventes** ou sur votre propre type d’instance, puis sur **Paramètres Select**.
+1. En bas à droite, cliquez sur **Personnalisations** et **Ressources pour les développeurs**.
 1. Recherchez l’URL racine du service. Par exemple :
 
    `https://msdynamicsserver.api.crm3.dynamics.com/api/data/v9.1/`
@@ -317,7 +317,7 @@ Une fois la configuration du cloud terminée, vous pouvez tester le modèle de d
 
    *https://&lt;aemserver>:&lt;port>/aem/forms.html/content/dam/formsanddocuments-fdm/we-gov*
 
-1. Sélectionnez le **We.gov Microsoft® Dynamics CRM FDM** et sélectionnez **Propriétés**.
+1. Select le **We.gov Microsoft® Dynamics CRM FDM** et sélectionnez **Propriétés**.
 
    ![Propriétés de Dynamics CRM FDM](assets/properties_dynamics_crm.jpg)
 
@@ -394,7 +394,7 @@ Ce package est préconfiguré pour se connecter à Adobe Analytics. Les étapes 
 
    ![We.Gov Adobe Analytics](assets/wegov_adobe_analytics.jpg)
 
-1. Sur la même page, cliquez sur « Framework Adobe Analytics We.Gov (Framework Analytics) » si vous souhaitez mettre à jour les configurations de framework (voir [&#x200B; Activer la création AEM &#x200B;](../../forms/using/forms-install-configure-gov-reference-site.md#enableauthoring) pour activer la création).
+1. Sur la même page, cliquez sur « Framework Adobe Analytics We.Gov (Framework Analytics) » si vous souhaitez mettre à jour les configurations de framework (voir [Activer la création AEM](../../forms/using/forms-install-configure-gov-reference-site.md#enableauthoring) pour activer la création).
 
 #### Localisation d’informations d’identification utilisateur Adobe Analytics {#analytics-locating-user-credentials}
 
@@ -414,7 +414,7 @@ Se connecter avec des informations d’identification d’administrateur
 1. Le nom d’utilisateur et les informations du secret partagé s’affichent sur le côté droit de la zone des autorisations.
 1. Le nom d’utilisateur contient le signe deux-points. Toutes les informations situées à gauche des deux points représentent le nom d&#39;utilisateur et celles situées à droite, le nom de la société, comme dans l&#39;exemple suivant :
 
-   *username : nom de la société*
+   *nom d&#39;utilisateur : nom de la société*
 
 #### Configuration de l’authentification des utilisateurs et utilisatrices dans Adobe Analytics {#setup-user-authentication}
 
@@ -449,7 +449,7 @@ Les administrateurs peuvent accorder aux utilisateurs des autorisations AEM Anal
 >Si vous installez le package `we-gov-forms.ui.analytics-<version>.zip`, les données AEM Forms Analytics sont disponibles hors ligne ou sans configuration Adobe Analytics Cloud. Les données AEM Sites nécessitent une configuration cloud principale.
 
 1. Accédez à *https://&lt;aemserver>:&lt;port>/sites.html/content*
-1. Sélectionnez **Site We.Gov d’** pour afficher les pages du site.
+1. Select du **site We.Gov d’AEM Forms** pour afficher les pages du site.
 1. Sélectionnez l’une des pages du site (par exemple Accueil), puis choisissez **Analytics et Recommandations**.
 
    ![Analytics et Recommandations](assets/analytics_recommendations.jpg)
@@ -458,7 +458,7 @@ Les administrateurs peuvent accorder aux utilisateurs des autorisations AEM Anal
 
    ![Analyse AEM Sites](assets/sites_analysis.jpg)
 
-1. De retour sur la page vue (accessible à l’étape 3.), vous pouvez également afficher les informations de la page vue en modifiant le paramètre d’affichage afin d’afficher les éléments dans la vue **Liste**.
+1. De retour sur la page vue (accessible à l’étape 3.), vous pouvez également afficher les informations sur les pages vues en modifiant le paramètre d’affichage pour afficher les éléments dans la vue **Liste**.
 1. Recherchez le menu déroulant « Affichage » et sélectionnez **Vue Liste**.
 
    ![Vue Liste](assets/list_view.jpg)
@@ -530,9 +530,9 @@ Assurez-vous que vous avez la possibilité de créer une intégration dans votre
 
 1. Accédez à [Adobe Developer Console](https://developer.adobe.com/console/).
 
-1. Cliquez sur **Créer une intégration**.
+1. Cliquez Sur **Créer Une Intégration**.
 
-1. Sélectionnez **Accéder à une API**.
+1. Select **Accéder à une API**.
 
 1. Assurez-vous que vous vous trouvez dans le bon groupe (liste déroulante en haut à droite).
 
@@ -554,7 +554,7 @@ Maintenant que vous avez créé une intégration, vous allez terminer l’instal
 
 1. Cliquez sur votre intégration dans Adobe I/O pour exposer les détails de connexion.
 
-1. Accédez à votre configuration IMS dans AEM (**Outils** > **Sécurité** > **IMS**).
+1. Accédez à votre configuration IMS dans AEM (**Outils** > **Sécurité** > **IMS**)
 
 1. Cliquez sur **Suivant** dans l’écran de configuration IMS.
 
@@ -562,7 +562,7 @@ Maintenant que vous avez créé une intégration, vous allez terminer l’instal
 
 1. Saisissez la clé API.
 
-1. Saisissez le secret client (cliquez sur **Exposer** dans Intégration dans Adobe I/O pour le révéler).
+1. Saisissez le secret client (cliquez sur **Exposer** sur l’intégration dans Adobe I/O pour le révéler).
 
 1. Cliquez sur l’onglet JWT dans Adobe I/O pour obtenir la payload JWT et la coller dans la payload de la configuration IMS.
 
@@ -590,7 +590,7 @@ Une fois la configuration IMS terminée, vous pouvez passer en revue la configu
 
 1. Fournissez un titre et un nom à la configuration.
 
-1. L’URL du service pour le système est définie sur `https://aemformsconversion.adobe.io/`.
+1. L&#39;URL du service pour le système est définie sur `https://aemformsconversion.adobe.io/`.
 
 1. URL du modèle */conf-gov/settings/wcm/templates/we-gov-flamingo-template*.
 
@@ -602,7 +602,7 @@ Une fois la configuration IMS terminée, vous pouvez passer en revue la configu
 
    Pour en savoir plus sur ces options, voir [Configuration du service cloud](https://experienceleague.adobe.com/fr/docs/aem-forms-automated-conversion-service/using/configure-service#configure-the-cloud-service).
 
-#### Configurer le cloud (production AFC `We.Finance`) {#configure-cloud-configuration-wefinance}
+#### Configurer le cloud (`We.Finance` AFC Production) {#configure-cloud-configuration-wefinance}
 
 Une fois la configuration IMS terminée, vous pouvez procéder à la création de la configuration cloud dans AEM.
 
@@ -620,7 +620,7 @@ Une fois la configuration IMS terminée, vous pouvez procéder à la création d
 
 1. Fournissez un titre et un nom à la configuration.
 
-1. L’URL du service pour le système est définie sur `https://aemformsconversion.adobe.io/`
+1. L&#39;URL du service pour le système est définie sur `https://aemformsconversion.adobe.io/`
 
 1. URL du modèle : */conf/we-finance/settings/wcm/templates/we-finance-adaptive-form*
 
@@ -638,7 +638,7 @@ Une fois la configuration définie, les utilisateurs peuvent la tester en charge
 
 1. Accédez au système AEM https://&lt;domain_name>:&lt;system_port>.
 
-1. Cliquez sur **&#x200B;**&#x200B;> **Forms et documents** > **AEM Forms We.gov Forms** > **AFC**.
+1. Cliquez sur **Forms** > **Forms et documents** > **AEM Forms We.gov Forms** > **AFC**.
 
 1. Sélectionnez le PDF de demande d’inscription We.Gov.
 
@@ -730,7 +730,7 @@ Les pages incluses dans ce package prennent également en charge le système de 
 
 [Système de style](../../sites-authoring/style-system.md)
 
-Voir aussi [Système de style de personnalisation des modèles](../../forms/using/forms-install-configure-gov-reference-site.md#customizetemplates) pour plus d’informations sur les styles pris en charge.
+Consultez également la section [Système de style de personnalisation des modèles](../../forms/using/forms-install-configure-gov-reference-site.md#customizetemplates) pour plus d’informations sur les styles pris en charge.
 
 ### Personnaliser les formulaires adaptatifs {#adaptive-forms-customization}
 
@@ -743,7 +743,7 @@ Vous pouvez personnaliser ces formulaires en fonction de certains cas d’utilis
 **Demande d’inscription pour les avantages santé :**
 
 * contact_id : champ masqué utilisé pour recevoir l’ID de contact MS® Dynamics lors de l’envoi.
-* Envoyer : la logique du bouton Envoyer nécessite une personnalisation pour prendre en charge les rappels. La documentation décrit la personnalisation. Cependant, vous devez écrire un script volumineux pour envoyer le formulaire et effectuer les opérations `POST` et `GET` à MS® Dynamics via le modèle de données Forms.
+* Envoyer : la logique du bouton Envoyer nécessite une personnalisation pour prendre en charge les rappels. La documentation décrit la personnalisation. Cependant, vous devez écrire un script volumineux pour envoyer le formulaire et effectuer les opérations `POST` et `GET` vers MS® Dynamics via le modèle de données Forms.
 * Panneau racine : l’événement Initialize permet d’ajouter un bouton MS® Dynamics à la boîte de réception AEM de la manière la moins intrusive possible, car tous les composants de l’interface utilisateur Granite de la boîte de réception AEM ne peuvent pas être modifiés.
 
 #### Mise en forme du formulaire adaptatif {#adaptive-form-styling}
@@ -781,7 +781,7 @@ Cette section contient des informations sur les fonctionnalités de démonstrati
 
 Pour effectuer les tests d’accessibilité, installez le plug-in Chrome qui se trouve sur `https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb?hl=en`. <!-- This URL is a 404. As such, fix and update this entire topic. We ought not to be writing about third-party software that we have no control over to avoid these 404s. Consider making this topic entirely generic and leaving it up to the user to choose their own Accessibility Testing add-on. -->
 
-Une fois installé, chargez la page à tester dans le navigateur Chrome. L’ouverture de plusieurs onglets peut affecter votre score. Par conséquent, il est préférable de n’avoir qu’un seul onglet ouvert. Une fois la page chargée, **cliquez avec le bouton droit de la souris** sur la page, puis sélectionnez l’onglet **Audits**. Ici, l’équipe de développement sélectionne le type d’audit effectué par le plug-in Accessibilité. Une fois les options sélectionnées, l’utilisateur clique sur **Générer le rapport** pour créer un document PDF. Le PDF affiche la note globale d’accessibilité et ce qui peut être utilisé pour augmenter la note globale d’accessibilité.
+Une fois installé, chargez la page à tester dans le navigateur Chrome. L’ouverture de plusieurs onglets peut affecter votre score. Par conséquent, il est préférable de n’avoir qu’un seul onglet ouvert. Une fois la page chargée, faites un **clic droit** sur la page et sélectionnez l’onglet **Audits**. Ici, l’équipe de développement sélectionne le type d’audit effectué par le plug-in Accessibilité. Une fois les options sélectionnées, l’utilisateur clique sur **Générer le rapport** pour créer un document PDF. Le PDF affiche la note globale d’accessibilité et ce qui peut être utilisé pour augmenter la note globale d’accessibilité.
 
 Une fois le rapport exécuté, les utilisateurs et utilisatrices peuvent s’attendre à voir les éléments suivants :
 
@@ -796,7 +796,7 @@ Si vous souhaitez exporter ces données, cliquez sur les trois boutons situés �
 ### Thème Ultramarine {#ultramarine-theme}
 
 Le thème Ultramarine, accessible au public et géré par Adobe, est intégré dans
-`we-gov-forms.pkg.all-<version>.zip` fichier ZIP installable. Ce package est installé à l’aide de CRX.
+Fichier ZIP installable `we-gov-forms.pkg.all-<version>.zip`. Ce package est installé à l’aide de CRX.
 
 Les utilisateurs du gestionnaire de packages peuvent accéder au thème Ultramarine dans AEM Forms en accédant à **Forms** > **Thèmes** > **Thèmes de référence** > **Accessible à Ultramarine**.
 
