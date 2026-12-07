@@ -21,9 +21,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 3c24f3a201b510aadb216accab6307a3fcefeb2b
+source-git-commit: 4567a05a92313308b8277329e8dd89e99bc96ff0
 workflow-type: tm+mt
-source-wordcount: '1531'
+source-wordcount: '1520'
 ht-degree: 10%
 ---
 # Correctifs LTS Adobe Experience Manager Forms 6.5{#aem-form-hotfix}
@@ -31,7 +31,7 @@ ht-degree: 10%
 Cet article répertorie les correctifs critiques implémentés pour résoudre les problèmes connus, améliorer la stabilité du système et améliorer les performances globales d’AEM Forms 6.5 LTS.
 
 
-Cet article s’applique à AEM Forms 6.5 LTS. Pour les déploiements d’AEM 6.5 (non-LTS), voir [Correctifs Adobe Experience Manager Forms](https://experienceleague.adobe.com/fr/docs/experience-manager-65/content/release-notes/aem-forms-hotfix).
+Cet article s’applique à AEM Forms 6.5 LTS. Pour les déploiements d’AEM 6.5 (non-LTS), voir [Correctifs Adobe Experience Manager Forms](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/release-notes/aem-forms-hotfix).
 
 >[!NOTE]
 >
@@ -54,13 +54,13 @@ Cet article s’applique à AEM Forms 6.5 LTS. Pour les déploiements d’AEM 6.
       <em>Application :</em> déploiements JEE du pack de services 3 d’AEM Forms 6.5 LTS<br>
     </td>
     <td>
+      <p><strong>AEM Forms on JEE</strong></p>
       <ul>
         <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/WebSphere/Linux/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-LINUX-WEBSPHERE.TAR.GZ">Correctif pour AEM Forms 6.5 LTS SP3 sous Linux pour le serveur WebSphere JEE</a></li>
         <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/WebSphere/Win/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-WIN-WEBSPHERE.ZIP">Correctif pour AEM Forms 6.5 LTS SP3 sous Windows pour le serveur WebSphere JEE</a></li>
         <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/JBoss/Linux/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-LINUX-JBOSS.TAR.GZ">Correctif pour AEM Forms 6.5 LTS SP3 sous Linux pour le serveur JEE JBoss</a></li>
         <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/JBoss/Win/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-WIN-JBOSS.ZIP">Correctif pour AEM Forms 6.5 LTS SP3 sous Windows pour le serveur JBoss JEE</a></li>
       </ul>
-      <p>Les conditions préalables et les instructions d’installation du correctif JEE SP3 seront ajoutées après confirmation par les ingénieurs .</p>
     </td>
     <td>
       <ul>
@@ -132,7 +132,7 @@ Cet article s’applique à AEM Forms 6.5 LTS. Pour les déploiements d’AEM 6.
     <td>
     <ul>
     <li>Windows- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?pack[...]1-hotfix-on-add-on/adobe-aemfd-win-pkg-6.1.176-RHF-002.zip">Correctif2 pour AEM Service Pack 6.5 LTS sous Windows</a></li>
-    <li>Linux- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?pack[...]correctif-sur-modulecomplémentaire/adobe-aemfd-linux-pkg-6.1.176-RHF-002.zip">Correctif2 pour AEM Service Pack 6.5 LTS sous Linux</a></li>
+    <li>Linux- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?pack[...]correctif-sur-module complémentaire/adobe-aemfd-linux-pkg-6.1.176-RHF-002.zip">Correctif2 pour AEM Service Pack 6.5 LTS sous Linux</a></li>
      <li>MacOS - <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?pack[...]1-hotfix-on-add-on/adobe-aemfd-osx-pkg-6.1.176-RHF-002.zip">Correctif2 pour AEM Service Pack 6.5 LTS sur MacOS</a></li>
     <td>
     <ul>
