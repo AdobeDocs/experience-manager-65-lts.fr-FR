@@ -57,8 +57,8 @@ Cet article s’appuie sur ces principes fondamentaux pour vous permettre de com
 Ce document est destiné à vous permettre de mieux comprendre AEM découplé dans le contexte de votre propre projet. Après l’avoir lu, vous devriez :
 
 * comprendre les principes de base des fonctionnalités découplées d’AEM  ;
-* connaître les conditions préalables requises pour utiliser les fonctionnalités AEM découplées ;
-* avoir conscience des niveaux d’intégration AEM découplé ;
+* connaître les conditions préalables requises pour utiliser les fonctionnalités découplées d’AEM ;
+* avoir conscience des niveaux d’intégration découplée d’AEM ;
 * Être en mesure de définir la portée de votre projet.
 
 ## Notions de base concernant AEM {#aem-basics}
@@ -183,7 +183,7 @@ Les rôles de chaque projet individuel varient, mais les plus importants à pren
 
 #### Administrateur {#administrator}
 
-L’administrateur est responsable de l’installation et de la configuration de base de votre système. Par exemple, l’administrateur configure votre organisation dans le système de gestion des utilisateurs d’Adobe, désigné sous le nom d’IMS (Identity Management System). L’administrateur ou administratrice est le premier utilisateur de l’organisation à recevoir une invitation d’Adobe par e-mail, une fois votre organisation créée dans l’IMS. L’administrateur ou administratrice a la possibilité de se connecter à l’IMS et d’ajouter des utilisateurs ou utilisatrices correspondant à d’autres personas.
+L’administrateur est responsable de l’installation et de la configuration de base de votre système. Par exemple, l’administrateur configure votre organisation dans le système de gestion des utilisateurs d’Adobe, désigné sous le nom du système de gestion des identités (IMS) Adobe. L’administrateur ou administratrice est le premier utilisateur de l’organisation à recevoir une invitation d’Adobe par e-mail, une fois votre organisation créée dans l’IMS. L’administrateur ou administratrice a la possibilité de se connecter à l’IMS et d’ajouter des utilisateurs ou utilisatrices correspondant à d’autres personas.
 
 Une fois les personnes configurées par l’administrateur ou l’administratrice, elles disposent des autorisations nécessaires pour accéder à toutes les ressources d’AEM et peuvent ainsi accomplir leur travail de contributeurs pour la diffusion de l’application d’expérience à l’aide d’AEM découplé.
 
@@ -217,7 +217,7 @@ La hiérarchie des dossiers peut répondre à deux préoccupations majeures conc
 * [Traduction](#translation) : AEM gère la traduction du contenu en conservant des copies du contenu dans des dossiers spécifiques pour les paramètres régionaux.
 * Organisation : les dossiers servent à définir une hiérarchie de contenu nécessaire à la prise en charge des besoins de traduction, mais aussi à gérer logiquement les fragments de contenu.
 
-AEM offre une structure de contenu flexible, car une hiérarchie peut être arbitrairement volumineuse. Toutefois, il est important de comprendre que toute modification de la structure des dossiers peut avoir des conséquences inattendues sur les requêtes existantes qui [dépendent du chemin d’accès au contenu](#developer). Une hiérarchie bien définie, établie avec clarté à l’avance, peut donc être utile pour les personnes chargées de la création de votre contenu.
+AEM offre une structure de contenu flexible, car une hiérarchie peut être arbitrairement volumineuse. Toutefois, il est important de comprendre que toute modification de la structure des dossiers peut avoir des conséquences inattendues sur les requêtes existantes qui [dépendent du chemin d’accès au contenu.](#developer) Une hiérarchie bien définie, établie avec clarté à l’avance, peut donc être utile pour les personnes chargées de la création de votre contenu.
 
 Les dossiers peuvent également être limités de manière à n’autoriser que certains types de contenu (en fonction des modèles de fragment de contenu). Il est recommandé de toujours spécifier explicitement les modèles autorisés pour tous les dossiers de la hiérarchie. Spécification du contenu autorisé pour un dossier donné :
 
@@ -294,8 +294,8 @@ Souvent, les différentes sections d’expériences ont des fréquences de mises
 Maintenant que vous avez terminé cette partie du parcours de développement découplé AEM, vous devriez pouvoir :
 
 * comprendre les principes de base des fonctionnalités découplées d’AEM  ;
-* connaître les conditions préalables requises pour utiliser les fonctionnalités AEM découplées ;
-* avoir conscience des niveaux d’intégration AEM découplé ;
+* connaître les conditions préalables requises pour utiliser les fonctionnalités découplées d’AEM ;
+* avoir conscience des niveaux d’intégration découplée d’AEM ;
 * Être en mesure de définir la portée de votre projet.
 
 Vous devriez poursuivre votre parcours avec AEM découplé en consultant le document [Accès à votre première expérience à l’aide d’AEM découplé](path-to-first-experience.md). Vous pourrez y découvrir comment configurer les outils nécessaires et commencer à réfléchir à la modélisation de vos données dans AEM.
@@ -311,7 +311,7 @@ Bien qu’il soit recommandé de passer à la partie suivante du parcours de dé
 * [Parcours de traduction AEM Headless](/help/journey-headless/translation/overview.md) – Ce parcours de documentation vous donne une compréhension globale de la technologie découplée, de la manière dont AEM diffuse du contenu découplé et comment vous pouvez le traduire.
 
 * [Tutoriels sur AEM découplé](https://experienceleague.adobe.com/docs/experience-manager-learn/getting-started-with-aem-headless/overview.html?lang=fr) – Ces tutoriels pratiques vous permettront de découvrir comment utiliser, avec AEM, les différentes options de diffusion de contenu vers des points d’entrée en mode découplé et choisir ce qui vous convient.
-* [Gestion de contenu en mode découplé à l’aide des API GraphQL](https://experienceleague.adobe.com/fr?Solution=Experience+Manager&Solution=Experience+Manager+Sites&Solution=Experience+Manager+Forms&Solution=Experience+Manager+Screens&launch=ExperienceManager-D-1-2020.1.headless#courses) : suivez ce cours pour bénéficier d’un aperçu de l’API GraphQL implémentée dans AEM. L’authentification à l’aide de l’Adobe ID est requise.
+* [Gestion de contenu en mode découplé à l’aide des API GraphQL](https://experienceleague.adobe.com/?Solution=Experience+Manager&Solution=Experience+Manager+Sites&Solution=Experience+Manager+Forms&Solution=Experience+Manager+Screens&launch=ExperienceManager-D-1-2020.1.headless#courses) : suivez ce cours pour bénéficier d’un aperçu de l’API GraphQL implémentée dans AEM. L’authentification à l’aide de l’Adobe ID est requise.
 * [AEM Guides WKND – GraphQL](https://github.com/adobe/aem-guides-wknd-graphql) – Ce projet GitHub comprend des exemples d’applications qui mettent en évidence les API GraphQL d’AEM.
 * [Concepts de création](/help/sites-authoring/author.md) – Documentation technique pour l’environnement de création d’AEM, avec notamment des détails sur la configuration auteur-publication.
 * [Publication de pages](/help/sites-authoring/publishing-pages.md) – Documentation technique pour la publication de contenu sur AEM
