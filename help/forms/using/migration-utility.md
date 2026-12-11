@@ -29,7 +29,7 @@ ht-degree: 92%
 ---
 # Migration de ressources et de documents AEM Forms{#migrate-aem-forms-assets-and-documents}
 
-L’utilitaire de migration convertit les [ressources Forms adaptatives](../../forms/using/introduction-forms-authoring.md), [configurations cloud](/help/sites-developing/extending-cloud-config.md) et [ressources Correspondence Management](/help/forms/using/cm-overview.md) du format utilisé dans les versions antérieures au format utilisé dans Adobe Experience Manager (AEM) 6.5 LTS Forms. L’exécution de l’utilitaire de migration engendre la migration des éléments suivants :
+L’utilitaire de migration convertit les [ressources du Forms adaptatif](../../forms/using/introduction-forms-authoring.md), les [configurations cloud](/help/sites-developing/extending-cloud-config.md) et les [ressources de Correspondence Management](/help/forms/using/cm-overview.md) du format utilisé dans les versions antérieures au format utilisé dans le Forms LTS Adobe Experience Manager (AEM) 6.5. L’exécution de l’utilitaire de migration engendre la migration des éléments suivants :
 
 * Composants personnalisés pour les formulaires adaptatifs
 * Formulaires adaptatifs et modèles Correspondence Management
@@ -46,7 +46,7 @@ Vous pouvez [mettre à niveau](../../forms/using/upgrade.md) vers [AEM Forms 6.5
 
 **Dans le cas d’une mise à niveau statique**
 
-Si vous avez effectué une mise à niveau [sur place](/help/sites-deploying/in-place-upgrade.md), l’instance mise à niveau dispose déjà des ressources et des documents. Toutefois, avant de pouvoir utiliser les ressources et les documents, vous devez installer le [package de compatibilité AEMFD](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=fr) (y compris le package de compatibilité Correspondence Management).
+Si vous avez effectué une [mise à niveau statique](/help/sites-deploying/in-place-upgrade.md), l’instance mise à niveau dispose déjà des ressources et des documents. Toutefois, avant de pouvoir utiliser les ressources et les documents, vous devez installer le package de compatibilité [AEMFD](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=fr) (y compris le package de compatibilité Correspondence Management).
 
 Vous devez ensuite mettre à jour les ressources et les documents en [exécutant l’utilitaire de migration](#runningmigrationutility).
 

@@ -49,7 +49,7 @@ Ce document répertorie les plateformes client et serveur prises en charge pour 
 
 #### Programme d’installation complet
 
-- **Prise en charge des mises à niveau pour les programmes d’installation complets** : les mises à niveau complètes sont prises en charge à partir d’AEM 6.5.23.0 uniquement.
+- **Prise en charge de la mise à niveau pour les programmes d’installation complets** : les mises à niveau complètes sont prises en charge à partir d’AEM 6.5.23.0 uniquement.
 
 - **Obsolescence et suppression** : la prise en charge des plateformes est mise à jour avec chaque version du programme d’installation complet. Tout logiciel indiqué comme obsolète dans la matrice des plateformes dans une version de programme d’installation complet est autorisé à être supprimé de la matrice des plateformes prises en charge dans une version ultérieure du programme d’installation complet, ceci indiquant la fin de la prise en charge du logiciel.
 
@@ -206,7 +206,7 @@ Adobe Experience Manager Forms nécessite l’exécution d’une machine virt
   </tr>
   <tr>
    <td>Microsoft® SQL Server <br /> </td>
-   <td><p>Pilote ® SQL Server JDBC 12.10.0<br /> </p> <p>sqljdbc12.10.0.jar</p> </td>
+   <td><p>Pilote Microsoft® SQL Server JDBC 12.10.0<br /> </p> <p>sqljdbc12.10.0.jar</p> </td>
    <td><p>À télécharger depuis le site web de Microsoft®.</p> </td>
   </tr>
   <tr>
@@ -291,7 +291,7 @@ Vous pouvez exécuter AEM Forms on JEE sur un ordinateur physique ou un environ
    <th><p><strong>Définitions de correctif prises en charge</strong></p> </th>
   </tr>
   <tr>
-   <td><p>® Windows® 11 64 bits</p> </td>
+   <td><p>Microsoft® Windows® 11 64 bits</p> </td>
    <td>E : Fonctionnement supposé</td>
    <td><p>Pack de services et mises à jour critiques</p> </td>
   </tr>
@@ -367,7 +367,7 @@ Tenez également compte des points suivants lors de votre choix de logiciels pou
    <td>8.5 Fix pack 2</td>
   </tr>
   <tr>
-   <td> Client ® Content Manager</td>
+   <td> Client IBM® Content Manager</td>
    <td>8.7 </td>
   </tr>
   <tr>
@@ -403,7 +403,7 @@ L’application AEM Forms prend désormais en charge Apache Cordova. Voici les v
   </tr>
 
 <tr>
-   <td>Licences ® Office 2024 Professional Plus, de vente au détail et en volume</td>
+   <td>Licences Microsoft® Office 2024 Professional Plus, de vente au détail et en volume</td>
    <td>DOC, DOCX, XLS, XLSX, PPT, PPTX, RTF et TXT</td>
   </tr>
   <tr>
@@ -422,13 +422,13 @@ L’application AEM Forms prend désormais en charge Apache Cordova. Voici les v
 >- PDF Generator ne prend en charge que les versions allemande, anglaise, française et japonaise des systèmes d’exploitation et des applications pris en charge.
 >- PDF Generator nécessite Adobe Acrobat Pro DC 32 bits et Microsoft® Office Professional Plus pour effectuer la conversion.
 >- L’installation de Microsoft® Office Professional Plus peut utiliser des licences en volume Retail ou MAK/KMS/AD.
->- Si une installation ® Office est désactivée ou n&#39;obtient pas de licence pour une raison quelconque, par exemple une installation sous licence en volume qui ne peut pas localiser un hôte KMS au cours d&#39;une période spécifiée, les conversions peuvent échouer jusqu&#39;à ce que l&#39;installation soit à nouveau sous licence et réactivée.
+>- Si une installation Microsoft® Office est désactivée ou n&#39;obtient pas de licence pour une raison quelconque, par exemple une installation sous licence en volume qui ne peut pas localiser un hôte KMS au cours d&#39;une période spécifiée, les conversions peuvent échouer jusqu&#39;à ce que l&#39;installation soit à nouveau sous licence et réactivée.
 >- PDF Generator ne prend pas en charge Microsoft® Office 365.
 >- Les conversions PDF Generator pour OpenOffice sont prises en charge sous Windows et Linux®.
->- Sous Red Hat® Enterprise Linux® 9, la version 32 bits d’OpenOffice nécessite `libcrypt.so.1`, qui n’est pas installé par défaut. S’il est manquant, OpenOffice ne démarre pas avec le `soffice.bin: error while loading shared libraries: libcrypt.so.1: cannot open shared object file: No such file or directory` d’erreur et les conversions OpenOffice en PDF échouent. Installez le package `libxcrypt-compat` (32 bits) pour fournir la bibliothèque : `sudo dnf install -y libxcrypt-compat.i686`.
+>- Sous Red Hat® Enterprise Linux® 9, la version 32 bits d’OpenOffice nécessite `libcrypt.so.1`, qui n’est pas installé par défaut. S’il est manquant, OpenOffice ne parvient pas à démarrer avec l’erreur `soffice.bin: error while loading shared libraries: libcrypt.so.1: cannot open shared object file: No such file or directory` et les conversions OpenOffice en PDF échouent. Installez le package `libxcrypt-compat` (32 bits) pour fournir la bibliothèque : `sudo dnf install -y libxcrypt-compat.i686`.
 >- Les fonctionnalités OCR PDF, Optimize PDF et Export PDF sont uniquement prises en charge sous Windows.
 >- PDF Generator ne prend pas en charge Microsoft® Windows 11.
->- La prise en charge de ® Office 2021 Professional Plus est obsolète.
+>- La prise en charge de Microsoft® Office 2021 Professional Plus est obsolète.
 <!--
 Removed lines: >- PDF Generator fails to convert files using Microsoft&reg; Visio 2019. You can continue to use Microsoft&reg; Visio 2016 to convert .VSD and .VSDX files.
 >- PDF Generator fails to convert files using Microsoft&reg; Project 2019. You can continue to use Microsoft&reg; Project 2016 to convert .MPP files.
@@ -478,7 +478,7 @@ Les sous-systèmes suivants d’AEM Forms ne sont pas conformes à la section [
 
 >[!NOTE]
 >
->Pour plus d’informations sur la configuration requise, consultez [&#x200B; Configuration requise pour le déploiement sur serveur unique d’AEM Forms on JEE](https://helpx.adobe.com/content/dam/help/en/experience-manager/65LTS/forms/prepare-install-single-server.pdf)
+>Pour connaître les autres exigences, consultez [Configuration requise pour le déploiement sur serveur unique d’AEM Forms on JEE](https://helpx.adobe.com/content/dam/help/en/experience-manager/65LTS/forms/prepare-install-single-server.pdf)
 
 ### Adobe Acrobat et Adobe Reader {#adobe-acrobat-and-adobe-reader}
 
@@ -515,7 +515,7 @@ Les sous-systèmes suivants d’AEM Forms ne sont pas conformes à la section [
    <td>Service Packs et mises à jour critiques</td>
   </tr>
   <tr>
-   <td><p>® Windows® 11 (Enterprise, Pro, Basic)</p> <p>Version 64 bits</p> <p> </p> </td>
+   <td><p>Microsoft® Windows® 11 (Enterprise, Pro, Basic)</p> <p>Version 64 bits</p> <p> </p> </td>
    <td>Packs de services et mises à jour critiques</td>
   </tr>
   <tr>
@@ -663,7 +663,7 @@ Adobe se réserve le droit de modifier à tout moment les plateformes de fournis
 
 Vous trouverez plus d’informations sur les correctifs de fournisseurs tiers en recherchant sur le site de support aux entreprises d’Adobe les articles de la base de connaissances relatifs à votre produit.
 
-Pour toute question relative aux formats ou aux versions de plateforme pris en charge, contactez l’assistance technique d’[&#128279;](https://business.adobe.com/in/support/main.html)
+Pour toute question relative aux formats ou aux versions de plateforme pris en charge, contactez [l’assistance AEM Forms](https://business.adobe.com/in/support/main.html)
 
 <!--
 

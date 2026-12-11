@@ -34,7 +34,7 @@ ht-degree: 98%
 
 Cette documentation s’applique à **AEM 6.5 LTS Forms**.
 
-Pour consulter la documentation d’AEM as a Cloud Service, voir [AEM Forms sur Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/integrate/use-form-data-model/ms-dynamics-odata-configuration.html?lang=fr).
+Pour consulter la documentation AEM as a Cloud Service, voir [AEM Forms sur Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/integrate/use-form-data-model/ms-dynamics-odata-configuration.html?lang=fr).
 
 ![data-integeration](assets/data-integeration.png)
 
@@ -83,14 +83,14 @@ Pour définir l’URL de réponse de l’application Microsoft Dynamics enregis
 
 ## Configurer Microsoft Dynamics pour IFD {#configure-microsoft-dynamics-for-ifd}
 
-Microsoft Dynamics utilise l’authentification basée sur les réclamations pour fournir l’accès aux données sur le serveur Microsoft Dynamics CRM aux utilisateurs et utilisatrices externes. À cet effet, procédez comme suit pour configurer Microsoft Dynamics pour le déploiement par Internet (IFD) et configurer les paramètres de réclamation.
+Microsoft Dynamics utilise l’authentification basée sur les revendications pour fournir l’accès aux données sur le serveur Microsoft Dynamics CRM aux utilisateurs et utilisatrices externes. À cet effet, procédez comme suit pour configurer Microsoft Dynamics pour le déploiement par Internet (IFD) et configurer les paramètres de revendication.
 
 >[!NOTE]
 >
 >N’utilisez cette procédure que lors de l’intégration d’AEM Forms au serveur Microsoft Dynamics sur site.
 
 1. Configurez l’instance Microsoft Dynamics sur site pour IFD, comme décrit dans [Configurer IFD pour Microsoft Dynamics](https://technet.microsoft.com/fr-fr/library/dn609803.aspx).
-1. Exécutez les commandes suivantes à l’aide de Windows PowerShell pour configurer les paramètres de réclamation sur Microsoft Dynamics compatible avec IFD :
+1. Exécutez les commandes suivantes à l’aide de Windows PowerShell pour configurer les paramètres de revendication sur Microsoft Dynamics compatible avec IFD :
 
    ```shell
    Add-PSSnapin Microsoft.Crm.PowerShell
@@ -101,7 +101,7 @@ Microsoft Dynamics utilise l’authentification basée sur les réclamations po
 
    Pour plus d’informations, voir [Enregistrement de l’application pour CRM local (IFD)](https://msdn.microsoft.com/sl-si/library/dn531010(v=crm.7).aspx#bkmk_ifd).
 
-## Configuration du client OAuth sur une machine AD FS {#configure-oauth-client-on-ad-fs-machine}
+## Configurer le client OAuth sur une machine AD FS {#configure-oauth-client-on-ad-fs-machine}
 
 Pour enregistrer un client OAuth sur l’ordinateur Active Directory Federation Services (AD FS) et octroyer l’accès sur l’ordinateur AD FS :
 

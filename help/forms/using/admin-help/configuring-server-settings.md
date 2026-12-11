@@ -64,7 +64,7 @@ Si vos processus sont conçus et mis en œuvre sans nécessiter d’e-mail, il n
 
    >[!NOTE]
    >
-   >Si vous utilisez Microsoft Exchange Server et que l’adresse e-mail n’est pas valide, Microsoft Exchange Server ne parvient pas à envoyer d’e-mail aux listes de distribution. Pour résoudre ce problème, sélectionnez l’option **Activer la communication externe** séparément pour chaque liste de distribution sur le serveur Microsoft Exchange.
+   >Si vous utilisez Microsoft Exchange Server et que l’adresse e-mail n’est pas valide, Microsoft Exchange Server ne parvient pas à envoyer d’e-mail aux listes de distribution. Pour résoudre ce problème, sélectionnez l’option **Activer la communication externe** séparément pour chaque liste de distribution sur le serveur Exchange Microsoft.
 
 1. Cliquez sur Enregistrer.
 
@@ -98,7 +98,7 @@ Vous configurez les types de notifications suivants pour les utilisateurs, les u
 * affectations de tâches
 * dates d’échéance
 
-Pour générer des notifications par e-mail pour un groupe, spécifiez une adresse e-mail pour le groupe dans User Management. <!--Fix broken link See Setting up and organizing users -->Lorsque le processus des formulaires envoie une notification électronique à un groupe, chaque membre du groupe qui possède une adresse électronique reçoit le courrier électronique de notification. Lorsqu’une personne du groupe reçoit une notification par e-mail et souhaite demander la tâche, elle doit cliquer sur le lien de demande dans la notification par e-mail, ce qui ouvre la page des détails de la tâche dans l’espace de travail. À partir de là, la personne peut demander ou demander et ouvrir la tâche.
+Pour générer des notifications par e-mail pour un groupe, spécifiez une adresse e-mail pour le groupe dans User Management. <!--Fix broken link See Setting up and organizing users -->Lorsque le processus des formulaires envoie une notification électronique à un groupe, chaque membre du groupe qui possède une adresse électronique reçoit le courrier électronique de notification. Lorsqu’une personne du groupe reçoit une notification par e-mail et souhaite s’attribuer la tâche, elle doit cliquer sur le lien de demande dans la notification par e-mail, ce qui ouvre la page des détails de la tâche dans l’espace de travail. À partir de là, la personne peut s’attribuer ou s’attribuer et ouvrir la tâche.
 
 >[!NOTE]
 >
