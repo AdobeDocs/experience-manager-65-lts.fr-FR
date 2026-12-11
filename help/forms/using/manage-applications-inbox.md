@@ -52,9 +52,9 @@ En résumé, la boîte de réception vous permet de créer une nouvelle applicat
 
 Lorsqu’une workflow de Forms se déclenche et que vous êtes une personne désignée ou que vous faites partie du groupe de personnes désignées, une tâche apparaît dans votre boîte de réception. Vous pouvez afficher les détails de la tâche et effectuer les actions demandées à partir de la boîte de réception.
 
-### Demande ou délégation de tâches {#claim-or-delegate-tasks}
+### Attribution ou délégation de tâches {#claim-or-delegate-tasks}
 
-Les tâches affectées à un groupe apparaissent dans la boîte de réception de toutes les personnes membres du groupe. Toute personne membre du groupe peut demander la tâche ou la déléguer à une autre personne membre du groupe. Pour ce faire :
+Les tâches affectées à un groupe apparaissent dans la boîte de réception de toutes les personnes membres du groupe. Toute personne membre du groupe peut s’attribuer cette tâche ou la déléguer à une autre personne membre du groupe. Pour ce faire :
 
 1. Sélectionnez la miniature de la tâche. Les options d’ouverture ou de délégation de la tâche s’affichent en haut.
 
@@ -66,9 +66,9 @@ Les tâches affectées à un groupe apparaissent dans la boîte de réception de
 
    ![déléguer](assets/delegate.png)
 
-   * Pour revendiquer la tâche, sélectionnez **[!UICONTROL Ouvrir]**. La boîte de dialogue Auto-affecter s’affiche. Sélectionnez **[!UICONTROL Continuer]** pour revendiquer la tâche. La tâche demandée apparaît dans votre boîte de réception, avec vous en tant que personne désignée.
+   * Pour s’attribuer la tâche, sélectionnez **[!UICONTROL Ouvrir]**. La boîte de dialogue Auto-affecter s’affiche. Sélectionnez **[!UICONTROL Continuer]** pour vous attribuer la tâche. La tâche demandée apparaît dans votre boîte de réception, avec vous en tant que personne désignée.
 
-   ![claim](assets/claim.png)
+   ![s’attribuer](assets/claim.png)
 
 ### Affichage des détails et actions sur les tâches {#view-details-and-perform-actions-on-tasks}
 
@@ -79,11 +79,11 @@ Lorsque vous ouvrez une tâche, vous pouvez afficher les détails de celle-ci et
 
    >[!NOTE]
    >
-   >Si une tâche est affectée à un groupe, vous devez d’abord la demander pour pouvoir l’ouvrir dans la vue détaillée.
+   >Si une tâche est attribuée à un groupe, vous devez d’abord vous l’attribuer pour pouvoir l’ouvrir dans la vue détaillée.
 
 ![détails de la tâche](assets/task-details.png)
 
-La vue détaillée de tâche comprend les sections suivantes :
+La vue détaillée de la tâche comprend les sections suivantes :
 
 * Détails de la tâche
 * Formulaire
@@ -96,11 +96,11 @@ La section Détails de la tâche affiche des informations sur la tâche. Les inf
 
 #### Formulaire {#form}
 
-L’onglet Formulaire dans la zone de contenu principale affiche le formulaire envoyé et les pièces jointes du champ, le cas échéant.
+L’onglet Formulaire dans la zone de contenu principale affiche le formulaire envoyé et les pièces jointes au niveau du champ, le cas échéant.
 
 #### Détails du processus {#workflow-details}
 
-L’onglet Détails du workflow en haut affiche la progression de la tâche via différentes étapes du worflow. Il affiche les étapes terminées, en cours et en attente pour la tâche. Les étapes d’un processus sont définies à [l’étape Affecter une tâche](/help/sites-developing/workflows-step-ref.md) du processus associé.
+L’onglet Détails du workflow en haut affiche la progression de la tâche via différentes étapes du workflow. Il affiche les étapes terminées, en cours et en attente pour la tâche. Les étapes d’un processus sont définies à [l’étape Affecter une tâche](/help/sites-developing/workflows-step-ref.md) du processus associé.
 
 En outre, l’onglet affiche l’historique de la tâche pour chaque étape terminée dans le workflow. Vous pouvez sélectionner **[!UICONTROL Afficher les détails]** d’une étape terminée afin d’en connaître les détails. Cette action permet d’afficher les détails de la tâche : les commentaires, les pièces jointes de formulaire et de tâches, le statut, les dates de début et de fin, etc.
 
@@ -152,7 +152,7 @@ Une personne propriétaire de modèle de workflow ne peut pas afficher des élé
      | allowExplicitSharing | allowExplicitSharing | BOOLÉEN |
 
 
-   * Déployez les index par le biais d’un package AEM. Vous pouvez utiliser un projet [AEM Archetype](https://experienceleague.adobe.com/fr/docs/experience-manager-core-components/using/developing/archetype/using) pour créer un package AEM déployable. Utilisez l’exemple de code suivant pour ajouter des index à un projet AEM Archetype :
+   * Déployez les index par le biais d’un package AEM. Vous pouvez utiliser un projet [AEM Archetype](https://experienceleague.adobe.com/en/docs/experience-manager-core-components/using/developing/archetype/using) pour créer un package AEM déployable. Utilisez l’exemple de code suivant pour ajouter des index à un projet AEM Archetype :
 
    ```Java
       .property("sharedWith", "sharedWith").type(TYPENAME_STRING).propertyIndex()
