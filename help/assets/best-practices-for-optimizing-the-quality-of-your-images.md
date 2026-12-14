@@ -22,22 +22,22 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: 65d084d16fde8600a9561cd94c84c8a78d9b4258
 workflow-type: tm+mt
-source-wordcount: '1506'
-ht-degree: 88%
+source-wordcount: '1451'
+ht-degree: 58%
 ---
 # Bonnes pratiques relatives à l’optimisation de la qualité des images dans Dynamic Media {#best-practices-for-optimizing-the-quality-of-your-images}
 
-L’optimisation de la qualité des images peut être un processus chronophage, car de nombreux facteurs contribuent à l’obtention de résultats acceptables. Le résultat est en partie subjectif parce que les individus perçoivent différemment la qualité de l’image. L’expérimentation structurée est essentielle.
+L’optimisation de la qualité d’image peut être un processus long, car de nombreux facteurs contribuent au rendu de résultats acceptables. Le résultat est en partie subjectif parce que les individus perçoivent différemment la qualité de l’image. Les tests structurés sont essentiels.
 
 Adobe Experience Manager inclut plus de 100 commandes de diffusion d’images Dynamic Media permettant d’affiner et d’optimiser les images et les rendus. Les instructions suivantes peuvent vous aider à rationaliser le processus et à obtenir de bons résultats rapidement à l’aide de commandes essentielles et de pratiques recommandées.
 
-## Bonnes pratiques relatives au format d’image (`&fmt=`) {#best-practices-for-image-format-fmt}
+## Bonnes pratiques relatives au format d&#39;image (`&fmt=`) {#best-practices-for-image-format-fmt}
 
 * JPG ou PNG sont les meilleurs choix pour diffuser des images de bonne qualité avec une taille et un poids gérables.
-* Si aucune commande de format n’est fournie dans l’URL, la diffusion d’images Dynamic Media est configurée par défaut sur JPG pour la diffusion.
-* JPG compresse à un rapport de 10:1 et produit généralement des tailles de fichier image plus petites. Le format PNG compresse selon un rapport d’environ 2:1, sauf dans certains cas, comme lorsque les images contiennent un arrière-plan blanc. En règle générale, les fichiers PNG sont cependant plus volumineux que les fichiers JPG.
+* Si aucune commande de format n’est fournie dans l’URL, la diffusion d’images Dynamic Media utilise le format JPG par défaut.
+* JPG compresse à un rapport de 10:1 et produit généralement des tailles de fichier image plus petites. Le format PNG compresse selon un rapport d’environ 2:1, sauf parfois lorsque les images ont des arrière-plans blancs. En règle générale, cependant, les tailles de fichier PNG sont plus grandes que celles d’un JPEG.
 * Le format JPG utilise la compression avec perte, ce qui signifie que les éléments d’image (pixels) sont supprimés pendant la compression. Le format PNG, en revanche, utilise une compression sans perte.
 * Le format JPG compresse souvent les images photographiques avec une meilleure fidélité que les images synthétiques aux contours et au contraste nets.
 * Si vos images contiennent de la transparence, utilisez le format PNG, car le format JPG ne prend pas en charge la transparence.
@@ -48,14 +48,14 @@ La pratique recommandée pour le format d’image consiste à commencer par le p
 
 La réduction dynamique de la taille de l’image est l’une des tâches les plus courantes. Cela implique de spécifier la taille et, éventuellement, le mode de sous-échantillonnage utilisé pour réduire l’image.
 
-* Pour le dimensionnement des images, la meilleure méthode, mais aussi la plus simple, consiste à utiliser `&wid=<value>` et `&hei=<value>,` ou simplement `&hei=<value>`. Ces paramètres définissent automatiquement la largeur de l’image en respectant le format.
-* `&resMode=<value>` contrôle l’algorithme utilisé pour le sous-échantillonnage. Commencez par `&resMode=sharp2`. Cette valeur fournit la meilleure qualité d’image. Bien que l’utilisation du sous-échantillonnage `value =bilin` soit plus rapide, elle se traduit souvent par un crénelage des artefacts.
+* Pour le dimensionnement des images, utilisez `&wid=<value>` et `&hei=<value>`. Ces paramètres définissent automatiquement la largeur de l’image en fonction des proportions.
+* Utilisez `&resMode=<value>` pour contrôler l’algorithme utilisé pour le sous-échantillonnage. Commencez par `&resMode=sharp2`. Cette valeur fournit la meilleure qualité d’image. Bien que le sous-échantillonnage `value=bilin` soit plus rapide, il entraîne souvent un alias des artefacts.
 
-Pour le dimensionnement des images, il est recommandé d’utiliser `&wid=<value>&hei=<value>&resMode=sharp2` ou `&hei=<value>&resMode=sharp2`.
+Une bonne pratique pour le dimensionnement des images consiste à utiliser `&wid=<value>&hei=<value>&resMode=sharp2`. `&hei=<value>&resMode=sharp2`
 
 ## Bonnes pratiques relatives à l’accentuation des images {#best-practices-for-image-sharpening}
 
-L’accentuation des images est l’aspect le plus complexe du contrôle des images du site web, processus au cours duquel de nombreuses erreurs sont commises. Prenez le temps d’en savoir plus sur le fonctionnement de l’accentuation et du masquage flou dans Experience Manager en vous référant aux ressources suivantes :
+L’accentuation des images est l’aspect le plus complexe du contrôle des images de votre site web, où de nombreux problèmes se produisent. Pour en savoir plus sur le fonctionnement de l’accentuation et du masquage flou dans Experience Manager, consultez les ressources suivantes :
 
 Le livre blanc de bonnes pratiques [Accentuation des images dans Adobe Dynamic Media Classic](/help/assets/assets/sharpening_images.pdf) qui s’applique également à Experience Manager
 
@@ -64,19 +64,19 @@ To be reviewed and updated: Broken link.
 See also [Sharpening an image with unsharp mask](https://helpx.adobe.com/photoshop/atv/cs6-tutorials/sharpening-an-image-with-unsharp-mask.html).
 -->
 
-Avec Experience Manager, vous pouvez accentuer les images lors de l’ingestion, lors de la diffusion, ou les deux. En général, cependant, accentuez les images en utilisant une seule méthode ou l’autre, mais pas les deux. L’accentuation des images lors de la diffusion, sur une URL, vous donne généralement les meilleurs résultats.
+Avec Experience Manager, vous pouvez accentuer les images lors de l’ingestion, de la diffusion ou des deux. En règle générale, cependant, vous ne devez accentuer les images qu’en utilisant une seule méthode, et non les deux. L’accentuation des images lors de la diffusion à l’aide d’une URL fournit généralement les meilleurs résultats.
 
 Vous pouvez utiliser deux méthodes d’accentuation d’image :
 
-* Accentuation simple (`&op_sharpen`) : à l’instar du filtre d’accentuation utilisé dans Photoshop, l’accentuation simple applique une accentuation de base à l’affichage final de l’image à la suite d’un redimensionnement dynamique. Cependant, cette méthode ne peut pas être configurée par l’utilisateur. Il est recommandé de ne pas utiliser &amp;op_sharpen sauf si cette méthode est requise.
-* Masquage flou (`&op_USM`) : le masquage flou est un filtre d’accentuation standard. La bonne pratique consiste à accentuer les images à l’aide de l’accentuation en suivant les instructions ci-dessous. L’accentuation permet de contrôler les trois paramètres suivants :
+* Accentuation simple avec `&op_sharpen`. Elle applique un accentuation de base à l’affichage final de l’image à la suite du redimensionnement dynamique. Cependant, cette méthode ne peut pas être configurée par l’utilisateur. N&#39;utilisez &amp;op_sharpen que si nécessaire.
+* Masquage flou avec `&op_USM`. Il applique un masquage flou, un filtre d’accentuation standard. Accentuez les images avec un masquage flou en suivant les instructions ci-dessous. L’accentuation permet de contrôler les trois paramètres suivants :
 
   * `&op_sharpen=amount,radius,threshold`
 
     * **[!UICONTROL *quantité&#x200B;*]**(0 à 5, intensité de l’effet)
     * **[!UICONTROL *rayon *]**(0 à 250, largeur des « lignes d’accentuation » tracées autour de l’objet accentué, mesurées en pixels.)
 
-    Gardez à l’esprit que les paramètres rayon et montant fonctionnent l’un contre l’autre. La réduction du rayon peut être compensée par une augmentation de la quantité. Le rayon permet un contrôle plus fin, car une valeur faible accentue uniquement les pixels de contour, tandis qu’une valeur élevée accentue une bande plus large de pixels.
+    Notez que les paramètres `radius` et `amount` ont des effets opposés. Vous pouvez compenser la réduction de `radius` en augmentant `amount`. Le rayon permet un contrôle plus fin, car une valeur faible accentue uniquement les pixels de contour, tandis qu’une valeur élevée accentue une bande plus large de pixels.
 
     * **[!UICONTROL *seuil *]**(0 à 255, sensibilité de l’effet)
 
@@ -84,7 +84,7 @@ Vous pouvez utiliser deux méthodes d’accentuation d’image :
       
       Pour plus d’informations sur la façon de définir ces trois paramètres, y compris les bonnes pratiques à appliquer avec le filtre, reportez-vous aux ressources suivantes :
 
-      Rubrique d’aide d’Experience Manager sur l’accentuation d’une image
+      Rubrique d’aide d’Experience Manager sur l’accentuation d’une image.
 
       Le livre blanc relatif aux bonnes pratiques [Accentuation des images dans Adobe Dynamic Media Classic](/help/assets/assets/sharpening_images.pdf)
 
@@ -97,29 +97,29 @@ Il est recommandé de commencer par le paramètre rayon d’accentuation. Les pa
 * **[!UICONTROL Impression offset (266 à 300 ppp)]** - 0,7 à 1,0 pixel
 * **[!UICONTROL Impression sur toile (150 ppp)]** - 1,5 à 2,0 pixels
 
-Augmentez graduellement la valeur de 1,75 à 4. Si l’accentuation ne vous convient toujours pas, augmentez le rayon d’un point décimal, puis réexécutez la quantité de 1,75 à 4. Recommencez si nécessaire.
+Augmentez graduellement la valeur de 1,75 à 4. Si l’accentuation n’est toujours pas le résultat souhaité, augmentez le rayon d’un incrément décimal et redéfinissez la valeur de 1,75 à 4. Recommencez si nécessaire.
 
 Laissez le paramètre monochrome sur 0.
 
-### Recommandations relatives à la compression JPEG (`&qlt=`) {#best-practices-for-jpeg-compression-qlt}
+### Bonnes pratiques relatives à la compression JPEG (`&qlt=`) {#best-practices-for-jpeg-compression-qlt}
 
 * Ce paramètre contrôle la qualité du codage des JPG. Une valeur élevée produit une image de meilleure qualité, mais un fichier plus volumineux ; en revanche, une valeur faible signifie une image de qualité inférieure mais un fichier plus petit. La plage de ce paramètre est 0 à 100.
-* Pour optimiser la qualité, ne définissez pas la valeur du paramètre sur 100. La différence entre un paramètre de 90, 95 et 100 est presque imperceptible, mais 100 augmente inutilement la taille du fichier image. En conséquence, pour optimiser la qualité, mais éviter que les fichiers image deviennent trop volumineux, définissez `qlt= value` sur 90 ou 95.
-* Pour optimiser pour une petite taille de fichier image tout en conservant la qualité de l’image à un niveau acceptable, définissez la `qlt= value` sur 80. Les valeurs inférieures à 70-75 entraînent une dégradation significative de la qualité de l’image.
-* Une bonne pratique pour rester dans la moyenne consiste à définir `qlt= value` sur 85.
-* Utilisation du drapeau chromatique dans le paramètre `qlt=`
+* Pour optimiser la qualité, ne définissez pas la valeur du paramètre sur 100. La différence entre un réglage de 90 ou 95 et 100 est presque imperceptible, mais 100 augmente inutilement la taille du fichier image. Par conséquent, pour optimiser la qualité tout en évitant que les fichiers image ne deviennent trop volumineux, définissez la valeur `qlt=` sur 90 ou 95.
+* Pour optimiser la taille de fichier image, mais conserver la qualité d&#39;image à un niveau acceptable, définissez la valeur `qlt=` sur 80. Les valeurs inférieures à 70 à 75 entraînent une dégradation significative de la qualité de l’image.
+* Il est recommandé de définir la valeur `qlt=` sur 85.
+* Utilisation de l&#39;indicateur chroma avec `qlt=`.
 
   * Le paramètre `qlt=` possède un deuxième paramètre qui vous permet d’activer le sous-échantillonnage chromatique RVB à l’aide de la valeur `,1` ou de le désactiver à l’aide de la valeur `,0`.
-  * Pour garder les choses simples, commencez par désactiver le sous-échantillonnage de la résolution chromatique de RGB (`,0`). Ce paramètre permet généralement d’obtenir une meilleure qualité d’image, en particulier pour les images synthétiques avec de nombreux contours et contraste.
+  * Commencez par désactiver le sous-échantillonnage de la résolution chromatique de RGB (`,0`). Ce paramètre permet généralement d’obtenir une meilleure qualité d’image, en particulier pour les images synthétiques avec de nombreux contours et contraste.
 
 La bonne pratique pour la compression JPG consiste à utiliser `&qlt=85,0`.
 
 ## Bonnes pratiques relatives au dimensionnement de JPEG (`&jpegSize=`) {#best-practices-for-jpeg-sizing-jpegsize}
 
-Le paramètre jpegSize est utile pour garantir qu’une image n’excède pas une certaine taille pour sa diffusion sur les appareils dont la mémoire est limitée.
+jpegSize est un paramètre utile. Utilisez-la pour garantir qu’une image ne dépasse pas une certaine taille. Ce paramètre est destiné à être diffusé sur les appareils dont la mémoire est limitée.
 
 * Ce paramètre est défini en kilo-octets (`jpegSize=&lt;size_in_kilobytes&gt;`). Il définit la taille maximale autorisée pour la diffusion d’images.
-* `&jpegSize=` interagit avec le paramètre de compression JPG `&qlt=`. Si la réponse JPG avec le paramètre de compression JPG spécifié (`&qlt=`) ne dépasse pas la valeur jpegSize, l’image est renvoyée avec `&qlt=`, tel que défini. Sinon, `&qlt=` est graduellement diminué jusqu’à ce que l’image soit ajustée à la taille maximale autorisée ou jusqu’à ce que le système détermine qu’il ne peut pas procéder à l’ajustement et renvoie une erreur.
+* L’utilisation de `&jpegSize=` interagit avec le paramètre de compression JPG `&qlt=`. Si la réponse JPG avec le paramètre de compression JPG spécifié (`&qlt=`) ne dépasse pas la valeur jpegSize, l’image est renvoyée avec `&qlt=`, tel que défini. Sinon, `&qlt=` est graduellement diminué jusqu’à ce que l’image soit ajustée à la taille maximale autorisée ou jusqu’à ce que le système détermine qu’il ne peut pas procéder à l’ajustement et renvoie une erreur.
 
 Une bonne pratique consiste à définir `&jpegSize=` et à ajouter le paramètre `&qlt=` si vous diffusez des images JPG vers des appareils dont la mémoire est limitée.
 
@@ -131,12 +131,12 @@ En règle générale, pour obtenir une image de qualité élevée mais un fichie
 
 Cette combinaison de paramètres produit d’excellents résultats dans la plupart des cas.
 
-Si l’image nécessite une optimisation plus poussée, affinez progressivement les paramètres d’accentuation (masquage flou) en commençant par un rayon défini sur 0,2 ou 0,3. Ensuite, augmentez progressivement le montant de 1,75 à un maximum de 4 (équivalent à 400 % dans Photoshop). Vérifiez que le résultat souhaité est obtenu.
+Si l’image nécessite une optimisation plus poussée, affinez progressivement les paramètres d’accentuation (masquage flou) en commençant par un rayon défini sur 0,2 ou 0,3. Ensuite, augmentez progressivement le montant de 1,75 à un maximum de 4 (équivalent à 400 % dans Adobe Photoshop). Vérifiez que le résultat souhaité est obtenu.
 
-Si les résultats de l’accentuation ne sont toujours pas satisfaisants, augmentez le rayon par incréments décimaux. Pour chaque incrément décimal, redémarrez la quantité à 1,75 et augmentez-la progressivement à 4. Répétez cette procédure jusqu’à obtenir le résultat souhaité. Bien que les valeurs ci-dessus soient une approche validée par les studios de création, n’oubliez pas que vous pouvez commencer par d’autres valeurs et suivre d’autres stratégies. Que les résultats vous conviennent ou non est une question subjective, par conséquent l&#39;expérimentation structurée est la clé.
+Si les résultats de l’accentuation ne sont toujours pas satisfaisants, augmentez le rayon par incréments décimaux. Pour chaque incrément décimal, redémarrez la quantité à 1,75 et augmentez-la progressivement à 4. Répétez cette procédure jusqu’à obtenir le résultat souhaité. Bien que les valeurs ci-dessus soient une approche validée par les studios de création, vous pouvez commencer par d’autres valeurs et suivre d’autres approches. Que les résultats vous conviennent ou non est une question subjective ; par conséquent, des tests structurés sont nécessaires.
 
-Au fur et à mesure que vous testez votre résultat, les suggestions générales suivantes peuvent être utiles pour continuer à optimiser votre workflow :
+Au fur et à mesure que vous testez votre résultat, les suggestions générales suivantes peuvent être utiles pour optimiser davantage votre workflow :
 
-* Testez différents paramètres en temps réel, directement sur une URL.
-* Gardez à l’esprit que vous pouvez regrouper les commandes de diffusion d’images Dynamic Media dans un paramètre d’image prédéfini. Il s’agit en outre d’une bonne pratique. Un paramètre d’image prédéfini est, en fait, constitué de macros de commande d’URL avec des noms de paramètres prédéfinis personnalisés tels que `$thumb_low$` et `&product_high$`. Le nom du paramètre prédéfini personnalisé dans un chemin URL appelle ces paramètres prédéfinis. Cette fonctionnalité vous aide à gérer les commandes et les paramètres de qualité pour différents modèles d’utilisation des images sur vos sites web et raccourcit la longueur globale des URL.
-* Experience Manager propose également des méthodes plus élaborées permettant d’optimiser la qualité des images, par exemple en accentuant les images lors de l’ingestion. Pour les cas d’utilisation plus complexes pour lesquels il existe des options pour affiner et optimiser le rendu, n’hésitez pas à faire appel à [Adobe Professional Services](https://business.adobe.com/fr/customers/consulting-services/main.html).
+* Testez différents paramètres en temps réel, directement à l’aide d’une URL.
+* Comme bonne pratique, gardez à l’esprit que vous pouvez regrouper les commandes de diffusion d’images Dynamic Media dans un paramètre d’image prédéfini. Un paramètre d’image prédéfini est un ensemble de macros de commande d’URL avec des noms de paramètres prédéfinis personnalisés tels que `$thumb_low$` et `&product_high$`. Le nom du paramètre prédéfini personnalisé dans un chemin URL appelle ces paramètres prédéfinis. Cette fonctionnalité vous aide à gérer les commandes et les paramètres de qualité pour différents modèles d’utilisation des images sur vos sites web et raccourcit la longueur globale des URL.
+* Experience Manager propose également des méthodes plus élaborées permettant d’ajuster la qualité des images, par exemple en accentuant l’ingestion. Pour les cas d’utilisation plus complexes pour lesquels il existe des options pour affiner et optimiser le rendu, n’hésitez pas à faire appel à [Adobe Professional Services](https://business.adobe.com/customers/consulting-services/main.html).
