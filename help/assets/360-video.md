@@ -54,7 +54,7 @@ Sélectionnez [Station spatiale 360](https://s7d1.scene7.com/s7viewers/html5/Vid
 
 Vous pouvez utiliser Adobe Premiere Pro pour afficher et modifier des métrages 360/VR. Par exemple, vous pouvez ajouter des logos, du texte, des effets ou des transitions.
 
-Voir [Modification de la vidéo 360/VR](https://helpx.adobe.com/premiere/desktop/edit-projects/edit-vr-content/vr-editing-in-premiere.html).
+Voir [Modification de la vidéo 360/VR](https://helpx.adobe.com/fr/premiere/desktop/edit-projects/edit-vr-content/vr-editing-in-premiere.html).
 
 ## Chargement de ressources pour une utilisation avec la visionneuse de vidéos 360 {#uploading-assets-for-use-with-the-video-viewer}
 
