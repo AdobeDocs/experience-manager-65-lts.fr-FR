@@ -26,10 +26,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: 5d7cffcc64b1f1d3ada2b96354c575e20b92766c
 workflow-type: tm+mt
-source-wordcount: '1223'
-ht-degree: 92%
+source-wordcount: '1175'
+ht-degree: 63%
 ---
 # Vidéo 360/VR {#vr-video}
 
@@ -39,43 +39,43 @@ Le mode Scene7 de Dynamic Media inclut une prise en charge native de la diffusi
 
 Cette section décrit l’utilisation de la visionneuse de vidéos 360/VR afin d’effectuer le rendu d’une vidéo équirectangulaire pour une expérience de visionnage immersive d’une pièce, d’une propriété, d’un emplacement, d’un paysage, d’une procédure médicale, etc.
 
-L’audio spatial n’est actuellement pas pris en charge ; si l’audio est mixé en stéréo, la balance (G/D) ne change pas lorsque le client change l’angle de vue de la caméra.
+L’audio spatial n’est actuellement pas pris en charge ; si l’audio est mixé en stéréo, la balance (G/D) ne change pas lorsque l’utilisateur modifie l’angle de vue de la caméra.
 
 Voir également [Gestion des paramètres prédéfinis de visionneuse](/help/assets/managing-viewer-presets.md).
 
-## Vidéo 360 en action {#video-in-action}
+## Présentation vidéo 360 {#video-in-action}
 
-Sélectionnez [Station spatiale 360](https://s7d1.scene7.com/s7viewers/html5/Video360Viewer.html?asset=Viewers/space_station_360-AVS) pour ouvrir une fenêtre de navigateur et visionner une vidéo à 360 degrés. Pendant la lecture vidéo, faites glisser le pointeur de la souris vers un nouvel emplacement pour modifier l’angle de vue.
+Sélectionnez [Station spatiale 360](https://s7d1.scene7.com/s7viewers/html5/Video360Viewer.html?asset=Viewers/space_station_360-AVS) pour ouvrir une fenêtre de navigateur et visionner une vidéo à 360 degrés. Pour modifier l’angle d’affichage pendant la lecture vidéo, faites glisser le pointeur de la souris vers un nouvel emplacement.
 
 ![Un échantillon d’une vidéo 360 avec la Station spatiale internationale flottant dans l’espace et la terre et le soleil derrière elle.](assets/6_5_360videoiss_simplified.png)
 *Image vidéo de la Station spatiale 360*
 
 ## Vidéo 360/VR et Adobe Premiere Pro {#vr-video-and-adobe-premiere-pro}
 
-Vous pouvez utiliser Adobe Premier Pro pour visualiser et modifier des séquences vidéo 360/VR. Par exemple, vous pouvez placer correctement des logos et du texte dans une scène et appliquer des effets et des transitions conçus spécifiquement pour les médias équirectangulaires.
+Vous pouvez utiliser Adobe Premiere Pro pour afficher et modifier des métrages 360/VR. Par exemple, vous pouvez ajouter des logos, du texte, des effets ou des transitions.
 
-Voir [Modification de la vidéo 360/VR](https://helpx.adobe.com/fr/premiere-pro/how-to/edit-360-vr-video.html).
+Voir [Modification de la vidéo 360/VR](https://helpx.adobe.com/premiere/desktop/edit-projects/edit-vr-content/vr-editing-in-premiere.html).
 
 ## Chargement de ressources pour une utilisation avec la visionneuse de vidéos 360 {#uploading-assets-for-use-with-the-video-viewer}
 
-Les ressources vidéo 360 chargées dans Adobe Experience Manager sont considérées comme des fichiers **multimédias** sur une page de ressource, tout comme une ressource vidéo normale.
+Les ressources vidéo 360 chargées dans Adobe Experience Manager sont considérées comme **Multimédia** sur une page de ressource, comme les ressources vidéo normales.
 
 ![6_5_360video-selecttopreview](assets/6_5_360video-selecttopreview.png)
 *Ressource vidéo 360 chargée et affichée en mode Carte. La ressource est considérée comme multimédia.*
 
 **Chargement de ressources pour une utilisation avec la visionneuse de vidéos 360 :**
 
-1. Créez un dossier dédié à votre ressource vidéo 360.
+1. Créez un dossier dédié à vos ressources vidéo 360°.
 1. [Appliquez un profil de vidéo adaptative au dossier](/help/assets/video-profiles.md#applying-a-video-profile-to-folders).
 
-   Les exigences du rendu de contenu vidéo 360 sont plus élevées pour la résolution vidéo source et pour la résolution des rendus codée que pour le contenu vidéo standard.
+   Le rendu du contenu vidéo 360 nécessite des résolutions de rendu vidéo source et codées plus élevées que le contenu vidéo standard.
 
-   Vous pouvez utiliser le profil de vidéo adaptative prêt à l’emploi qui est déjà fourni avec Dynamic Media. Toutefois, cela aboutira à une qualité de la vidéo 360 visiblement inférieure à celle que vous obtiendriez pour une vidéo standard encodée, avec les mêmes paramètres rendus avec une visionneuse vidéo standard. Par conséquent, si une vidéo 360 de qualité supérieure est requise, procédez comme suit :
+   Vous pouvez utiliser le profil de vidéo adaptative standard déjà fourni avec Dynamic Media. Cependant, la qualité de la vidéo 360 est inférieure à celle de la vidéo standard encodée avec les mêmes paramètres et rendue avec une visionneuse de vidéos standard. Par conséquent, si une vidéo 360 de qualité supérieure est requise, procédez comme suit :
 
-   * Idéalement, votre contenu vidéo 360 d’origine doit avoir l’une des résolutions suivantes :
+   * Idéalement, votre contenu vidéo 360 d’origine doit avoir l’une des résolutions suivantes :
 
-     * 1080p – 1920 x 1080, connu sous le nom de résolution Full HD ou FHD ou,
-     * 2160p – 3840 x 2160, connu sous le nom de résolution 4K, UHD ou Ultra HD. Cette résolution d’affichage importante est le plus souvent utilisée sur les téléviseurs et moniteurs d’ordinateur Premium. La résolution 2160p est souvent appelée « 4K », car la largeur est proche de 4 000 pixels. En d’autres termes, elle offre quatre fois plus de pixels que la résolution 1080p.
+     * 1 080p - 1 920 x 1 080, connu sous le nom de résolution Full HD ou FHD ou
+     * 2160p – 3840 x 2160, connu sous le nom de résolution 4K, UHD ou Ultra HD. Cette résolution d’affichage importante est le plus souvent utilisée sur les téléviseurs et moniteurs d’ordinateur Premium. La résolution 2160p est appelée « 4K », car la largeur est d’environ 4 000 pixels. Plus précisément, elle offre quatre fois plus de pixels que la résolution 1080p.
 
    * [Créez un profil de vidéo adaptative personnalisé](/help/assets/video-profiles.md#creating-a-video-encoding-profile-for-adaptive-streaming) avec des rendus de qualité supérieure. Par exemple, créez un profil de vidéo adaptative qui contient les trois paramètres suivants :
 
@@ -85,7 +85,7 @@ Les ressources vidéo 360 chargées dans Adobe Experience Manager sont consid
 
    * Traitez le contenu vidéo 360 dans un dossier destiné exclusivement aux ressources vidéo 360.
 
-   Cette approche impose des exigences plus élevées au réseau et au processeur de l’utilisateur final.
+   Cette approche impose des exigences plus élevées au réseau et aux processeurs des utilisateurs finaux.
 
 1. [Chargez votre vidéo dans le dossier](/help/assets/managing-video-assets.md#upload-and-preview-video-assets).
 
@@ -100,7 +100,7 @@ Par défaut, Experience Manager détecte la vidéo comme étant « 360 » si son
   * **Type de propriété** - Double
   * **Valeur** - rapport d’aspect, 2.0 par défaut.
 
-Une fois cette propriété définie, elle prend effet immédiatement sur les vidéos qui existent déjà ainsi que sur celle qui viennent d’être chargées.
+Une fois cette propriété définie, elle prend effet immédiatement sur les vidéos qui existent déjà ainsi que sur celles qui viennent d’être chargées.
 
 Le rapport d’aspect s’applique aux ressources vidéo 360 pour la page des détails de la ressource et le [composant de gestion de contenu web média de vidéo 360](/help/assets/adding-dynamic-media-assets-to-pages.md#dynamic-media-components).
 
@@ -108,14 +108,14 @@ Commencez par télécharger les vidéos 360.
 
 ## Aperçu d’une vidéo 360 {#previewing-video}
 
-Vous pouvez utiliser l’option de prévisualisation pour déterminer comment les clients voient votre vidéo 360 et vous assurer qu’elle se comporte comme prévu.
+Vous pouvez utiliser la prévisualisation pour voir à quoi ressemble votre vidéo 360 pour les clients. Cela permet de s’assurer qu’il se comporte comme prévu.
 
 Consultez également [Modification des paramètres prédéfinis de visionneuse](/help/assets/managing-viewer-presets.md#editing-viewer-presets).
 
 Lorsque vous êtes satisfait de la vidéo 360, vous pouvez la publier.
 
 Consultez [Incorporation de la visionneuse de vidéos ou d’images dans une page web](/help/assets/embed-code.md).
-Consultez [Liaison d’URL à une application web](/help/assets/linking-urls-to-yourwebapplication.md). La méthode de liaison basée sur une URL n’est pas possible si votre contenu interactif contient des liens avec des URL relatives, en particulier des liens vers des pages Experience Manager Sites.
+Consultez [Liaison d’URL à une application web](/help/assets/linking-urls-to-yourwebapplication.md). La méthode de liaison basée sur une URL n’est pas possible si votre contenu interactif contient des liens avec des URL relatives, telles que des liens vers des pages Experience Manager Sites.
 Voir [Ajout de ressources Dynamic Media aux pages](/help/assets/adding-dynamic-media-assets-to-pages.md).
 
 **Pour prévisualiser une vidéo 360 :**
@@ -132,16 +132,16 @@ Voir [Ajout de ressources Dynamic Media aux pages](/help/assets/adding-dynamic-m
 
    Dans la liste des visionneuses, sélectionnez **[!UICONTROL Video360_social]**, puis effectuez l’une des opérations suivantes :
 
-   * Faites glisser le pointeur de la souris sur la vidéo pour modifier si vous le souhaitez l’angle de vue de la scène statique.
-   * Sélectionnez le bouton **[!UICONTROL Lecture]** de la vidéo si vous souhaitez commencer la lecture. Pendant la lecture de la vidéo, faites glisser le pointeur de la souris sur la vidéo pour modifier l’angle de visionnage.
+   * Faites glisser le pointeur de la souris sur la vidéo si vous souhaitez modifier l’angle de vue de la scène statique.
+   * Sélectionnez le bouton **[!UICONTROL Lecture]** de la vidéo si vous souhaitez commencer la lecture. Pour modifier l’angle d’affichage pendant la lecture de la vidéo, faites glisser le pointeur de la souris sur la vidéo.
 
    ![Capture d’écran de la Station spatiale internationale flottant dans l’espace avec la terre et le soleil en arrière-plan.](assets/6_5_360video-preview-video360-social.png)*Capture d’écran de vidéo 360.*
 
    * Dans la liste des visionneuses, sélectionnez **[!UICONTROL Video360VR]**.
 
-     Une vidéo de réalité virtuelle (VR) est un contenu vidéo immersif accessible grâce à un casque de réalité virtuelle. À l’instar des vidéos ordinaires, vous créez une vidéo de réalité virtuelle au début, lorsqu’elle est en cours d’enregistrement ou capturée à l’aide de caméras à 360 degrés.
+     La vidéo de réalité virtuelle (VR) est un contenu vidéo immersif auquel les utilisateurs accèdent à l’aide d’un casque de réalité virtuelle. À l’instar des vidéos ordinaires, vous créez une vidéo de réalité virtuelle au début, lorsqu’elle est en cours d’enregistrement ou capturée à l’aide de caméras à 360 degrés.
 
-   ![&#x200B; Capture d’écran d’un gros plan de la Station spatiale internationale flottant dans l’espace avec la terre et le soleil partiellement visibles en arrière-plan](assets/6_5_360video-preview-video360vr.png)
+   ![Capture d&#39;écran d&#39;un gros plan de la Station spatiale internationale flottant dans l&#39;espace avec la terre et le soleil partiellement visibles en arrière-plan](assets/6_5_360video-preview-video360vr.png)
    *Capture d’écran d’une vidéo 360 VR.*
 
 1. Dans le coin supérieur droit de la page, sélectionnez **[!UICONTROL Fermer]**.
@@ -150,7 +150,7 @@ Voir [Ajout de ressources Dynamic Media aux pages](/help/assets/adding-dynamic-m
 
 Publiez la vidéo 360 pour pouvoir l’utiliser. La publication d’une vidéo 360 active l’URL et le code intégré. Elle publie également la vidéo 360 sur le cloud Dynamic Media intégré au CDN pour un débit évolutif et performant.
 
-Consultez [Publication de ressources Dynamic Media](/help/assets/publishing-dynamicmedia-assets.md) pour savoir comment publier des vidéos 360.
+Voir [Publication de Dynamic Media Assets](/help/assets/publishing-dynamicmedia-assets.md) pour plus d’informations sur la publication de vidéos 360.
 Consultez également la section [Incorporation de la visionneuse de vidéos ou d’images dans une page web](/help/assets/embed-code.md).
-Voir aussi [Liaison d’URL à une application web](/help/assets/linking-urls-to-yourwebapplication.md). La méthode de liaison basée sur une URL n’est pas possible si votre contenu interactif contient des liens avec des URL relatives, en particulier des liens vers des pages Experience Manager Sites.
-Consultez également [Ajout de ressources Dynamic Media à des pages](/help/assets/adding-dynamic-media-assets-to-pages.md).
+Voir aussi [Liaison d’URL à une application web](/help/assets/linking-urls-to-yourwebapplication.md). La méthode de liaison basée sur une URL n’est pas possible si votre contenu interactif contient des liens avec des URL relatives, telles que des liens vers des pages Experience Manager Sites.
+Voir aussi [Ajouter Dynamic Media Assets aux pages](/help/assets/adding-dynamic-media-assets-to-pages.md).
