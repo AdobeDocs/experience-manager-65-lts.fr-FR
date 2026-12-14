@@ -22,9 +22,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 5bc7e1ae18a7ee667241c2c82b55d3f32e71ce41
+source-git-commit: d6b2ed099ad237e14b752bb14d781c2376588324
 workflow-type: tm+mt
-source-wordcount: '7863'
+source-wordcount: '7862'
 ht-degree: 20%
 ---
 
@@ -118,7 +118,7 @@ Pour obtenir la liste complète, voir [Correction de problèmes dans 6.5 LTS, Se
 * La navigation au clavier ignore désormais les commandes masquées dans la barre d’outils Démographie réduite. Les utilisateurs peuvent se déplacer dans la Prévisualisation de la mise en page sans rencontrer d’options de barre d’outils indisponibles. (SITES-25304)
 * Les libellés de texte de la barre d’outils Démographie répondent désormais aux exigences de contraste minimales lors de la prévisualisation de la mise en page. Les utilisateurs peuvent lire plus clairement des libellés tels que Recommandé en arrière-plan de la barre d’outils. (SITES-25307)
 * La barre d’outils Démographie affiche désormais les indicateurs de focus du bouton avec un contraste suffisant. Les utilisateurs peuvent identifier le Commerce actif, le persona ou la commande Appareil lors de la navigation au clavier. (SITES-25308)
-* La barre d’outils Modifier la disposition utilise un indicateur de sélection groupé pour le sélecteur d’appareils. La composition comprend les commandes **Sélectionner l’appareil** et **Faire pivoter l’appareil** associées dans le cadre du comportement prévu de la barre d’outils. (SITES-25283)
+* La barre d’outils Modifier la disposition utilise un indicateur de sélection groupé pour le sélecteur d’appareils. La composition comprend les commandes **Select Device** et **Rotate Device** associées dans le cadre du comportement prévu de la barre d&#39;outils. (SITES-25283)
 * La barre d’outils Modifier la mise en page ne tronque plus le libellé **iPhone 8 Plus** lorsque les utilisateurs sélectionnent un autre appareil. Le nom complet de l’appareil reste visible dans tous les états du bouton. (SITES-25284)
 * L’option Modifier la disposition fournit désormais un contexte de mesure aux lecteurs d’écran. Les utilisateurs entendent une étiquette descriptive et le format de mesure au lieu d’une série de nombres inexpliqués. (SITES-25287)
 * La barre d’outils Modifier la disposition met désormais en surbrillance le bouton **Bureau** lorsque la vue Bureau est active. L’indicateur visuel efface la sélection actuelle de l’appareil. (SITES-25290)
@@ -135,7 +135,7 @@ Pour obtenir la liste complète, voir [Correction de problèmes dans 6.5 LTS, Se
 * Les titres des composants restent désormais visibles lorsque les utilisateurs augmentent l’espacement du texte. Les titres longs s’encapsulent au lieu de tronquer ou de chevaucher le contenu voisin. (SITES-25219)
 * Le bouton Rail latéral Assets **Modifier** indique désormais qu’il ouvre un nouvel onglet du navigateur. Les repères visuels et les lecteurs d’écran préparent les utilisateurs avant la navigation. (SITES-25220)
 * Le mode Annotation place désormais le focus au clavier sur la barre d’outils d’annotation lorsque celle-ci s’ouvre. Les utilisateurs du clavier et du lecteur d&#39;écran peuvent se déplacer parmi les commandes dans une séquence logique sans revenir en arrière à partir du bouton **Fermer**. (SITES-24996)
-* Les boutons Sélectionner pour les champs Chemin d’accès et Balises n’utilisent plus d’icône de case à cocher. L&#39;icône mise à jour indique que le contrôle ouvre une boîte de dialogue de sélection au lieu de changer un état coché. (SITES-25210)
+* Les boutons Select des champs Chemin d’accès et Balises n’utilisent plus d’icône de case à cocher. L&#39;icône mise à jour indique que le contrôle ouvre une boîte de dialogue de sélection au lieu de changer un état coché. (SITES-25210)
 * Le champ Filtre du panneau Composants du rail latéral comporte désormais un libellé accessible valide. Les lecteurs d’écran annoncent l’objectif du champ au lieu de s’appuyer sur une icône ou un texte d’espace réservé. (SITES-25212)
 * Le rail latéral d’Assets masque désormais les miniatures décoratives des lecteurs d’écran. Les utilisateurs n’entendent plus deux fois le nom de la ressource lorsqu’ils naviguent dans la grille de la ressource. (SITES-25213)
 * Les boutons d’accordéon du rail Filtres affichent désormais les indicateurs de focus avec un contraste suffisant. Utilisez le clavier pour suivre la cible lors de la navigation dans les catégories de filtres. (SITES-24986)
@@ -150,14 +150,14 @@ Pour obtenir la liste complète, voir [Correction de problèmes dans 6.5 LTS, Se
 * Le texte du bouton Supprimer offre désormais un contraste suffisant sur son arrière-plan rouge. Les utilisateurs peuvent identifier plus facilement l’action avant de confirmer la suppression. (SITES-24772)
 * Les cartes zone de travail n’exposent plus d’images et de liens d’en-tête distincts menant à la même destination. Un lien unique réduit les arrêts de clavier en double et les annonces répétées du lecteur d’écran. (SITES-24947)
 * La vue Liste affiche désormais le bouton de déplacement manuel avec une plus grande visibilité visuelle. La mise à jour de la taille, de l’épaisseur et du contraste de l’icône facilite la localisation et l’utilisation du contrôle. (SITES-24951)
-* Les boutons d’en-tête fournissent désormais des noms accessibles concis : Recherche, Applications, Aide, Boîte de réception et Utilisateur. Les lecteurs d’écran n’annoncent plus de termes redondants tels que « cliquable » ou « graphique » lors de la navigation au clavier. (SITES-24715)
+* Les boutons d’en-tête fournissent désormais des noms accessibles concis : Recherche, Applications, Aide, Boîte de réception et Compte. Les lecteurs d’écran n’annoncent plus de termes redondants tels que « cliquable » ou « graphique » lors de la navigation au clavier. (SITES-24715)
 * Les liens dans la navigation de l’application affichent désormais une accentuation visuelle plus forte. Une taille et un poids de texte accrus améliorent la lisibilité pour les utilisateurs présentant une faible vision ou des différences de vision des couleurs. (SITES-24723)
 * Les liens de la boîte de réception utilisent désormais le balisage de liste sémantique. Les lecteurs d’écran peuvent identifier les liens en tant que groupe associé, annoncer le nombre d’éléments et prendre en charge une navigation plus efficace. (SITES-24730)
 * Les commandes d’info-bulles de la boîte de dialogue Préférences utilisateur exposent désormais des noms accessibles descriptifs. Les lecteurs d’écran annoncent l’objectif de chaque contrôle au lieu de dire « vide » avant de lire le contenu de l’info-bulle. (SITES-24732)
 * Chaque repère de rail de filtre comprend désormais un libellé accessible unique. Les lecteurs d’écran peuvent distinguer le rail de filtre des autres régions de page et l’identifier lors de la navigation. (SITES-24686)
 * Les boîtes de dialogue de l’éditeur séparent désormais les boutons Aide et Activer/désactiver le plein écran de l’élément d’en-tête. Les lecteurs d’écran identifient ces commandes interactives avec précision et ne les annoncent plus comme des en-têtes. (SITES-24696)
 * Le bouton Rapport CSV avertit désormais les utilisateurs avant d’ouvrir un nouvel onglet du navigateur. Son libellé accessible communique le comportement aux utilisateurs d’un lecteur d’écran ou d’un clavier avant l’activation. (SITES-24704)
-* Le rail de filtre charge désormais les libellés pour les recherches enregistrées et Sélectionner le répertoire de recherche de manière cohérente. Le bouton Filtres n’insère plus d’éléments de libellé lors des interactions de sélection, de clavier ou de souris. (SITES-24706)
+* Le rail de filtrage charge désormais de manière cohérente les libellés des recherches enregistrées et du répertoire de recherche Select. Le bouton Filtres n’insère plus d’éléments de libellé lors des interactions de sélection, de clavier ou de souris. (SITES-24706)
 * Les boutons Fermer et Supprimer l’emplacement fournissent désormais des cibles tactiles plus grandes. Les utilisateurs peuvent activer l’un des contrôles de manière plus fiable sans sélectionner d’éléments adjacents. (SITES-24530)
 * Le bouton Supprimer l’emplacement et son indicateur de focus répondent désormais aux exigences de contraste minimales. Un contraste plus fort permet aux utilisateurs d’identifier la commande et de suivre le focus au clavier. (SITES-24531)
 * Les iFrames d’éditeur incluent désormais des titres descriptifs sur la zone de travail, les rails latéraux, les boîtes de dialogue de composant et l’aperçu de la disposition. Les lecteurs d’écran peuvent identifier chaque image lorsque le focus y entre. (SITES-24650)
@@ -485,7 +485,7 @@ Les projets de traduction conservent désormais un statut précis au fur et à m
 #### Interface d’utilisation{#foundation-ui-65-lts-sp3}
 
 * Le libellé Pays/zone géographique s’affiche désormais dans la langue d’interface sélectionnée. Les interfaces localisées n’affichent plus le libellé anglais. (NPR-43883)
-* La sélection d’une page sœur active désormais **Sélectionner** dans les sélecteurs de chemin d’accès multichamp composite. Les auteurs peuvent confirmer le nouveau chemin d’accès sans agrandir la fenêtre du navigateur ou répéter la sélection. (GRANITE-69323)
+* La sélection d’une page sœur active désormais **Select** dans les sélecteurs de chemin d’accès multichamp composite. Les auteurs peuvent confirmer le nouveau chemin d’accès sans agrandir la fenêtre du navigateur ou répéter la sélection. (GRANITE-69323)
 
 
 <!-- #### WCM{#foundation-wcm-65-lts-sp3} -->
@@ -552,8 +552,8 @@ Voir également [Mise à jour de la version AEM Uber Jar](/help/sites-deploying/
 
 Application : clients AEM 6.5 LTS (On-Premise) installant le pack de services 3 (SP3). Le SP3 est fourni sous la forme d’un fichier JAR Quickstart.
 
-**Pourquoi cette pratique de mise à niveau est importante**
-Le SP2 pour AEM 6.5 LTS est fourni sous la forme d’un fichier JAR de démarrage rapide plutôt que d’un fichier ZIP à installer via le gestionnaire de modules. Les clients On-Premise effectuent une mise à niveau en remplaçant le fichier JAR de démarrage rapide, en l’extrayant et en redémarrant. Cette méthode est cohérente avec la procédure de mise à niveau standard d’Adobe.
+**Importance de cette pratique de mise à niveau**
+Le SP2 pour AEM 6.5 LTS est fourni sous la forme d’un fichier JAR de démarrage rapide plutôt que d’un fichier ZIP à installer via le gestionnaire de modules. Les clients On-Premise effectuent une mise à niveau en remplaçant le fichier JAR Quickstart, en le décompressant et en redémarrant. Cette méthode est cohérente avec la procédure de mise à niveau standard d’Adobe.
 
 
 **Flux de mise à niveau recommandé (création ou publication)**
@@ -676,7 +676,7 @@ La compression en ligne peut corrompre le référentiel JCR avec un `SegmentNotF
 
 1. Installez le [correctif](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq660/hotfixes/granite-74457/cq-6.5.lts.3-hotfix-GRANITE-74457-1.0.zip) à partir de la distribution logicielle. Il comprend un lot `oak-segment-tar` de bas niveau, de sorte que l’instance redémarre après l’installation (prévoyez un temps d’arrêt).
 1. Définissez la propriété système `oak.segment.cleanup.skipDanglingFutureReclaim=true` lorsque vous démarrez AEM. Cet indicateur est requis au démarrage d’AEM et non lors de l’exécution du compactage hors ligne.
-1. Pour toute opération `oak-run`, utilisez le fichier jar [`oak-run` 2.4.1-B002 &#x200B;](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq660/hotfixes/granite-74457/oak-run-2.4.1-B002.jar) correspondant de la distribution logicielle.
+1. Pour toute opération `oak-run`, utilisez le fichier jar [`oak-run` 2.4.1-B002 ](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq660/hotfixes/granite-74457/oak-run-2.4.1-B002.jar) correspondant de la distribution logicielle.
 
 ### AEM Forms
 
@@ -708,7 +708,7 @@ Pour utiliser les fonctionnalités suivantes, installez le package `cq-dam-cfm-i
 Téléchargez le package d’index [cq-dam-cfm-indices](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fcq-dam-cfm-indices-1.1.5.zip) à partir du portail de distribution logicielle Adobe.
 
 
-&#x200B;###
+###
 
 ### Échec de connexion à Dispatcher avec la fonction SSL uniquement (corrigé dans AEM 6.5 LTS SP1 et versions ultérieures){#ssl-only-feature}
 
