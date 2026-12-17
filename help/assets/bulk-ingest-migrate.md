@@ -23,10 +23,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: dd1d037184843dabe9259faf18ece6c02cab80ea
 workflow-type: tm+mt
-source-wordcount: '422'
-ht-degree: 100%
+source-wordcount: '420'
+ht-degree: 90%
 ---
 # Installation du pack de fonctionnalités 18912 pour la migration de ressources en bloc{#installing-feature-pack-for-bulk-asset-migration}
 
@@ -46,9 +46,9 @@ Consultez également la section [Configuration de Dynamic Media en mode Scene7]
 
 **Pour installer le pack de fonctionnalités 18912 pour la migration en bloc de ressources :**
 
-1. Dans votre instance Experience Manager, accédez à **[!UICONTROL Outils]** > **[!UICONTROL Sécurité]** > **[!UICONTROL Utilisateurs]** et sélectionnez **[!UICONTROL Créer un utilisateur]**. Cet utilisateur de service doit disposer des autorisations de *lecture/écriture* sur `/content/dam.`.
-1. Dans les champs **[!UICONTROL ID]** et **[!UICONTROL Mot de passe]** , saisissez un nom d’utilisateur ou d’utilisatrice et un mot de passe, par exemple : **Utilisateur FTP**. Ce nom apparaît dans la chronologie en tant qu’utilisateur ou utilisatrice ayant créé la ressource. Lorsqu’une ressource est chargée à partir du FTP, elle est considérée comme créée lorsqu’elle est chargée sur le serveur FTP et envoyée vers Experience Manager.
-1. Contactez l’[assistance clientèle Adobe pour Experience Manager](https://experienceleague.adobe.com/fr?support-solution=General&lang=fr#support) pour demander l’accès au pack de fonctionnalités 18912 pour le téléchargement. Vous aurez peut-être besoin des informations suivantes lorsque vous contactez l’assistance :
+1. Dans votre instance Experience Manager, accédez à **[!UICONTROL Outils]** > **[!UICONTROL Sécurité]** > **[!UICONTROL Utilisateurs]** et sélectionnez **[!UICONTROL Créer un utilisateur]**. Cet utilisateur de service doit disposer des autorisations de *lecture/écriture* sur `/content/dam.`.
+1. Dans les champs **[!UICONTROL ID]** et **[!UICONTROL Mot de passe]**, saisissez un nom d&#39;utilisateur et un mot de passe ; par exemple, **ftp-user**. Ce nom apparaît dans la chronologie en tant qu’utilisateur ou utilisatrice ayant créé la ressource. Lorsqu’une ressource est chargée à partir du FTP, elle est considérée comme créée lorsqu’elle est chargée sur le serveur FTP et envoyée vers Experience Manager.
+1. Contactez l’[assistance clientèle Adobe pour Experience Manager](https://experienceleague.adobe.com/fr?support-solution=General&lang=fr#support) pour demander l’accès au pack de fonctionnalités 18912 pour le téléchargement. Vous avez besoin des informations suivantes lorsque vous contactez l’assistance :
 
    * L’adresse IP du serveur de l’instance de création, y compris le numéro de port (4502 par défaut)
    * Le nom d’utilisateur et le mot de passe du service Experience Manager de l’étape précédente
@@ -56,4 +56,4 @@ Consultez également la section [Configuration de Dynamic Media en mode Scene7]
 1. L’assistance clientèle d’Adobe pour Experience Manager vous fournit les informations d’identification au FTP et l’accès au pack de fonctionnalités 18912.
 1. Une fois reçu le pack de fonctionnalités 18912, installez-le.
 
-   Pour plus d’informations sur l’utilisation des packages et de la distribution logicielle dans Experience Manager, consultez ](/help/sites-administering/package-manager.md)Utilisation des packages[.
+   Pour plus d’informations sur l’utilisation des packages et de la distribution logicielle dans Experience Manager, consultez [&#128279;](/help/sites-administering/package-manager.md)Utilisation des packages.

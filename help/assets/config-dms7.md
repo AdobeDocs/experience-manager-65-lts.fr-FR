@@ -24,14 +24,14 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: 8195d9ca3e7bf4beda02a52a0c1c4fc191e300cf
 workflow-type: tm+mt
-source-wordcount: '6652'
-ht-degree: 98%
+source-wordcount: '6526'
+ht-degree: 81%
 ---
 # Configuration de Dynamic Media en mode Scene7{#configuring-dynamic-media-scene-mode}
 
-Si vous utilisez Adobe Experience Manager configuré pour différents environnements, tels que le développement, la préproduction et la production, configurez les services cloud Dynamic Media pour chacun de ces environnements.
+Si vous utilisez Adobe Experience Manager dans différents environnements, configurez les services cloud Dynamic Media pour chacun d’eux.
 
 ## Diagramme de l’architecture de Dynamic Media : mode Scene7 {#architecture-diagram-of-dynamic-media-scene-mode}
 
@@ -40,7 +40,7 @@ Le diagramme d’architecture suivant décrit le fonctionnement de Dynamic Media
 Avec la nouvelle architecture, Experience Manager est responsable des ressources issues de sources originales et des synchronisations avec Dynamic Media pour le traitement et la publication des ressources :
 
 1. Lorsque la ressource source principale est chargée dans Experience Manager, elle est répliquée vers Dynamic Media. À ce stade, Dynamic Media gère l’intégralité du traitement des ressources et de la génération du rendu, comme le codage vidéo et les variantes dynamiques d’une image.
-(Dans Dynamic Media en mode Scene7, la taille du fichier de chargement par défaut est de 2 Go ou moins. Pour activer des tailles de fichier de chargement allant de 2 Go à 15 Go, consultez [(Facultatif) Configurer Dynamic Media en mode Scene7 pour le chargement de ressources d’une taille supérieure à 2 Go](#optional-config-dms7-assets-larger-than-2gb).)
+(Dynamic Media - Mode Scene7 par défaut, 2 Go ou moins est autorisé. Pour activer les chargements jusqu’à 15 Go, consultez [&#x200B; (Facultatif) Configurer Dynamic Media en mode Scene7 pour le chargement de ressources d’une taille supérieure à 2 Go](#optional-config-dms7-assets-larger-than-2gb).)
 1. Une fois les rendus générés, Experience Manager peut accéder en toute sécurité aux rendus Dynamic Media distants et les prévisualiser (aucune donnée binaire n’est renvoyée à l’instance Experience Manager).
 1. Une fois que le contenu est prêt à être publié et approuvé, il déclenche l’envoi du contenu par le service Dynamic Media vers les serveurs de diffusion et la mise en cache du contenu sur le réseau de diffusion de contenu (CDN).
 
@@ -48,7 +48,7 @@ Avec la nouvelle architecture, Experience Manager est responsable des ressource
 
 >[!IMPORTANT]
 >
->Les fonctionnalités de la liste suivante nécessitent que vous utilisiez le réseau de diffusion de contenu prêt à l’emploi fourni avec Dynamic Media d’Adobe Experience Manager. Les autres réseaux de diffusion de contenu personnalisés ne sont pas pris en charge avec ces fonctionnalités.
+>Les fonctionnalités de la liste suivante nécessitent que vous utilisiez le réseau CDN standard fourni avec Adobe Experience Manager - Dynamic Media. Les autres réseaux de diffusion de contenu personnalisés ne sont pas pris en charge avec ces fonctionnalités.
 >
 >* [Imagerie dynamique](/help/assets/imaging-faq.md)
 >* [Invalidation du cache](/help/assets/invalidate-cdn-cache-dynamic-media.md)
@@ -59,13 +59,13 @@ Avec la nouvelle architecture, Experience Manager est responsable des ressource
 
 ## Activation de Dynamic Media en mode Scene7 {#enabling-dynamic-media-in-scene-mode}
 
-Par défaut, [Dynamic Media](https://business.adobe.com/fr/products/experience-manager/assets/dynamic-media.html) est désactivé. Pour tirer parti des fonctionnalités de Dynamic Media, vous devez l’activer.
+Par défaut, Adobe désactive [Dynamic Media](https://business.adobe.com/fr/products/experience-manager/assets/dynamic-media.html). Pour utiliser les fonctionnalités Dynamic Media, vous devez l’activer.
 
 >[!WARNING]
 >
->Dynamic Media en mode Scene7 n’est destiné qu’à l’*Instance de création de Experience Manager uniquement*. Par conséquent, vous devez configurer `runmode=dynamicmedia_scene7` sur l’instance de création du Experience Manager, et *non* sur l’instance de publication du Experience Manager.
+>Dynamic Media en mode Scene7 n’est destiné qu’à l’*Instance de création de Experience Manager uniquement*. Par conséquent, vous devez configurer `runmode=dynamicmedia_scene7` sur l’instance d’auteur Experience Manager, plutôt que sur l’instance de publication Experience Manager.
 
-Pour activer Dynamic Media, démarrez Experience Manager en mode d’exécution `dynamicmedia_scene7` à partir de la ligne de commande en saisissant ce qui suit dans une fenêtre de terminal (l’exemple de port utilisé est 4502) :
+Pour activer Dynamic Media, configurez Experience Manager en mode d’exécution `dynamicmedia_scene7` à partir de la ligne de commande en saisissant ce qui suit dans une fenêtre de terminal (l’exemple de port utilisé est 4502) :
 
 ```shell {.line-numbers}
 java -Xms4096m -Xmx4096m -Doak.queryLimitInMemory=500000 -Doak.queryLimitReads=500000 -jar cq-quickstart-6.5.0.jar -gui -r author,dynamicmedia_scene7 -p 4502
@@ -91,7 +91,7 @@ Pour migrer des paramètres prédéfinis de visionneuse et des configurations pe
 
 L’installation du pack de fonctionnalités 18912 est *facultative*.
 
-Le pack de fonctionnalités 18912 vous permet soit d’ingérer des ressources par FTP en bloc, soit de migrer des ressources de Dynamic Media en mode hybride ou de Dynamic Media Classic vers Dynamic Media en mode Scene7 sur Experience Manager. Il est disponible à partir d’[Adobe Professional Services](https://business.adobe.com/fr/customers/consulting-services/main.html).
+Le pack de fonctionnalités 18912 vous permet d’ingérer des ressources en bloc par FTP ou de migrer des ressources de Dynamic Media en mode hybride ou Dynamic Media Classic vers Dynamic Media en mode Scene7 sur Experience Manager. Il est disponible à partir d’[Adobe Professional Services](https://business.adobe.com/fr/customers/consulting-services/main.html).
 
 Consultez [Installer le Pack de fonctionnalités 18912 pour la migration de ressources en masse](/help/assets/bulk-ingest-migrate.md) pour plus d’informations.
 
@@ -107,7 +107,7 @@ Consultez [Installer le Pack de fonctionnalités 18912 pour la migration de res
 
 1. Dans Experience Manager en mode Création, sélectionnez le logo d’Experience Manager pour accéder à la console de navigation globale, sélectionnez l’icône Outils, puis accédez à **[!UICONTROL Services cloud]** > **[!UICONTROL Configuration Dynamic Media]**.
 1. Sur la page du navigateur de configuration Dynamic Media, dans le volet de gauche, sélectionnez **[!UICONTROL global]**. Ne sélectionnez pas l’icône de dossier située à gauche de **[!UICONTROL global]**. Sélectionnez ensuite **[!UICONTROL Créer]**.
-1. Sur la page **[!UICONTROL Créer une configuration Dynamic Media]**, saisissez un titre, l’adresse email du compte Dynamic Media et un mot de passe, puis sélectionnez votre région. Ces informations vous sont fournies par Adobe dans l’e-mail de mise en service. Contactez l’assistance clientèle Adobe si vous n’avez pas reçu cet e-mail.
+1. Sur la page **[!UICONTROL Créer une configuration Dynamic Media]**, saisissez un titre, l’adresse email du compte Dynamic Media et un mot de passe, puis sélectionnez votre région. Adobe fournit ces informations dans l’e-mail de mise en service. Contactez l’assistance clientèle Adobe si vous n’avez pas reçu cet e-mail.
 
    Sélectionnez **[!UICONTROL Connexion à Dynamic Media]**.
 
@@ -120,13 +120,13 @@ Consultez [Installer le Pack de fonctionnalités 18912 pour la migration de res
 
    Le champ **[!UICONTROL Mot de passe actuel]** est délibérément prérempli et masqué vis-à-vis des interactions.
 
-   Si nécessaire, vous pouvez vérifier l’orthographe d’un mot de passe saisi en sélectionnant l’icône en forme d’œil pour l’afficher. Sélectionnez de nouveau l’icône pour le masquer.
+   Si nécessaire, vous pouvez vérifier l’orthographe d’un mot de passe saisi en sélectionnant l’icône de mot de passe pour l’afficher. Sélectionnez de nouveau l’icône pour le masquer.
 
 1. Dans le champ **[!UICONTROL Répéter le mot de passe]**, saisissez une deuxième fois le nouveau mot de passe, puis sélectionnez **[!UICONTROL Terminé]**.
 
    Le nouveau mot de passe est enregistré si vous sélectionnez **[!UICONTROL Enregistrer]** dans l’angle supérieur droit de la page **[!UICONTROL Créer une configuration Dynamic Media]**.
 
-   Si vous avez sélectionné **[!UICONTROL Annuler]** dans la boîte de dialogue **[!UICONTROL Modifier le mot de passe]**, vous devez toujours saisir un nouveau mot de passe lorsque vous enregistrez la configuration Dynamic Media qui vient d’être créée.
+   Si vous sélectionnez **[!UICONTROL Annuler]** dans la boîte de dialogue **[!UICONTROL Modifier le mot de passe]**, vous devez toujours saisir un nouveau mot de passe lorsque vous enregistrez la nouvelle configuration Dynamic Media.
 
    Voir aussi [Modifier le mot de passe pour Dynamic Media](#change-dm-password).
 
@@ -149,15 +149,15 @@ Consultez [Installer le Pack de fonctionnalités 18912 pour la migration de res
 
        ![Case Répliquer les métadonnées après publication sur Dynamic Media](assets-dm/replicate-metadata-setting.png)
 
-     * **[!UICONTROL Publication sélective]** Cette option vous permet de contrôler les dossiers publiés dans Dynamic Media. Il vous permet d’utiliser des fonctionnalités telles que le recadrage intelligent ou les rendus dynamiques, ou de déterminer les dossiers qui sont publiés exclusivement dans Experience Manager à des fins de prévisualisation. Ces mêmes ressources ne sont *pas* publiées dans Dynamic Media pour diffusion dans le domaine public.<br>Vous pouvez définir cette option ici dans la **[!UICONTROL Configuration du cloud Dynamic Media]** ou, si vous préférez, vous pouvez choisir de définir cette option au niveau du dossier, dans la section **[!UICONTROL Propriétés]**.<br>Voir [Utilisation de la publication sélective dans Dynamic Media](/help/assets/selective-publishing.md).<br>Si vous modifiez cette configuration par la suite, ou au niveau du dossier, ces modifications n’affectent que les nouvelles ressources que vous chargez à partir de ce moment-là. Le statut de publication des ressources existantes dans le dossier reste tel quel jusqu’à ce que vous modifiiez manuellement ces ressources à partir de la boîte de dialogue **[!UICONTROL Publication rapide]** ou **[!UICONTROL Gérer la publication]**.
+     * **[!UICONTROL Publication sélective]** Cette option vous permet de contrôler les dossiers publiés dans Dynamic Media. Il vous permet d’utiliser des fonctionnalités telles que le recadrage intelligent ou les rendus dynamiques, ou de déterminer les dossiers qui sont publiés exclusivement dans Experience Manager à des fins de prévisualisation. Ces mêmes ressources ne sont *pas* publiées dans Dynamic Media pour diffusion dans le domaine public.<br>Vous pouvez définir cette option ici dans la **[!UICONTROL configuration du cloud Dynamic Media]** ou, si vous préférez, vous pouvez choisir de définir cette option au niveau du dossier, dans les **[!UICONTROL Propriétés]** d’un dossier.<br>Voir [Utilisation de la publication sélective dans Dynamic Media](/help/assets/selective-publishing.md).<br>Si vous modifiez cette configuration par la suite, ou au niveau du dossier, ces modifications n’affectent que les nouvelles ressources que vous chargez à partir de ce moment-là. Le statut de publication des ressources existantes dans le dossier reste tel quel jusqu’à ce que vous modifiiez manuellement ces ressources à partir de la boîte de dialogue **[!UICONTROL Publication rapide]** ou **[!UICONTROL Gérer la publication]**.
 
    * **[!UICONTROL Serveur d’aperçu sécurisé]** : permet de définir le chemin URL de votre serveur d’aperçu des rendus sécurisé. Ainsi, une fois les rendus générés, Experience Manager peut accéder en toute sécurité aux rendus Dynamic Media distants et les prévisualiser (aucune donnée binaire n’est renvoyée à l’instance Experience Manager).
      À moins que vous ayez pris des dispositions spéciales pour utiliser le serveur de votre entreprise ou un serveur spécial, Adobe vous conseille de conserver ce paramètre tel que spécifié.
 
-   * **[!UICONTROL Synchroniser tout le contenu]** : <!-- NEW OPTION, CQDOC-15371, Added March 4, 2020-->sélectionné par défaut. Désélectionnez cette option si vous souhaitez inclure ou exclure des ressources de la synchronisation avec Dynamic Media. La désélection de cette option vous permet de choisir l’un des deux modes de synchronisation Dynamic Media :
+   * **[!UICONTROL Synchroniser tout le contenu]** : <!-- NEW OPTION, CQDOC-15371, Added March 4, 2020-->sélectionné par défaut. Désélectionnez cette option si vous souhaitez inclure ou exclure des ressources de la synchronisation avec Dynamic Media de manière sélective. En désactivant cette option, vous pouvez choisir parmi les deux modes de synchronisation Dynamic Media suivants :
 
    * **[!UICONTROL Mode de synchronisation Dynamic Media]**
-     * **[!UICONTROL Activé par défaut]** : la configuration s’applique par défaut à tous les dossiers, sauf si vous marquez un dossier spécifique à exclure. <!-- you can then deselect the folders that you do not want the configuration applied to.-->
+     * **[!UICONTROL Activé par défaut]** - Le système applique par défaut la configuration à tous les dossiers, sauf si vous marquez un dossier spécifique à exclure. <!-- you can then deselect the folders that you do not want the configuration applied to.-->
      * **[!UICONTROL Désactivé par défaut]** : la configuration n’est appliquée à aucun dossier tant que vous ne marquez pas explicitement un dossier sélectionné pour synchronisation avec Dynamic Media.
        Pour marquer un dossier sélectionné afin de le synchroniser avec Dynamic Media, sélectionnez un dossier de ressources, puis, dans la barre d’outils, sélectionnez **[!UICONTROL Propriétés]**. Sous l’onglet **[!UICONTROL Détails]**, dans la liste déroulante **[!UICONTROL Mode de synchronisation Dynamic Media]**, choisissez l’une des trois options suivantes. Une fois le choix effectué, sélectionnez **[!UICONTROL Enregistrer]**. *À retenir : ces trois options ne sont pas disponibles si vous avez sélectionné&#x200B;**[!UICONTROL Synchroniser tout le contenu]**&#x200B;plus tôt.* Voir aussi [Utilisation de la publication sélective au niveau des dossiers dans Dynamic Media](/help/assets/selective-publishing.md).
        * **[!UICONTROL Hérité]** : aucune valeur de synchronisation explicite sur le dossier. Au lieu de cela, le dossier hérite de la valeur de synchronisation de l’un de ses dossiers ancêtres ou du mode par défaut dans la configuration du cloud. Le statut détaillé de l’héritage s’affiche par le biais d’une info-bulle.
@@ -171,9 +171,9 @@ Consultez [Installer le Pack de fonctionnalités 18912 pour la migration de res
    >Une fois qu’une ressource est activée, toutes les mises à jour sont immédiatement publiées en direct sur la diffusion S7.
 
 1. Sélectionnez **[!UICONTROL Enregistrer]**.
-1. Pour prévisualiser en toute sécurité le contenu Dynamic Media avant qu’il ne soit publié, l’instance auteur Experience Manager utilise la validation basée sur les jetons et donc l’auteur Experience Manager prévisualise le contenu Dynamic Media par défaut. Cependant, vous pouvez également placer en liste autorisée d’autres adresses IP pour permettre aux utilisateurs d’accéder à l’aperçu sécurisé du contenu. Pour configurer cette action dans Experience Manager, consultez [Configurer la publication Dynamic Media pour le serveur d’image - Onglet Sécurité](/help/assets/dm-publish-settings.md#security-tab).
+1. Pour prévisualiser le contenu Dynamic Media en toute sécurité avant qu’il ne soit publié, l’instance de création Experience Manager utilise la validation basée sur les jetons. Par conséquent, l’instance de création Experience Manager prévisualise le contenu Dynamic Media par défaut. Cependant, vous pouvez également placer en liste autorisée d’autres adresses IP pour permettre aux utilisateurs d’accéder à l’aperçu sécurisé du contenu. Pour configurer cette action dans Experience Manager, consultez [Configurer la publication Dynamic Media pour le serveur d’image - Onglet Sécurité](/help/assets/dm-publish-settings.md#security-tab).
 
-Si vous souhaitez personnaliser davantage votre configuration, en activant par exemple les autorisations de liste de contrôles d’accès (ACL), vous pouvez éventuellement effectuer l’une des tâches de la rubrique [(Facultatif) Configuration des paramètres avancés dans Dynamic Media en mode Scene7](#optional-configuring-advanced-settings-in-dynamic-media-scene-mode).
+Pour personnaliser votre configuration, comme activer les autorisations ACL, effectuez les tâches de la rubrique [(Facultatif) Configuration de paramètres avancés dans Dynamic Media en mode Scene7](#optional-configuring-advanced-settings-in-dynamic-media-scene-mode).
 
 <!--
 1. To securely preview Dynamic Media content before it gets published, Experience Manager uses token-based validation and hence Experience Manager Author previews Dynamic Media content by default. However, you can *allowlist* more IPs to provide users access to securely preview content. To set up this action in Experience Manager, see [Configure Dynamic Media Publish Setup for Image Server - Security tab](/help/assets/dm-publish-settings.md#security-tab).     * In Experience Manager Author mode, select the Experience Manager logo to access the global navigation console.
@@ -198,11 +198,11 @@ Le mot de passe doit contenir au moins une occurrence de chacun des types de car
 * Nombre
 * Caractère spécial : `# $ & . - _ : { }`
 
-Si nécessaire, vous pouvez vérifier l’orthographe d’un mot de passe saisi en sélectionnant l’icône en forme d’œil pour l’afficher. Sélectionnez de nouveau l’icône pour le masquer.
+Si nécessaire, vous pouvez vérifier l’orthographe d’un mot de passe saisi en sélectionnant l’icône de mot de passe pour l’afficher. Sélectionnez de nouveau l’icône pour le masquer.
 
 Le mot de passe modifié est enregistré lorsque vous sélectionnez **[!UICONTROL Enregistrer]** dans l’angle supérieur droit de la page **[!UICONTROL Modifier la configuration Dynamic Media]**.
 
-**Modification du mot de passe pour Dynamic Media :**
+**Pour modifier le mot de passe de Dynamic Media :**
 
 1. En mode création d’Experience Manager, sélectionnez le logo d’Experience Manager pour accéder à la console de navigation globale.
 1. Sur le côté gauche de la console, sélectionnez l’icône Outils, puis **[!UICONTROL Services Cloud] > [!UICONTROL Configuration Dynamic Media]**.
@@ -220,7 +220,7 @@ Le mot de passe modifié est enregistré lorsque vous sélectionnez **[!UICONTRO
 
 ## (Facultatif) Configuration de paramètres avancés dans Dynamic Media en mode Scene7 {#optional-configuring-advanced-settings-in-dynamic-media-scene-mode}
 
-Si vous souhaitez personnaliser davantage l’installation et la configuration de Dynamic Media en mode Scene7, ou en optimiser les performances, vous pouvez effectuer une ou plusieurs des tâches *facultatives* suivantes :
+Si vous souhaitez personnaliser davantage la configuration et l’installation de Dynamic Media en mode Scene7, ou en optimiser les performances, vous pouvez effectuer une ou plusieurs des *tâches facultatives* suivantes :
 
 * [(Facultatif) Activer les autorisations ACL dans le mode Dynamic Media - Scene7](#optional-enable-acl)
 
@@ -228,9 +228,9 @@ Si vous souhaitez personnaliser davantage l’installation et la configuration d
 
 * [(Facultatif) Installation et configuration des paramètres de Dynamic Media en mode Scene7](#optional-setup-and-configuration-of-dynamic-media-scene7-mode-settings)
 
-* [(Facultatif) Optimiser les performances de Dynamic Media en mode Scene7](#optional-tuning-the-performance-of-dynamic-media-scene-mode)
+* [(Facultatif) Optimisation des performances de Dynamic Media en mode Scene7](#optional-tuning-the-performance-of-dynamic-media-scene-mode)
 
-* [(Facultatif) Filtrage des ressources en vue de la réplication](#optional-filtering-assets-for-replication)
+* [(Facultatif) Filtrer Assets pour la réplication](#optional-filtering-assets-for-replication)
 
 ### (Facultatif) Activer les autorisations de liste de contrôle d’accès dans le mode Dynamic Media - Scene7 {#optional-enable-acl}
 
@@ -265,7 +265,7 @@ Dans Dynamic Media en mode Scene7, la taille de fichier de chargement de ressou
 
 Si vous avez l’intention d’utiliser cette fonction, tenez compte des conditions préalables et des points suivants :
 
-* Vous devez exécuter Experience Manager 6.5 LTS en mode Dynamic Media - Scene7.
+* Exécutez Experience Manager 6.5 LTS en mode Dynamic Media - Scene7.
 * Cette fonctionnalité de chargement volumineuse n’est prise en charge que pour les clients [*Managed Services*](https://business.adobe.com/fr/products/experience-manager/managed-services.html).
 * Assurez-vous que votre instance d’Experience Manager est configurée avec le stockage Azure Blob Amazon S3 ou Microsoft®.
 
@@ -278,7 +278,7 @@ Si vous avez l’intention d’utiliser cette fonction, tenez compte des conditi
   Pour activer le téléchargement Direct Binary Access, définissez la propriété `presignedHttpDownloadURIExpirySeconds > 0` dans la configuration du magasin de données. La valeur doit être suffisamment longue pour télécharger des fichiers binaires plus volumineux et éventuellement effectuer une nouvelle tentative.
 
 * Les ressources de plus de 15 Go ne sont pas chargées. (La limite de taille est définie à l’étape 8 ci-dessous.)
-* Lorsque workflow de ressources **[!UICONTROL Retraitement Dynamic Media]** est déclenché sur un dossier, il retraite toutes les ressources volumineuses qui sont déjà synchronisées avec Dynamic Media. Toutefois, si des ressources volumineuses ne sont pas encore synchronisées dans le dossier, elles ne sont pas chargées. Par conséquent, pour synchroniser les ressources volumineuses existantes dans Dynamic Media, vous pouvez exécuter le workflow de ressources **[!UICONTROL Retraitement Dynamic Media]** sur des ressources individuelles.
+* Lorsque le workflow **[!UICONTROL Retraitement Dynamic Media]** d’Assets est déclenché sur un dossier, il retraite toutes les ressources volumineuses qui sont déjà synchronisées avec Dynamic Media. Toutefois, si des ressources volumineuses ne sont pas encore synchronisées dans le dossier, elles ne sont pas chargées. Par conséquent, pour synchroniser les ressources volumineuses existantes dans Dynamic Media, vous pouvez exécuter le workflow **[!UICONTROL Retraitement Dynamic Media]** d’Assets sur des ressources individuelles.
 
 **Pour configurer Dynamic Media en mode Scene7 pour le chargement de ressources de plus de 2 Go :**
 
@@ -317,7 +317,7 @@ Vous pouvez saisir une valeur allant jusqu’à 15 Go (`2013265920` octets). D
 
 1. Dans le coin supérieur gauche de fenêtre CRXDE Lite, sélectionnez **[!UICONTROL Tout enregistrer]**.
 
-   *Définissez maintenant le délai d’expiration pour le gestionnaire de tâches de processus externe de workflow Adobe Granite en procédant comme suit :*
+   *Définissez le délai d’expiration du gestionnaire de tâches de processus externe de workflow Adobe Granite en procédant comme suit :*
 
 1. Dans Experience Manager, sélectionnez le logo d’Experience Manager pour accéder à la console de navigation globale.
 1. Effectuez l’une des opérations suivantes :
@@ -334,7 +334,7 @@ Vous pouvez saisir une valeur allant jusqu’à 15 Go (`2013265920` octets). D
 
 1. Dans l’angle inférieur droit de la boîte de dialogue, sélectionnez **[!UICONTROL Enregistrer]**.
 
-   *Définissez maintenant le délai d’expiration de l’étape de processus Chargement de binaire direct Scene7 en procédant comme suit :*
+   *Définissez le délai d’expiration de l’étape de processus Chargement de binaires directs Scene7 en procédant comme suit :*
 
 1. Dans Experience Manager, sélectionnez le logo d’Experience Manager pour accéder à la console de navigation globale.
 1. Accédez à **[!UICONTROL Outils]** > **[!UICONTROL Workflows]** > **[!UICONTROL Modèles]**.
@@ -381,7 +381,7 @@ Consultez [Configuration des paramètres d’image prédéfinis](/help/assets/ma
 
 #### Modification des types MIME pour les formats pris en charge {#editing-mime-types-for-supported-formats}
 
-Vous pouvez définir les types de ressources traités par Dynamic Media et personnaliser les paramètres de traitement des ressources avancés. Vous pouvez, par exemple, spécifier les paramètres de traitement des ressources de façon à ce qu’ils effectuent les opérations suivantes :
+Vous pouvez définir les types de ressources que Dynamic Media traite et personnaliser les paramètres avancés de traitement des ressources. Vous pouvez, par exemple, spécifier les paramètres de traitement des ressources de façon à ce qu’ils effectuent les opérations suivantes :
 
 * Conversion d’un Adobe PDF en ressource de catalogue électronique.
 * Convertissez un document Adobe Photoshop (.PSD) en ressource de modèle de bannière pour la personnalisation.
@@ -402,20 +402,20 @@ Consultez [Chargement de ressources](/help/assets/manage-assets.md#uploading-ass
 1. Sous le dossier mimeTypes, sélectionnez un type MIME.
 1. Sur le côté droit de la page CRXDE Lite, dans la partie inférieure :
 
-   * Double-cliquez sur le champ **[!UICONTROL activé]**. Par défaut, tous les types MIME des ressources sont activés (définis sur **[!UICONTROL true]**), ce qui signifie que les ressources sont synchronisées avec Dynamic Media pour le traitement. Si vous souhaitez exclure ce type MIME de ressource du traitement, définissez ce paramètre sur **[!UICONTROL false]**.
+   * Double-cliquez sur le champ **[!UICONTROL activé]**. Par défaut, tous les types MIME des ressources sont activés (définis sur **[!UICONTROL true]**), ce qui signifie que les ressources sont synchronisées avec Dynamic Media pour le traitement. Si vous souhaitez exclure ce type MIME de ressource du traitement, définissez ce paramètre sur **[!UICONTROL false]**.
 
    * Appuyez deux fois sur **[!UICONTROL jobParam]** pour ouvrir le champ de texte associé. Consultez [Types MIME pris en charge](/help/assets/assets-formats.md#supported-mime-types) pour connaître la liste des valeurs de paramètres de traitement que vous pouvez utiliser pour un type MIME donné.
 
 1. Utilisez l’une des méthodes suivantes :
 
-   * Répétez les étapes 3 et 4 pour modifier d’autres types de MIME.
+   * Répétez les étapes 3 et 4 pour modifier d’autres types MIME.
    * Dans la barre de menus de la page CRXDE Lite, sélectionnez **[!UICONTROL Enregistrer tout]**.
 
 1. Dans l’angle supérieur gauche de la page, sélectionnez **[!UICONTROL CRXDE Lite]** pour revenir à Experience Manager.
 
 #### Ajout de types MIME pour les formats non pris en charge {#adding-mime-types-for-unsupported-formats}
 
-Vous pouvez ajouter des types de MIME personnalisés pour les formats non pris en charge dans Experience Manager Assets. Pour vous assurer qu’un nouveau nœud ajouté dans le CRXDE Lite n’est pas supprimé par Experience Manager, déplacez le type MIME avant `image_`. Assurez-vous également que sa valeur activée est définie sur **[!UICONTROL false]**.
+Vous pouvez ajouter des types de MIME personnalisés pour les formats non pris en charge dans Experience Manager Assets. Assurez-vous qu’Experience Manager ne supprime aucun nouveau nœud ajouté dans CRXDE Lite en plaçant le type MIME avant `image_`. Assurez-vous également que sa valeur activée est définie sur **[!UICONTROL false]**.
 
 **Pour ajouter des types MIME pour des formats non pris en charge :**
 
@@ -427,7 +427,7 @@ Vous pouvez ajouter des types de MIME personnalisés pour les formats non pris e
 
    ![2019-08-02_16-17-29](assets/2019-08-02_16-17-29.png)
 
-1. Sur la page, faites défiler l’écran jusqu’à atteindre *Adobe CQ Scene7 Asset MIME type Service*, comme illustré ci-dessous. À droite du nom, sélectionnez **[!UICONTROL Modifier les valeurs de configuration]** (icône en forme de crayon).
+1. Sur la page, faites défiler l’écran jusqu’au nom *Service de type MIME de ressource Adobe CQ Scene7*, comme illustré dans la capture d’écran suivante. À droite du nom, sélectionnez **[!UICONTROL Modifier les valeurs de configuration]** (icône en forme de crayon).
 
    ![2019-08-02_16-44-56](assets/2019-08-02_16-44-56.png)
 
@@ -435,7 +435,7 @@ Vous pouvez ajouter des types de MIME personnalisés pour les formats non pris e
 
    ![2019-08-02_16-27-27](assets/2019-08-02_16-27-27.png)
 
-1. Entrez `DWG=image/vnd.dwg` dans le champ de texte vide que vous venez d’ajouter.
+1. Saisissez `DWG=image/vnd.dwg` dans le champ de texte que vous avez ajouté.
 
    L’exemple `DWG=image/vnd.dwg` est fourni à titre d’illustration uniquement. Le type MIME que vous ajoutez ici peut être tout autre format non pris en charge.
 
@@ -454,11 +454,11 @@ Vous pouvez ajouter des types de MIME personnalisés pour les formats non pris e
 
    `conf/global/settings/cloudconfigs/dmscene7/jcr:content/mimeTypes`
 
-1. Faites glisser le type MIME `image_vnd.dwg` et déposez-le directement au-dessus de `image_` de l’arborescence, comme dans la capture d’écran suivante.
+1. Faites glisser le type mime `image_vnd.dwg` et déposez-le au-dessus de `image_` dans l’arborescence affichée dans la capture d’écran.
 
    ![crxdelite_cqdoc-14627](assets/crxdelite_cqdoc-14627.png)
 
-1. Avec le type MIME `image_vnd.dwg` toujours sélectionné, dans l’onglet **[!UICONTROL Propriétés]**, au niveau de la ligne **[!UICONTROL activé]**, sous l’en-tête de colonne **[!UICONTROL Valeur]**, double-cliquez sur la valeur pour ouvrir la liste déroulante **[!UICONTROL Valeur]**.
+1. Avec le type MIME `image_vnd.dwg` toujours sélectionné, dans l’onglet **[!UICONTROL Propriétés]**, au niveau de la ligne **[!UICONTROL enabled]**, sous l’en-tête de colonne **[!UICONTROL Valeur]**, double-cliquez sur la valeur pour ouvrir la liste déroulante **[!UICONTROL Valeur]**.
 1. Tapez `false` dans le champ (ou sélectionnez **[!UICONTROL false]** dans la liste déroulante).
 
    ![2019-08-02_16-60-30](assets/2019-08-02_16-60-30.png)
@@ -467,32 +467,32 @@ Vous pouvez ajouter des types de MIME personnalisés pour les formats non pris e
 
 #### Création de paramètres prédéfinis d’ensemble par lot pour générer automatiquement des ensembles d’images et des visionneuses à 360° {#creating-batch-set-presets-to-auto-generate-image-sets-and-spin-sets}
 
-Utilisez les paramètres prédéfinis d’ensemble par lot pour automatiser la création d’ensembles d’images ou d’ensembles de rotation lorsque des ressources sont chargées sur Dynamic Media.
+Pour automatiser la création de visionneuses d’images ou de visionneuses à 360° lorsque des ressources sont chargées vers Dynamic Media, utilisez les paramètres prédéfinis d’ensemble par lot.
 
-Tout d’abord, définissez la convention de nommage pour la façon dont les ressources doivent être regroupées dans un ensemble. Créez ensuite un paramètre prédéfini d’ensemble par lot, qui est un ensemble d’instructions autonomes nommées de manière unique. Il doit définir comment construire la visionneuse à l’aide d’images qui correspondent aux conventions de nommage définies dans la recette de paramètres prédéfinis.
+Tout d’abord, définissez la convention de nommage pour la façon dont les ressources doivent être regroupées dans un ensemble. Créez ensuite un paramètre prédéfini d’ensemble par lot, qui est un ensemble d’instructions indépendantes nommées de manière unique. Il doit définir comment construire la visionneuse à l’aide d’images qui correspondent aux conventions de nommage définies dans la recette de paramètres prédéfinis.
 
 Lorsque vous chargez des fichiers, Dynamic Media crée automatiquement un ensemble avec tous les fichiers qui correspondent à la convention de nommage définie dans les paramètres prédéfinis actifs.
 
 ##### Configuration de l’affectation de nom par défaut
 
-Créez une convention de nommage par défaut qui est utilisée dans n’importe quelle recette de paramètre prédéfini d’ensemble par lot. La convention de nommage par défaut sélectionnée dans la définition de paramètre prédéfini d’ensemble par lot est probablement tout ce dont votre entreprise a besoin pour générer des ensembles par lot. Un paramètre prédéfini d’ensemble par lot est créé pour utiliser la convention de nommage par défaut que vous définissez. Vous pouvez créer autant de paramètres prédéfinis d’ensemble par lot avec d’autres conventions de nommage personnalisées que nécessaire pour un ensemble de contenu particulier lorsqu’il existe une exception au nommage par défaut défini par l’entreprise.
+Créez une convention de nommage par défaut qui est utilisée dans n’importe quelle recette de paramètre prédéfini d’ensemble par lot. La convention de nommage par défaut sélectionnée dans la définition de paramètre prédéfini d’ensemble par lot est suffisante pour que votre entreprise génère des ensembles par lot. Un paramètre prédéfini d’ensemble par lot est créé pour utiliser la convention de nommage par défaut que vous définissez. Créez autant de paramètres prédéfinis d’ensemble par lot avec des conventions de nommage personnalisées que nécessaire lorsqu’ils diffèrent de la valeur par défaut définie par l’entreprise.
 
-Bien que la spécification d’une convention de nommage par défaut ne soit pas nécessaire pour utiliser la fonctionnalité de paramètre prédéfini d’ensemble par lot, il est recommandé d’appliquer une telle convention. Cette pratique permet de définir autant d’éléments de convention de nommage que vous souhaitez, regroupés pour simplifier la création d’ensembles par lot.
+Bien que la configuration d’une convention de nommage par défaut ne soit pas nécessaire pour utiliser la fonctionnalité de paramètre prédéfini d’ensemble par lot, il est recommandé d’utiliser la convention de nommage par défaut. Il vous permet de définir autant d’éléments de votre convention d’affectation des noms que vous souhaitez en regrouper afin de rationaliser la création d’ensembles par lot.
 
 Vous pouvez également utiliser **[!UICONTROL Afficher le code]** sans champ de formulaire. Cet affichage vous permet de définir vos conventions de nommage en utilisant uniquement des expressions régulières.
 
-Deux éléments sont disponibles pour la définition : Correspondance et Nom de base. Ces champs vous permettent de définir tous les éléments d’une convention de nommage et d’identifier la partie de la convention utilisée pour nommer l’ensemble dans lequel ils se trouvent. La convention de nommage individuelle d’une entreprise utilise une ou plusieurs lignes de définition pour chacun de ces éléments. Vous pouvez utiliser autant de lignes que vous le souhaitez pour votre définition unique et les regrouper dans des éléments distincts, par exemple, pour l’image principale, les éléments Couleur, Affichage secondaire et Échantillon.
+Deux éléments sont disponibles pour la définition : Correspondance et Nom de base. Ces champs vous permettent de définir tous les éléments d’une convention de nommage. Ils identifient également la partie de la convention utilisée pour nommer l’ensemble qui les contient. La convention de nommage individuelle d’une entreprise utilise une ou plusieurs lignes de définition pour chacun de ces éléments. Utilisez autant de lignes que nécessaire pour regrouper les définitions dans des éléments, tels que Image principale, Couleur, Autre vue ou Échantillon.
 
 **Pour configurer l’affectation de nom par défaut :**
 
 1. Ouvrez [l’application de bureau Dynamic Media Classic](https://experienceleague.adobe.com/docs/dynamic-media-classic/using/getting-started/signing-out.html?lang=fr#getting-started) puis connectez-vous à votre compte.
 
-   Vos informations d’identification et de connexion vous ont été communiquées par Adobe au moment de la configuration. Si vous ne possédez pas ces informations, contactez le service clientèle d’Adobe.
+   Adobe a fourni vos informations d’identification et de connexion au moment de la configuration. Si vous ne possédez pas ces informations, contactez le service clientèle d’Adobe.
 
 1. Sur la barre de navigation située en haut de la page, accédez à **[!UICONTROL Configuration]** > **[!UICONTROL Configuration de l’application]** > **[!UICONTROL Paramètres prédéfinis d’ensemble par lot]** > **[!UICONTROL Affectation de nom par défaut]**.
 1. Sélectionnez **[!UICONTROL Afficher le formulaire]** ou **[!UICONTROL Afficher le code]** pour indiquer le mode de visualisation et de saisie des informations sur chaque élément.
 
-   Vous pouvez cocher la case **[!UICONTROL Afficher le code]** pour afficher la valeur d’expression régulière qui se crée à côté de vos sélections dans le formulaire. Vous pouvez saisir ou modifier ces valeurs pour définir les éléments de la convention de nommage, si l’affichage du formulaire vous limite pour une raison quelconque. Si vos valeurs ne peuvent pas être analysées dans la vue de formulaire, les champs de formulaire deviennent inactifs.
+   Vous pouvez cocher la case **[!UICONTROL Afficher le code]** pour afficher la valeur d’expression régulière qui se crée à côté de vos sélections dans le formulaire. Vous pouvez saisir ou modifier ces valeurs pour aider à définir les éléments de la convention d’affectation des noms, si l’affichage du formulaire vous limite pour une raison quelconque. Si vos valeurs ne peuvent pas être analysées dans la vue de formulaire, les champs de formulaire deviennent inactifs.
 
    >[!NOTE]
    >
@@ -513,7 +513,7 @@ Deux éléments sont disponibles pour la définition : Correspondance et Nom de
 
 Dynamic Media utilise des paramètres prédéfinis d’ensemble par lot pour organiser les ressources en ensembles d’images (images de remplacement, options de couleur, rotation à 360 degrés) à afficher dans les visionneuses. Les paramètres prédéfinis d’ensemble par lot s’exécutent automatiquement avec les processus de chargement de ressources dans Dynamic Media.
 
-Vous pouvez créer, modifier et gérer vos paramètres prédéfinis d’ensemble par lot. Il existe deux formes de définition de paramètres prédéfinis d’ensemble par lot : une pour une convention de nommage par défaut que vous pouvez configurer, et une autre pour les conventions de nommage personnalisées que vous créez en cas de besoin.
+Vous pouvez créer, modifier et gérer vos paramètres prédéfinis d’ensemble par lot. Il existe deux formulaires de définitions de paramètres prédéfinis d’ensemble par lot : l’un pour une convention de nommage par défaut que vous pouvez configurer, et l’autre pour les conventions de nommage personnalisées que vous créez dynamiquement.
 
 Vous pouvez utiliser la méthode de champ de formulaire pour définir un paramètre prédéfini d’ensemble par lot ou la méthode de code, qui vous permet d’utiliser des expressions régulières. Comme pour l’affectation de nom par défaut, vous pouvez choisir Afficher le code en même temps que vous définissez dans la vue de formulaire et utiliser des expressions régulières pour créer vos définitions. Vous pouvez également décocher l’une ou l’autre vue pour l’utiliser exclusivement.
 
@@ -521,7 +521,7 @@ Vous pouvez utiliser la méthode de champ de formulaire pour définir un paramè
 
 1. Ouvrez [l’application de bureau Dynamic Media Classic](https://experienceleague.adobe.com/docs/dynamic-media-classic/using/getting-started/signing-out.html?lang=fr#getting-started) puis connectez-vous à votre compte.
 
-   Vos informations d’identification et de connexion vous ont été communiquées par Adobe au moment de la configuration. Si vous ne possédez pas ces informations, contactez le service clientèle d’Adobe.
+   Adobe a fourni vos informations d’identification et de connexion au moment de la configuration. Si vous ne possédez pas ces informations, contactez le service clientèle d’Adobe.
 
 1. Dans la barre de navigation située en haut de la page, accédez à **[!UICONTROL Configuration**&#x200B;[!UICONTROL > &#x200B;]&#x200B;**Configuration de l’application]** > **[!UICONTROL Paramètres prédéfinis d’ensemble par lot]** > **[!UICONTROL Paramètre prédéfini d’ensemble par lot]**.
 
@@ -551,7 +551,7 @@ Vous pouvez utiliser la méthode de champ de formulaire pour définir un paramè
 
 ##### Création d’un paramètre prédéfini d’ensemble par lot pour la génération automatique d’une visionneuse à 360° en 2D
 
-Vous pouvez utiliser le type d’ensemble par lot **[!UICONTROL Visionneuse à 360° multi-axe]** pour créer une recette qui automatise la génération des visionneuses à 360° en 2D. Le regroupement d’images utilise des expressions régulières de ligne et de colonne afin que les ressources d’image soient correctement alignées à l’emplacement correspondant dans le tableau multidimensionnel. Il n’existe pas de nombre maximal ou minimal de lignes ou de colonnes que vous devez avoir dans une visionneuse à 360° multi-axe.
+Vous pouvez utiliser le type d’ensemble par lot **[!UICONTROL Visionneuse à 360° multi-axe]** pour créer une recette qui automatise la génération des visionneuses à 360° en 2D. Le regroupement d’images utilise des expressions régulières de ligne et de colonne pour aligner les ressources d’image dans le tableau multidimensionnel. Il n’existe pas de nombre maximal ou minimal de lignes ou de colonnes que vous devez avoir dans une visionneuse à 360° multi-axe.
 
 Par exemple, supposons que vous souhaitiez créer une visionneuse à 360° multi-axe nommée `spin-2dspin`. Vous disposez d’un ensemble d’images de visionneuse à 360° qui contiennent trois lignes, avec 12 images par ligne. Les images sont nommées comme suit :
 
@@ -571,13 +571,13 @@ Avec ces informations, vous pouvez créer votre recette de type d’ensemble par
 
 Le regroupement de la partie du nom de ressource partagé de la visionneuse à 360° est ajouté au champ **[!UICONTROL Correspondance]** (éléments en surbrillance). La partie variable du nom de ressource contenant la ligne et la colonne est ajoutée respectivement aux champs **[!UICONTROL Ligne]** et **[!UICONTROL Colonne]**.
 
-Lorsque la visionneuse à 360° est téléchargée et publiée, vous activez le nom de la recette de visionneuse à 360° en 2D répertoriée sous **[!UICONTROL Paramètres prédéfinis d’ensemble par lot]** dans la boîte de dialogue **[!UICONTROL Télécharger les options de la tâche]**.
+Lorsque la visionneuse à 360° est chargée et publiée, activez le nom de la recette de visionneuse à 360° 2D répertoriée sous **[!UICONTROL Paramètres prédéfinis d’ensemble par lot]** dans la boîte de dialogue **[!UICONTROL Charger les options de la tâche]**.
 
 **Pour créer un paramètre prédéfini d’ensemble par lot pour la génération automatique d’une visionneuse à 360° en 2D :**
 
 1. Ouvrez [l’application de bureau Dynamic Media Classic](https://experienceleague.adobe.com/docs/dynamic-media-classic/using/getting-started/signing-out.html?lang=fr#getting-started) puis connectez-vous à votre compte.
 
-   Vos informations d’identification et de connexion vous ont été communiquées par Adobe au moment de la configuration. Si vous ne possédez pas ces informations, contactez le service clientèle d’Adobe.
+   Adobe a fourni vos informations d’identification et de connexion au moment de la configuration. Si vous ne possédez pas ces informations, contactez le service clientèle d’Adobe.
 
 1. Dans la barre de navigation située en haut de la page, accédez à **[!UICONTROL Configuration**&#x200B;[!UICONTROL > &#x200B;]&#x200B;**Configuration de l’application]** > **[!UICONTROL Paramètres prédéfinis d’ensemble par lot]** > **[!UICONTROL Paramètre prédéfini d’ensemble par lot]**.
 
@@ -629,11 +629,11 @@ Lorsque la visionneuse à 360° est téléchargée et publiée, vous activez le 
 1. Dans le panneau Détails, sélectionnez **[!UICONTROL Enregistrer]**.
 1. Sélectionnez **[!UICONTROL Actif]** en regard du nom du nouveau paramètre prédéfini.
 
-   L’activation du paramètre prédéfini garantit que, lorsque vous chargez des ressources vers Dynamic Media, le paramètre prédéfini d’ensemble par lot est appliqué pour générer la visionneuse.
+   L’activation du paramètre prédéfini garantit que, lorsque vous chargez des ressources vers Dynamic Media, le paramètre prédéfini d’ensemble par lot est appliqué pour générer l’ensemble.
 
-### (Facultatif) Optimisation des performances de Dynamic Media en mode Scene7 {#optional-tuning-the-performance-of-dynamic-media-scene-mode}
+### (Facultatif) Optimisation des performances de Dynamic Media en mode Scene7 {#optional-tuning-the-performance-of-dynamic-media-scene-mode}
 
-Pour garantir la bonne exécution de Dynamic Media en mode Scene7, Adobe recommande les actions suivantes permettant d’optimiser les performances/l’évolutivité de la synchronisation :
+Pour que Dynamic Media en mode Scene7 continue à fonctionner efficacement, Adobe recommande les recommandations suivantes pour améliorer les performances/l’évolutivité de la synchronisation :
 
 * Mise à jour des paramètres de tâche prédéfinis pour le traitement de différents formats de fichier.
 * Mise à jour des threads de traitement de file d’attente de workflows Granite prédéfinis (ressources vidéo).
@@ -642,13 +642,13 @@ Pour garantir la bonne exécution de Dynamic Media en mode Scene7, Adobe recomm
 
 #### Mettre à jour les paramètres de tâche prédéfinis pour le traitement de différents formats de fichier
 
-Vous pouvez régler les paramètres de tâche pour accélérer le traitement des fichiers lors du chargement. Par exemple, si vous téléchargez des fichiers PSD, mais que vous ne souhaitez pas les traiter en tant que modèles, vous pouvez définir l’extraction du calque sur false (désactivé). Dans ce cas, le paramètre de tâche affiné se présente comme suit : `process=None&createTemplate=false`.
+Vous pouvez régler les paramètres de tâche pour accélérer le traitement des fichiers lors du chargement. Par exemple, si vous téléchargez des fichiers PSD, mais que vous ne souhaitez pas les traiter en tant que modèles, vous pouvez définir l’extraction du calque sur faux (désactivé). Dans ce cas, le paramètre de tâche affiné se présente comme suit : `process=None&createTemplate=false`.
 
 Si vous souhaitez activer la création de modèles, utilisez les paramètres suivants : `process=MaintainLayers&layerNaming=AppendName&createTemplate=true`.
 
 <!-- THIS PARAGRAPH WAS REPLACED WITH THE TWO PARAGRAPHS DIRECTLY ABOVE BASED ON CQDOC-17657 You can tune job parameters for faster processing when you upload files. For example, if you are uploading PSD files, but do not want to process them as templates, you can set layer extraction to false (off). In such case, the tuned job parameter would appear as `process=None&createTemplate=false`. -->
 
-Adobe recommande d’utiliser les paramètres de tâche « affiné » suivants pour les fichiers PDF, PostScript® et PSD :
+Adobe recommande d’utiliser les paramètres de tâche « affinés » suivants pour les fichiers PDF, PostScript® et PSD :
 
 <!-- OLD PDF JOB PARAMETERS `pdfprocess=Rasterize&resolution=150&colorspace=Auto&pdfbrochure=false&keywords=false&links=false` -->
 
@@ -670,7 +670,7 @@ La file d’attente de workflows Granite est utilisée pour le workflow **[!UICO
 
 **Pour mettre à jour la file d’attente de workflows transitoires Granite :**
 
-1. Accédez à [&#128279;](https://localhost:4502/system/console/configMgr) et recherchez **File d’attente : file d’attente de workflow transitoire Granite**.
+1. Accédez à [https://localhost:4502/system/console/configMgr](https://localhost:4502/system/console/configMgr) et recherchez **File d’attente : file d’attente de workflows transitoires Granite**.
 
    >[!NOTE]
    >
@@ -692,7 +692,7 @@ By default, the maximum number of parallel jobs depends on the number of availab
 
 #### Mettre à jour la file d’attente du workflow Granite {#updating-the-granite-workflow-queue}
 
-La file d’attente de workflows Granite est utilisée pour les workflows non transitoires. Dans Dynamic Media, elle est utilisée pour le traitement de la vidéo avec le workflow **[!UICONTROL Vidéo de codage Dynamic Media]**.
+La file d’attente de workflows Granite est utilisée pour les workflows non transitoires. Dans Dynamic Media, il est utilisé pour traiter la vidéo avec le workflow **[!UICONTROL Vidéo de codage de média dynamique]**.
 
 **Pour mettre à jour la file d’attente de workflows Granite :**
 
@@ -712,7 +712,7 @@ La file d’attente de workflows Granite est utilisée pour les workflows non tr
 
 #### Mise à jour de la connexion de chargement Dynamic Media Classic {#updating-the-scene-upload-connection}
 
-Le paramètre de connexion de chargement vers Scene7 synchronise les ressources Experience Manager avec les serveurs Dynamic Media Classic.
+Le paramètre Scene7 Upload Connection synchronise Experience Manager Assets avec les serveurs Dynamic Media Classic.
 
 **Pour mettre à jour la connexion de chargement Dynamic Media Classic :**
 
@@ -721,7 +721,7 @@ Le paramètre de connexion de chargement vers Scene7 synchronise les ressources 
 
    Le paramètre **[!UICONTROL Nombre de connexions]** contrôle le nombre maximal de connexions HTTP autorisées pour le chargement d’Experience Manager vers Dynamic Media. En règle générale, la valeur prédéfinie de dix connexions est suffisante.
 
-   Le paramètre **[!UICONTROL Délai d’expiration du traitement actif]** détermine le temps d’attente avant que les ressources Dynamic Media chargées ne soient publiées sur le serveur de diffusion. Cette valeur est de 2 100 secondes (35 minutes), par défaut.
+   Le paramètre **[!UICONTROL Délai d’expiration de la tâche active]** détermine le temps d’attente de publication des Assets Dynamic Media chargées sur un serveur de diffusion. Cette valeur est de 2 100 secondes (35 minutes), par défaut.
 
    Dans la plupart des cas d’utilisation, le paramètre de 2 100 est suffisant.
 
@@ -729,11 +729,11 @@ Le paramètre de connexion de chargement vers Scene7 synchronise les ressources 
 
 1. Sélectionnez **[!UICONTROL Enregistrer]**.
 
-### (Facultatif) Filtrage des ressources en vue de la réplication {#optional-filtering-assets-for-replication}
+### (Facultatif) Filtrer Assets pour la réplication {#optional-filtering-assets-for-replication}
 
 Dans le cas des déploiements autres que Dynamic Media, vous répliquez *toutes* les ressources (à la fois les images et les vidéos) à partir de votre environnement de création Experience Manager et vers le nœud de publication Experience Manager. Ce workflow est nécessaire car les serveurs de publication Experience Manager diffusent également les ressources.
 
-Toutefois, dans le cas de déploiements Dynamic Media, dans la mesure où les ressources sont diffusées par le service cloud, il n’est pas nécessaire de répliquer ces mêmes ressources sur les nœuds de publication Experience Manager. Un tel workflow de publication hybride permet d’éviter le coût d’un stockage supplémentaire et réduit les temps de traitement pour la réplication des ressources. Les autres contenus, tels que les pages de site, continuent à être diffusés à partir des nœuds de publication Experience Manager.
+Toutefois, dans le cas des déploiements Dynamic Media, il n’est pas nécessaire de répliquer ces mêmes ressources sur les nœuds de publication Experience Manager, car le Cloud Service les fournit. Un tel workflow de « publication hybride » réduit les coûts de stockage supplémentaires et allonge les temps de traitement pour répliquer les ressources. Les autres contenus, tels que les pages de site, continuent à être diffusés à partir des nœuds de publication Experience Manager.
 
 Les filtres vous offrent la possibilité d’*exclure* des ressources de la réplication sur le nœud de publication Experience Manager.
 
@@ -769,7 +769,7 @@ Si vous utilisez Dynamic Media pour les images ou les vidéos, ou les deux, vou
 
    Pour appliquer ce filtre à toutes les images, quel que soit leur format, définissez la valeur sur `image/*` où `*` est une expression régulière qui est appliquée à toutes les images de n’importe quel format.
 
-   Pour appliquer le filtre uniquement aux images de type JPEG, saisissez la valeur `image/jpeg`.
+   Pour appliquer le filtre aux images JPEG uniquement, saisissez la valeur `image/jpeg`.
 
 1. Définissez les rendus à inclure ou à exclure de la réplication.
 
@@ -787,4 +787,4 @@ Si vous utilisez Dynamic Media pour les images ou les vidéos, ou les deux, vou
 
    ![chlimage_1-4](assets/chlimage_1-4.png)
 
-   Si vous souhaitez uniquement répliquer l’original, vous devez entrer `+original`.
+   Si vous souhaitez répliquer uniquement l’original, saisissez `+original`.
