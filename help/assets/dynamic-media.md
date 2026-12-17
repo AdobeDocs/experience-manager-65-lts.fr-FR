@@ -27,14 +27,14 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: d74a0ca06e91959f1df22afe233214d51dd18eb0
 workflow-type: tm+mt
-source-wordcount: '429'
-ht-degree: 100%
+source-wordcount: '422'
+ht-degree: 78%
 ---
 # Utiliser Dynamic Media {#working-with-dynamic-media}
 
-[Dynamic Media](https://business.adobe.com/fr/products/experience-manager/assets/dynamic-media.html) fournit des ressources visuelles de marchandisage et de marketing à la demande, automatiquement dimensionnées pour une utilisation sur les sites web, mobiles et de réseaux sociaux. À partir d’un ensemble de ressources de sources originales, le logiciel génère et diffuse en temps réel plusieurs variantes d’un même contenu enrichi par le biais de son réseau mondial et évolutif, aux performances optimisées.
+[Dynamic Media](https://business.adobe.com/fr/products/experience-manager/assets/dynamic-media.html) fournit des ressources visuelles de marchandisage et de marketing à la demande, automatiquement dimensionnées pour une utilisation sur les sites web, mobiles et de réseaux sociaux. À partir d’un ensemble de ressources source principales, le logiciel génère et diffuse en temps réel plusieurs variantes d’un même contenu enrichi par le biais de son réseau mondial et évolutif, aux performances optimisées.
 
 Le logiciel offre des expériences de visionnage interactives, notamment des fonctions vidéo, de zoom et de rotation à 360°. Il incorpore de manière unique les workflows de la gestion des ressources numériques d’Adobe Experience Manager pour simplifier et rationaliser le processus de gestion des campagnes numériques.
 
@@ -46,9 +46,9 @@ Le logiciel offre des expériences de visionnage interactives, notamment des fon
 
 ## Ce que vous pouvez effectuer avec le logiciel : {#what-you-can-do-with-dynamic-media}
 
-Le logiciel vous permet de gérer les ressources avant de les publier. L’utilisation générale des ressources est décrite en détail à la rubrique [Utilisation de ressources numériques](manage-assets.md). Les rubriques générales incluent le chargement, le téléchargement, la modification et la publication des ressources, l’affichage et la modification des propriétés et la recherche de ressources.
+Le logiciel vous permet de gérer les ressources avant de les publier. [Utilisation des ressources numériques](manage-assets.md) explique comment utiliser les ressources en général. Les rubriques générales incluent le chargement, le téléchargement, la modification et la publication de ressources, l’affichage et la modification des propriétés et la recherche de ressources.
 
-Les fonctionnalités uniquement incluses dans Dynamic Media sont les suivantes :
+Les fonctionnalités propres à Dynamic Media sont les suivantes :
 
 * [Bannières de carrousel](carousel-banners.md)
 * [Ensembles d’images](image-sets.md)
@@ -71,10 +71,10 @@ Consultez également [Configuration de Dynamic Media](administering-dynamic-med
 
 ## Dynamic Media activé ou Dynamic Media désactivé {#dynamic-media-on-versus-dynamic-media-off}
 
-Les caractéristiques suivantes permettent de déterminer si le logiciel est activé ou non :
+Les caractéristiques suivantes indiquent si le logiciel est activé :
 
 * Des rendus dynamiques sont disponibles lors du téléchargement ou de la prévisualisation des ressources.
-* Des ensembles d’images, des visionneuses à 360° et des visionneuses de supports variés sont disponibles.
+* Des ensembles d’images, des visionneuse à 360° et des visionneuse de supports variés sont disponibles.
 * Des rendus PTIFF sont créés.
 
 Lorsque vous cliquez sur une ressource image, l’affichage de la ressource est différent avec le logiciel [activé](config-dynamic.md#enabling-dynamic-media). Il utilise les visionneuses HTML5 à la demande.
@@ -85,7 +85,7 @@ Des rendus dynamiques, tels que des paramètres d’image et de visionneuse pré
 
 ![chlimage_1-358](assets/chlimage_1-358.png)
 
-### Ensembles d’images, visionneuses à 360° et visionneuses de supports variés {#image-sets-spins-sets-mixed-media-sets}
+### Visionneuses d’images, à 360° et de supports variés {#image-sets-spins-sets-mixed-media-sets}
 
 Des ensembles d’images, des visionneuses à 360° et des visionneuses de supports variés sont disponibles lorsque le logiciel est activé.
 
@@ -93,13 +93,13 @@ Des ensembles d’images, des visionneuses à 360° et des visionneuses de suppo
 
 ### Rendus PTIFF {#ptiff-renditions}
 
-Les ressources compatibles avec Dynamic Media comprennent les `pyramid.tiffs`.
+Assets compatible avec Dynamic Media comprend `pyramid.tiff`.
 
 ![chlimage_1-360](assets/chlimage_1-360.png)
 
 ### Modification des vues des ressources {#asset-views-change}
 
-Lorsque le logiciel est activé, vous pouvez effectuer un zoom avant ou arrière en cliquant sur les boutons `+` et `-`. Vous pouvez également cliquer pour effectuer un zoom sur une zone spécifique. L’option Rétablir vous ramène à la version d’origine. Vous pouvez afficher l’image en plein écran en cliquant sur les flèches diagonales. Une fois le logiciel activé, cela ressemble à ce qui suit :
+Lorsque le logiciel est activé, vous pouvez effectuer un zoom avant ou arrière en cliquant sur les boutons `+` et `-`. Vous pouvez également cliquer pour effectuer un zoom sur une certaine zone. L’option Rétablir restaure la version originale et vous pouvez afficher l’image en mode plein écran en cliquant sur les flèches diagonales. Lorsque le logiciel est activé, l’interface se présente comme suit :
 
 ![chlimage_1-361](assets/chlimage_1-361.png)
 
