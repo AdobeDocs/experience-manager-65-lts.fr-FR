@@ -2,6 +2,7 @@
 title: Configurer les paramètres généraux de Dynamic Media
 description: Découvrez comment gérer les paramètres généraux dans Dynamic Media. Vous pouvez définir ici le nom de votre serveur de publication et le nom du serveur d’origine, puis définir une option de remplacement d’image. Il existe également des options de chargement par défaut pour le masquage flou des images, ainsi que des options de chargement pour le traitement des fichiers PostScript, Adobe Photoshop, PDF et Adobe Illustrator.
 feature: Image Profiles
+contentOwner: Rick Brough
 role: User, Admin
 mini-toc-levels: 4
 solution: Experience Manager, Experience Manager Assets
@@ -22,7 +23,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9838097ade4eecd06a48f6ab318cc4ad1771c33d
+source-git-commit: fd86c6733840de58b5a69d6aa612bb4dc9f3d0af
 workflow-type: tm+mt
 source-wordcount: '2525'
 ht-degree: 72%
@@ -62,7 +63,7 @@ Voir aussi [Facultatif - Paramétrage et configuration de Dynamic Media - Param�
    * Onglet [Adobe Illustrator](#illustrator-tab)
 
    ![Page des paramètres généraux de Dynamic Media](/help/assets/assets-dm/dm-general-settings.png)
-   *Page des paramètres généraux de Dynamic Media, avec l’onglet **[!UICONTROL Modification d’images]**&#x200B;sélectionné.*<br><br>
+   *Page des paramètres généraux de Dynamic Media, avec l’onglet **[!UICONTROL Modification d’images]**sélectionné.*<br><br>
 
 1. Lorsque vous avez terminé, près du coin supérieur droit de la page, sélectionnez **[!UICONTROL Enregistrer]**.
 
