@@ -25,16 +25,16 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: c8936f2320ce62838be7138e05a7fb0713e0b69e
 workflow-type: tm+mt
-source-wordcount: '1279'
-ht-degree: 95%
+source-wordcount: '1275'
+ht-degree: 84%
 ---
 # Créer des pop-ups personnalisés à l’aide de l’aperçu rapide {#using-quickviews-to-create-custom-pop-ups}
 
-L’aperçu rapide par défaut est utilisé dans les expériences e-commerce où un pop-up s’affiche avec des informations sur le produit afin de générer un achat. Cependant, vous pouvez déclencher le contenu personnalisé à afficher dans les pop-ups. Selon la visionneuse, cette fonctionnalité permet aux utilisateurs de sélectionner sur une zone réactive, une image miniature ou une zone cliquable pour afficher des informations ou du contenu connexe.
+L’aperçu rapide par défaut est utilisé dans les expériences de commerce électronique, où un pop-up s’affiche avec des informations sur le produit afin de générer un achat. Pour afficher du contenu personnalisé dans les pop-ups, vous pouvez les déclencher. Selon la visionneuse, cette fonctionnalité permet aux utilisateurs de sélectionner une zone réactive, une image miniature ou une zone cliquable pour afficher des informations ou du contenu associé.
 
-L’aperçu rapide est pris en charge par les visionneuses suivantes dans Dynamic Media :
+Les visionneuses suivantes de Dynamic Media prennent en charge l’aperçu rapide :
 
 * Images interactives (zones réactives cliquables)
 * Vidéo interactive (miniatures cliquables pendant la lecture vidéo)
@@ -46,7 +46,7 @@ Bien que chaque visionneuse ait un mode de fonctionnement distinct, le processus
 
 1. Créez un aperçu rapide pour une ressource téléchargée.
 
-   En général, vous créez un aperçu rapide durant l’édition d’une ressource exploitable avec la visionneuse en cours.
+   En règle générale, vous créez un aperçu rapide en même temps que vous modifiez une ressource à utiliser avec la visionneuse que vous utilisez.
 
    <table>
     <tbody>
@@ -69,7 +69,7 @@ Bien que chaque visionneuse ait un mode de fonctionnement distinct, le processus
     </tbody>
    </table>
 
-1. Procurez-vous le code intégré de la visionneuse pour intégrer la visionneuse à votre site web.
+1. Pour intégrer la visionneuse dans votre site web, obtenez le code intégré de la visionneuse.
 
    <table>
     <tbody>
@@ -163,7 +163,7 @@ Bien que chaque visionneuse ait un mode de fonctionnement distinct, le processus
 
      * Mettez à jour l’appel `loadQuickView(sku,*var1*,*var2*)` si vous ajoutez des variables supplémentaires.
 
-   * Créez une fonction `loadQuickView` () simple sur la page, à l’extérieur de la visionneuse.
+   * Créez une fonction `loadQuickView`() simple sur la page, à l’extérieur de la visionneuse.
 
      Par exemple, le code suivant écrit la valeur de SKU dans la console du navigateur :
 
@@ -203,7 +203,7 @@ Bien que chaque visionneuse ait un mode de fonctionnement distinct, le processus
    </div>
    ```
 
-1. Ajoutez une fonction pour pouvoir mettre à jour la valeur SKU dans le pop-up ; activez la visibilité de cette dernière en remplaçant la fonction simple créée à l’étape 5 avec les éléments suivants :
+1. Ajoutez une fonction afin de pouvoir mettre à jour la valeur de SKU dans le pop-up. Rendez-la visible en remplaçant la fonction simple créée à l’étape 5 par ce qui suit :
 
    ```xml
    <script type="text/javascript">

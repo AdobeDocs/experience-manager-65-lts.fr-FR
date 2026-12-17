@@ -2,6 +2,7 @@
 title: Configurer la configuration de la publication Dynamic Media pour Image Server
 description: Découvrez comment configurer la configuration de la publication Dynamic Media pour Image Server afin de pouvoir publier des ressources. Vous pouvez également tester vos ressources avant de les rendre publiques.
 feature: Image Profiles
+contentOwner: Rick Brough
 role: User, Admin
 mini-toc-levels: 4
 solution: Experience Manager, Experience Manager Assets
@@ -22,28 +23,28 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: 8f60367d2f7650f348733cf31f25add7e39a6362
 workflow-type: tm+mt
-source-wordcount: '3748'
-ht-degree: 86%
+source-wordcount: '3727'
+ht-degree: 79%
 ---
 # Configurer la configuration de la publication Dynamic Media pour Image Server
 
-Les options de configuration de la publication Dynamic Media ne sont disponibles que si :
+Les options de Configuration de la publication Dynamic Media ne sont disponibles que si les conditions suivantes sont vraies :
 
 * Vous exécutez Dynamic Media en mode Scene7. Consultez [Activation de Dynamic Media en mode Scene7](/help/assets/config-dms7.md#enabling-dynamic-media-in-scene-mode).
-* Vous disposez d’une configuration *existante* **[!UICONTROL Dynamic Media]** (dans **[!UICONTROL Cloud Services]**) dans Adobe Experience Manager. Voir [Création d’une configuration Dynamic Media dans Services cloud](/help/assets/config-dms7.md#configuring-dynamic-media-cloud-services).
-* Vous êtes un administrateur système d’Experience Manager disposant de droits d’administrateur.
+* Vous disposez d’une *configuration de Dynamic Media **[!UICONTROL existante*]** dans **[!UICONTROL Cloud Services]** pour Adobe Experience Manager. Voir [Création d’une configuration Dynamic Media dans Services cloud](/help/assets/config-dms7.md#configuring-dynamic-media-cloud-services).
+* Vous êtes un administrateur système d’Experience Manager disposant de droits d’administration.
 
-La configuration de la publication Dynamic Media est destinée aux développeurs et développeuses de sites web et aux programmeurs et programmeuses expérimentés. Adobe Dynamic Media recommande que les utilisateurs et les utilisatrices qui modifient les paramètres de publication maîtrisent Adobe Dynamic Media et connaissent les normes et conventions de protocole HTTP et la technologie d’imagerie de base.
+Les développeurs de sites web et les professionnels de la programmation sont destinés à utiliser la configuration de publication Dynamic Media. Adobe Dynamic Media recommande que les utilisateurs et les utilisatrices qui modifient les paramètres de publication maîtrisent Adobe Dynamic Media et connaissent les normes et conventions de protocole HTTP et la technologie d’imagerie de base.
 
 La page Configuration de la publication Dynamic Media établit les paramètres par défaut qui déterminent la manière dont les ressources sont diffusées des serveurs Dynamic Media d’Adobe vers les sites web ou les applications. Si aucun paramètre n’est spécifié, le serveur Dynamic Media Adobe diffuse une ressource selon un paramètre par défaut configuré sur la page Configuration de la publication Dynamic Media.
 
-Consultez également [Facultatif - Installation et configuration de Dynamic Media - Paramètres du mode Scene7](/help/assets/config-dms7.md#optional-setup-and-configuration-of-dynamic-media-scene7-mode-settings) pour plus de tâches de configuration facultatives.
+Voir aussi [Facultatif - Paramétrage et configuration de Dynamic Media - Paramètres du mode Scene7](/help/assets/config-dms7.md#optional-setup-and-configuration-of-dynamic-media-scene7-mode-settings) pour des tâches de configuration supplémentaires.
 
 >[!NOTE]
 >
->Prêt à passer de Dynamic Media Classic vers Dynamic Media sur Adobe Experience Manager ? La page [Paramètres généraux](/help/assets/dm-general-settings.md) et la page Configuration de la publication dans Dynamic Media sont pré-renseignées avec les valeurs issues de votre compte Dynamic Media Classic. Les exceptions sont toutes les valeurs figurant dans la zone **[!UICONTROL Options de chargement par défaut]** de la page Paramètres généraux. Ces valeurs se trouvent déjà dans Experience Manager. Ainsi, toute modification apportée aux **[!UICONTROL Options de chargement par défaut]**, dans l’un des cinq onglets, par le biais de l’interface utilisateur Experience Manager, est répercutée dans Dynamic Media et non dans Dynamic Media Classic. Tous les autres paramètres et valeurs de la page [Paramètres généraux](/help/assets/dm-general-settings.md) et de la page Configuration de la publication sont conservés entre Dynamic Media Classic et Dynamic Media sur Experience Manager.
+>Mise à niveau de Dynamic Media Classic vers Dynamic Media sur Adobe Experience Manager ? La page [Paramètres généraux](/help/assets/dm-general-settings.md) et la page Configuration de la publication dans Dynamic Media sont pré-renseignées avec les valeurs issues de votre compte Dynamic Media Classic. Les exceptions sont toutes les valeurs figurant dans la zone **[!UICONTROL Options de chargement par défaut]** de la page Paramètres généraux. Ces valeurs se trouvent déjà dans Experience Manager. Les modifications que vous apportez sous **[!UICONTROL Options de chargement par défaut]** sur les cinq onglets Experience Manager sont reflétées dans Dynamic Media, et non dans Dynamic Media Classic. Tous les autres paramètres et valeurs de la page [Paramètres généraux](/help/assets/dm-general-settings.md) et de la page Configuration de la publication sont conservés entre Dynamic Media Classic et Dynamic Media sur Experience Manager.
 
 **Pour configurer le serveur d’images de la configuration de la publication Dynamic Media :**
 
@@ -97,21 +98,21 @@ Ces paramètres concernent l’aspect par défaut des images.
 
 | Configuration | Description |
 | --- | --- |
-| **[!UICONTROL Limite de taille des images de réponse]** | Obligatoire.<br>Pour les nouveaux comptes Dynamic Media uniquement, les limites de taille par défaut sont automatiquement définies sur Largeur : `3000` et Hauteur : `3000` pour **[!UICONTROL Diffusion d’images]** et **[!UICONTROL Diffusion d’images test]**.<br>Spécifie la largeur et la hauteur maximales de l’image de réponse renvoyée au client. Le serveur renvoie une erreur si une requête provoque une image de réponse dont la largeur, ou la hauteur, ou les deux, est supérieure à ce paramètre.<br>Voir aussi le paramètre [MaxPix](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-maxpix) dans le guide de référence des visionneuses Dynamic Media. |
+| **[!UICONTROL Limite de taille des images de réponse]** | Obligatoire.<br>Pour les nouveaux comptes Dynamic Media uniquement, les limites de taille par défaut sont automatiquement définies sur Largeur : `3000` et Hauteur : `3000` pour la **[!UICONTROL Diffusion d’images]** et la **[!UICONTROL Diffusion d’images test]**.<br>Spécifie la largeur et la hauteur maximales de l’image de réponse renvoyée au client. Le serveur renvoie une erreur si une requête provoque une image de réponse dont la largeur, ou la hauteur, ou les deux, est supérieure à ce paramètre.<br>Voir aussi le paramètre [MaxPix](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-maxpix) dans le guide de référence des visionneuses Dynamic Media. |
 | **[!UICONTROL Mode d’obfuscation de requête]** | Activez cette option si vous souhaitez qu’un codage base64 soit appliqué aux requêtes valides.<br>Voir aussi le paramètre [RequestObfuscation](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-requestobfuscation) dans le guide de référence des visionneuses Dynamic Media. |
 | **[!UICONTROL Mode de verrouillage de requête]** | Activez cette option si vous souhaitez qu’un simple verrou de hachage soit inclus dans les requêtes.<br>Voir aussi le paramètre [RequestLock](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-requestlock) dans le guide de référence des visionneuses Dynamic Media. |
 | **[!UICONTROL Attributs de requête par défaut]** | |
-| **[!UICONTROL Suffixe de fichier image par défaut]** | Required.<br>Extension de fichier de données par défaut ajoutée aux valeurs de champ Path et MaskPath du catalogue si le chemin d’accès ne contient pas de suffixe de fichier.<br>Voir aussi le paramètre [DefaultExt](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-defaultext) dans le guide de référence des visionneuses Dynamic Media. |
+| **[!UICONTROL Suffixe de fichier image par défaut]** | Obligatoire.<br>Extension de fichier de données par défaut ajoutée aux valeurs de champ Path et MaskPath du catalogue si le chemin d&#39;accès ne contient pas de suffixe de fichier.<br>Voir aussi le paramètre [DefaultExt](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-defaultext) dans le guide de référence des visionneuses Dynamic Media. |
 | **[!UICONTROL Nom de police par défaut]** | Indique la police utilisée si aucune police n’est fournie par une requête de calque de texte. S’il est spécifié, il doit s’agir d’une valeur de nom de police valide dans le mappage de polices de ce catalogue d’images ou dans le mappage de polices du catalogue par défaut.<br>Voir aussi le paramètre [DefaultFont](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-defaultfont) dans le guide de référence des visionneuses Dynamic Media. |
-| **[!UICONTROL Image par défaut]** | Une image par défaut est renvoyée en réponse à une demande pour laquelle l’image demandée est introuvable.<br>Voir aussi le paramètre [DefaultImage](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-is-cat-defaultimage) dans le Guide de référence des visionneuses Dynamic Media.<br>**REMARQUE** : si votre compte Dynamic Media Classic comporte une **[!UICONTROL Image par défaut]** sélectionnée sous **[!UICONTROL Configuration]** > **[!UICONTROL Application]** > **[!UICONTROL Configuration de la publication]**, dans le groupe **[!UICONTROL Attributs de requête par défaut]**, Experience Manager récupère le fichier. Le fichier est ensuite stocké et rendu disponible dans ce champ lorsque vous ouvrez la page **[!UICONTROL Configuration de la publication Dynamic Media]** pour la première fois. |
+| **[!UICONTROL Image par défaut]** | Une image par défaut est renvoyée en réponse à une demande pour laquelle l’image demandée est introuvable.<br>Voir aussi le paramètre [DefaultImage](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-is-cat-defaultimage) dans le Guide de référence des visionneuses Dynamic Media.<br>**REMARQUE** : si votre compte Dynamic Media Classic comporte une **[!UICONTROL image par défaut]** sélectionnée sous **[!UICONTROL Configuration]** > **[!UICONTROL Application]** > **[!UICONTROL Configuration de la publication]**, dans le groupe **[!UICONTROL Attributs de requête par défaut]**, Experience Manager récupère le fichier. Le fichier est ensuite stocké et rendu disponible dans ce champ lorsque vous ouvrez la page **[!UICONTROL Configuration de la publication Dynamic Media]** pour la première fois. |
 | **[!UICONTROL Mode d’image par défaut]** | Lorsque le curseur est activé (curseur à droite), l **[!UICONTROL ’image par défaut]** remplace chaque calque manquant dans l’image source par l’image par défaut et renvoie le composite comme d’ordinaire. Lorsque le curseur est désactivé (curseur à gauche), l’image par défaut remplace l’ensemble de l’image composite, même si l’image manquante n’est que l’un des calques.<br>Voir aussi le paramètre [DefaultImageMode](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-defaultimagemode) dans le guide de référence des visionneuses Dynamic Media. |
-| **[!UICONTROL Taille d’affichage par défaut]** | Obligatoire.<br>Pour les nouveaux comptes Dynamic Media uniquement, les tailles d’affichage par défaut sont automatiquement définies sur Largeur : `1280` et Hauteur : `1280` pour les deux **[!UICONTROL Diffusion d’images]** et **[!UICONTROL Tester la diffusion d’images]**.<br>Le serveur oblige les images de réponse à ne pas dépasser ces valeurs de largeur et de hauteur, si la requête ne spécifie pas explicitement la taille d’affichage à l’aide de `wid=`, `hei=` ou `scl=`.<br>Voir aussi le paramètre [DefaultPix](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-defaultpix) dans le Guide de référence des visionneuses Dynamic Media. |
-| **[!UICONTROL Taille de miniature par défaut]** | Required.<br>Utilisé à la place de l’attribut **[!UICONTROL Taille d’affichage par défaut]** pour les requêtes de miniature (`req=tmb`). Le serveur oblige les images de réponse à ne pas dépasser cette largeur et cette hauteur si une requête de miniature (`req=tmb`) ne spécifie pas la taille explicitement à l’aide de `wid=`, `hei=` ou `scl=`.<br>Voir aussi le paramètre [DefaultThumbPix](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-defaultthumbpix) dans le guide de référence des visionneuses Dynamic Media. |
+| **[!UICONTROL Taille d’affichage par défaut]** | Obligatoire.<br>Pour les nouveaux comptes Dynamic Media uniquement, les tailles d’affichage par défaut sont automatiquement définies sur Largeur : `1280` et Hauteur : `1280` pour la **[!UICONTROL Diffusion d’images]** et la **[!UICONTROL Diffusion d’images test]**.<br>Le serveur oblige les images de réponse à ne pas dépasser ces valeurs de largeur et de hauteur, si la requête ne spécifie pas explicitement la taille d’affichage à l’aide de `wid=`, `hei=` ou `scl=`.<br>Consultez également le paramètre [DefaultPix](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-defaultpix) dans le guide de référence des visionneuses Dynamic Media. |
+| **[!UICONTROL Taille de miniature par défaut]** | Obligatoire.<br>Utilisé à la place de l’attribut **[!UICONTROL Taille d’affichage par défaut]** pour les requêtes de miniature (`req=tmb`). Le serveur oblige les images de réponse à ne pas dépasser cette largeur et cette hauteur si une requête de miniature (`req=tmb`) ne spécifie pas la taille explicitement à l’aide de `wid=`, `hei=` ou `scl=`.<br>Consultez également le paramètre [DefaultThumbPix](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-defaultthumbpix) dans le guide de référence des visionneuses Dynamic Media. |
 | **[!UICONTROL Couleur d’arrière-plan par défaut]** | Indique la valeur RVB utilisée pour remplir une zone d’une image de réponse qui ne contient pas de données d’image réelles.<br>Voir aussi le paramètre [BkgColor](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-bkgcolor) dans le guide de référence des visionneuses Dynamic Media. |
 | **[!UICONTROL Attributs d’encodage JPEG]** |  |
-| **[!UICONTROL Qualité]** | <br>Indique l’attribut par défaut des images de réponse au format JPEG.<br>Pour les nouveaux comptes Dynamic Media uniquement, les valeurs par défaut **[!UICONTROL Qualité]** sont automatiquement définies sur `80` pour les deux paramètres **[!UICONTROL Diffusion d’images]** et **[!UICONTROL Tester la diffusion d’images]**.<br>Ce champ est défini entre 1 et 100.<br>Voir aussi le paramètre [JpegQuality](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-jpegquality) dans le guide de référence des visionneuses Dynamic Media. |
+| **[!UICONTROL Qualité]** | <br>Indique l’attribut par défaut des images de réponse au format JPEG.<br>Pour les nouveaux comptes Dynamic Media uniquement, les valeurs par défaut de **[!UICONTROL Qualité]** sont automatiquement définies sur `80` pour la **[!UICONTROL Diffusion d’images]** et la **[!UICONTROL Diffusion d’images test]**.<br>Ce champ est défini entre 1 et 100.<br>Voir aussi le paramètre [JpegQuality](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-jpegquality) dans le guide de référence des visionneuses Dynamic Media. |
 | **[!UICONTROL Sous-échantillonnage chromatique]** | Activez ou désactivez le sous-échantillonnage chromatique utilisé par les encodeurs JPEG. |
-| **[!UICONTROL Mode de rééchantillonnage par défaut]** | Indique les attributs de rééchantillonnage et d’interpolation par défaut à utiliser pour le redimensionnement des données d’image. Utilisé lorsque `resMode` n’est pas spécifié dans une requête.<br>Pour les nouveaux comptes Dynamic Media uniquement, les modes de rééchantillonnage par défaut sont automatiquement définis sur `Sharp2` pour **[!UICONTROL Diffusion d’images]** et **[!UICONTROL Diffusion d’images test]**.<br>Voir aussi le paramètre [ResMode](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-is-cat-resmode) dans le guide de référence des visionneuses Dynamic Media. |
+| **[!UICONTROL Mode de rééchantillonnage par défaut]** | Indique les attributs de rééchantillonnage et d’interpolation par défaut à utiliser pour le redimensionnement des données d’image. Utilisé lorsque `resMode` n’est pas spécifié dans une requête.<br>Pour les nouveaux comptes Dynamic Media uniquement, les modes de rééchantillonnage par défaut sont automatiquement définis sur `Sharp2` pour la **[!UICONTROL Diffusion d’images]** et la **[!UICONTROL Diffusion d’images test]**.<br>Consultez également le paramètre [ResMode](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-is-cat-resmode) dans le guide de référence des visionneuses Dynamic Media. |
 
 ## Onglet Attributs de miniature courants {#common-thumbnail-attributes-tab}
 
@@ -120,10 +121,10 @@ Ces paramètres concernent l’aspect par défaut et l’alignement des images m
 | Configuration | Description |
 | --- | --- |
 | **[!UICONTROL Couleur d’arrière-plan par défaut de la miniature]** | Indique la valeur RVB utilisée pour remplir la zone d’une miniature de sortie qui ne contient pas de données d’image réelles. Utilisé uniquement pour les requêtes de miniature (`req=tmb`) et lorsque le paramètre **[!UICONTROL Type de miniature par défaut]** est défini sur **[!UICONTROL Ajuster]** ou **[!UICONTROL Texture]**.<br>Voir aussi le paramètre [ThumbBkgColor](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-thumbbkgcolor) dans le guide de référence des visionneuses Dynamic Media. |
-| **[!UICONTROL Alignement horizontal]** | Spécifie l’alignement horizontal de l’image miniature dans le rectangle de l’image de réponse spécifié par les valeurs `wid=` et `hei=`.<br>Utilisé uniquement pour les requêtes de miniature (`req=tmb`) et lorsque le paramètre **[!UICONTROL Type de miniature par défaut]** est défini sur **[!UICONTROL Ajuster]**.<br>Vous avez le choix entre trois alignements horizontaux : **[!UICONTROL Alignement centré]**, **[!UICONTROL Alignement à gauche]** et **[!UICONTROL Alignement à droite]**.<br>Voir aussi le paramètre [ThumbHorizAlign](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-thumbhorizalign) dans le guide de référence des visionneuses Dynamic Media. |
-| **[!UICONTROL Alignement vertical]** | Spécifie l’alignement vertical de l’image miniature dans le rectangle de l’image de réponse spécifié par les valeurs `wid=` et `hei=`. Utilisé uniquement pour les requêtes de miniature (`req=tmb`) et lorsque le paramètre **[!UICONTROL Type de miniature par défaut]** est défini sur **[!UICONTROL Ajuster]**.<br>Vous avez le choix entre trois alignements verticaux : **[!UICONTROL Alignement en haut]**, **[!UICONTROL Alignement centré]** et **[!UICONTROL Alignement en bas]**.<br>Voir aussi le paramètre [ThumbVertAlign](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-thumbvertalign) dans le guide de référence des visionneuses Dynamic Media. |
+| **[!UICONTROL Alignement horizontal]** | Spécifie l’alignement horizontal de l’image miniature dans le rectangle de l’image de réponse spécifié par les valeurs `wid=` et `hei=`.<br>Utilisé uniquement pour les requêtes de miniature (`req=tmb`) et lorsque le paramètre **[!UICONTROL Type de miniature par défaut]** est défini sur **[!UICONTROL Ajuster]**.<br>Il existe trois alignements horizontaux parmi lesquels choisir : **[!UICONTROL Alignement centré]**, **[!UICONTROL Alignement à gauche]** et **[!UICONTROL Alignement à droite]**.<br>Voir aussi le paramètre [ThumbHorizAlign](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-thumbhorizalign) dans le guide de référence des visionneuses Dynamic Media. |
+| **[!UICONTROL Alignement vertical]** | Spécifie l’alignement vertical de l’image miniature dans le rectangle de l’image de réponse spécifié par les valeurs `wid=` et `hei=`. Utilisé uniquement pour les requêtes de miniature (`req=tmb`) et lorsque le paramètre **[!UICONTROL Type de miniature par défaut]** est défini sur **[!UICONTROL Ajuster]**.<br>Il existe trois alignements verticaux parmi lesquels choisir : **[!UICONTROL Alignement en haut]**, **[!UICONTROL Alignement centré]** et **[!UICONTROL Alignement en bas]**.<br>Voir aussi le paramètre [ThumbVertAlign](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-thumbvertalign) dans le guide de référence des visionneuses Dynamic Media. |
 | **[!UICONTROL Délai d’expiration par défaut du cache]** | Un intervalle d’expiration par défaut est donné en heures au cas où un enregistrement de catalogue spécifique ne contient pas de valeur d’expiration de catalogue valide. Définissez sur `-1` pour marquer comme n’expirant jamais. <br>Voir aussi le paramètre [Expiration](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-expiration) dans le guide de référence des visionneuses Dynamic Media. |
-| **[!UICONTROL Type de miniature par défaut]** | Une valeur par défaut pour le type de miniature est donnée lorsqu’un enregistrement de catalogue particulier ne contient pas de valeur ThumbType de catalogue valide. Utilisé uniquement pour les requêtes de miniature (`req=tmb`).<br>Vous avez le choix entre trois types de miniature : **[!UICONTROL Recadrer]**, **[!UICONTROL Ajuster]** et **[!UICONTROL Texture]**.<br>Consultez également le paramètre [ThumbType](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-thumbtype) dans le guide de référence des visionneuses Dynamic Media. |
+| **[!UICONTROL Type de miniature par défaut]** | Une valeur par défaut pour le type de miniature est donnée lorsqu’un enregistrement de catalogue particulier ne contient pas de valeur ThumbType de catalogue valide. Utilisé uniquement pour les requêtes de miniature (`req=tmb`).<br>Il existe trois types de miniature parmi lesquels choisir : **[!UICONTROL Recadrer]**, **[!UICONTROL Ajuster]** et **[!UICONTROL Texturer]**.<br>Voir aussi le paramètre [ThumbType](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-thumbtype) dans le guide de référence des visionneuses Dynamic Media. |
 | **[!UICONTROL Résolution de miniature par défaut]** | Une valeur par défaut pour la résolution de l’objet de miniature est donnée lorsqu’un enregistrement de catalogue particulier ne contient pas de valeur ThumbRes de catalogue valide. Utilisé uniquement pour les requêtes de miniature (`req=tmb`) et lorsque le paramètre **[!UICONTROL Type de miniature par défaut]** est défini sur **[!UICONTROL Texture]**.<br>Voir aussi le paramètre [ThumbRes](https://experienceleague.adobe.com/fr/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-thumbres) dans le guide de référence des visionneuses Dynamic Media. |
 
 ## Onglet Attributs de gestion des couleurs {#color-management-attributes-tab}
@@ -157,7 +158,7 @@ Voir aussi le paramètre [IccRenderIntent](https://experienceleague.adobe.com/fr
 
 ## Tester les ressources avant leur publication {#test-assets-before-making-public}
 
-Secure Testing vous permet de définir un environnement de test sécurisé et de créer une solution business-to-business robuste, basée sur un ensemble configurable d’adresses IP et de plages. Cette fonctionnalité vous permet de faire correspondre vos déploiements Adobe Dynamic Media avec l’architecture de votre système de gestion de contenu et de votre système d’entreprise.
+Secure Testing vous permet de définir un environnement de test sécurisé et de créer une solution business-to-business stable basée sur un ensemble configurable d’adresses IP et de plages. Cette fonctionnalité vous permet de faire correspondre vos déploiements Adobe Dynamic Media avec l’architecture de votre système de gestion de contenu et de votre système d’entreprise.
 
 Grâce à Secure Testing, vous pouvez prévisualiser la version d’évaluation du site web avec du contenu dépublié.
 
@@ -165,7 +166,7 @@ Si vous le souhaitez, vous pouvez créer un environnement d’évaluation plutô
 
 * Prévisualiser les sites web avant le lancement public (site web d’évaluation).
 * Fournir des ressources nécessitant un accès restreint, telles que les catalogues électroniques qui affichent les prix dans une application web B2B.
-* Utiliser des ressources derrière un pare-feu dans le cadre du système de gestion de l’information sur les produits, de l’application du service client, du site de formation, etc.
+* Utilisez des ressources derrière un pare-feu dans le cadre d’un système de gestion de l’information sur les produits, d’une application de service client, d’un site de formation ou de systèmes similaires.
 
 >[!NOTE]
 >
@@ -173,9 +174,9 @@ Si vous le souhaitez, vous pouvez créer un environnement d’évaluation plutô
 
 ### Fonctionnement de Secure Testing {#how-test-assets-works}
 
-La plupart des entreprises utilisent Internet derrière un pare-feu. L’accès à Internet est possible par le biais de certains itinéraires et généralement via une plage limitée d’adresses IP publiques.
+La plupart des entreprises protègent leurs réseaux Internet par un pare-feu. L’accès à Internet est possible par le biais de certains itinéraires et généralement via une plage limitée d’adresses IP publiques.
 
-À partir du réseau de votre entreprise, vous pouvez déterminer votre adresse IP publique à l’aide de sites web tels que [https://www.whatismyip.com/fr](https://www.whatismyip.com/fr/). Vous pouvez également obtenir ces informations auprès de la structure informatique de votre entreprise.
+À partir du réseau de votre entreprise, vous pouvez déterminer votre adresse IP publique à l’aide de sites web tels que [https://www.whatismyip.com](https://www.whatismyip.com/fr/) ou demander ces informations à votre service informatique d’entreprise.
 
 Grâce à Secure Testing, Adobe Dynamic Media établit un serveur d’images dédié pour les environnements d’évaluation ou les applications internes. Toute requête sur ce serveur vérifie l’adresse IP d’origine. Si la requête entrante ne provient pas d’une adresse IP figurant dans la liste approuvée, une réponse d’échec est renvoyée. L’administration d’entreprise d’Adobe Dynamic Media configure la liste approuvée des adresses IP pour l’environnement Secure Testing de l’entreprise.
 
@@ -192,7 +193,7 @@ Les services Secure Testing prennent actuellement en charge les types de ressour
 * Images.
 * Vignettes (requêtes de serveur de rendu).
 * Les clientes et clients doivent demander explicitement la prise en charge du serveur de rendu disponible.
-* Ensembles, notamment ensembles d’images, catalogues électroniques, ensembles de rendus et ensembles de médias.
+* Visionneuses, notamment d’images, d’eCatalog, de rendus et de supports.
 * Visionneuses de médias riches Adobe Dynamic Media standard.
 * Pages JSP Adobe Dynamic Media OnDemand.
 * Contenu statique, notamment fichiers PDF et vidéos diffusées progressivement.
@@ -204,11 +205,11 @@ Les types de ressources et fonctionnalités suivants ne sont actuellement pas pr
 * Recherche de catalogue électronique ou d’informations sur Adobe Dynamic Media Classic.
 * Diffusion vidéo en flux continu RTMP.
 * Impression en ligne.
-* Services UGC (contenu créé par l’utilisateur).
+* Services UGC (contenu créé par l’utilisateur ou l’utilisatrice)
 
   >[!IMPORTANT]
   >
-  >À compter du 1er mai 2023, les ressources UGC (contenu créé par l’utilisateur ou l’utilisatrice) dans Dynamic Media peuvent être utilisées pendant 60 jours à compter de la date de téléchargement. Au bout de 60 jours, les ressources sont supprimées.
+  >À compter du 1er mai 2023, le contenu créé par l’utilisateur Assets dans Dynamic Media restera disponible 60 jours à compter de la date de chargement. Au bout de 60 jours, les ressources sont supprimées.
 
   >[!NOTE]
   >
@@ -237,7 +238,7 @@ Pour vous assurer que le service Secure Testing fonctionne comme prévu, procéd
    * Pour ajouter d’autres adresses IP, répétez les trois étapes précédentes.
    * Passez à l’étape suivante.
 
-1. Dans le coin supérieur droit de la page Server d’images, sélectionnez **[!UICONTROL Enregistrer]**.
+1. Dans le coin supérieur droit de la page Serveur d’images, sélectionnez **[!UICONTROL Enregistrer]**.
 1. Chargez les images souhaitées dans votre compte Adobe Dynamic Media.
 
 <!--    See [Upload files](uploading-files.md#uploading_files). -->
@@ -246,7 +247,7 @@ Pour vous assurer que le service Secure Testing fonctionne comme prévu, procéd
 
 <!--    See [Publish files](publishing-files.md#publishing_files). -->
 
-1. Déterminez le nom de votre service de test sécurisé en accédant à **[!UICONTROL Outils]** > **[!UICONTROL Ressources]** > **[!UICONTROL Paramètres généraux de Dynamic Media]**.
+1. Déterminez le nom de votre service Secure Testing en accédant à **[!UICONTROL Outils]** > **[!UICONTROL Assets]** > **[!UICONTROL Paramètres généraux de Dynamic Media]**.
 1. Sur la page **[!UICONTROL Serveur]**, recherchez le nom du serveur à droite de **[!UICONTROL Nom du serveur publié]**.
 
 Contactez Adobe Care si le nom du serveur est manquant ou si l’URL du serveur ne fonctionne pas.
@@ -264,11 +265,11 @@ Exécutez les tests suivants :
 
 1. Vérifiez si les ressources sont visibles depuis votre réseau d’entreprise.
 
-   Depuis le réseau d’entreprise identifié par la plage d’adresses IP définie précédemment, la version intermédiaire du site Web affiche toutes les images, qu’elles soient marquées pour la publication ou non. Ainsi, vous pouvez tester sans rendre accidentellement les images disponibles avant l’approbation de l’aperçu ou le lancement du produit.
+   Depuis le réseau d’entreprise identifié par la plage d’adresses IP définie précédemment, la version intermédiaire du site Web affiche toutes les images, qu’elles soient marquées pour la publication ou non. Par conséquent, vous pouvez tester sans rendre accidentellement les images disponibles avant l’approbation de l’aperçu ou le lancement du produit.
 
    Vérifiez que la version publique de votre site affiche les ressources publiées comme auparavant avec Adobe Dynamic Media.
 
-1. Depuis l’extérieur de votre réseau d’entreprise, vérifiez que les ressources non publiées (c’est-à-dire non marquées pour la publication) sont protégées contre l’accès par des tiers.
+1. Depuis l’extérieur de votre réseau d’entreprise, vérifiez que les ressources dépubliées (c’est-à-dire non marquées pour la publication) sont protégées contre l’accès par des tiers.
 
    Accédez à votre réseau depuis l’extérieur (depuis votre ordinateur personnel, par exemple, ou via une connexion 4G/5G), puis vérifiez que la version publique du site affiche toutes les ressources publiées, mais aucun contenu non publié.
 
