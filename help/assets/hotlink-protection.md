@@ -31,7 +31,7 @@ ht-degree: 46%
 
 On parle de lien dynamique lorsqu’un site web tiers utilise le code HTML pour afficher une image de votre site web. La bande passante est consommée chaque fois que l’image est demandée, car le navigateur du visiteur y accède directement depuis votre serveur. La *protection* de lien dynamique est une méthode qui empêche d’autres sites web d’établir un lien direct vers des images ou du contenu CSS ou javascript figurant sur vos pages web. Cette configuration permet de réduire l’utilisation inutile de bande passante sous votre compte Dynamic Media.
 
-L’[assistance clientèle d’Experience Manager](https://experienceleague.adobe.com/?support-solution=Experience+Manager&lang=fr#support) peut configurer un filtre référent au niveau du réseau de diffusion de contenu (CDN) afin que le contenu Dynamic Media ne soit diffusé que sur des sites web figurant sur votre liste de sites web autorisés.
+L’[assistance clientèle d’Experience Manager](https://experienceleague.adobe.com/fr?support-solution=Experience+Manager&lang=fr#support) peut configurer un filtre référent au niveau du réseau de diffusion de contenu (CDN) afin que le contenu Dynamic Media ne soit diffusé que sur des sites web figurant sur votre liste de sites web autorisés.
 
 >[!NOTE]
 >

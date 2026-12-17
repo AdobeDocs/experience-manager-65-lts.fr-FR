@@ -75,7 +75,7 @@ Pour utiliser HTTP/2, vous devez respecter les conditions suivantes :
 
 Vous lancez la requête pour activer le HTTP/2 ; elle n’est pas effectuée automatiquement.
 
-1. Pour activer le HTTP/2, envoyez une demande au service clientèle Adobe. Voir [Ouverture d’un ticket d’assistance](https://experienceleague.adobe.com/?support-solution=General&lang=fr&support-tab=home#support).
+1. Pour activer le HTTP/2, envoyez une demande au service clientèle Adobe. Voir [Ouverture d’un ticket d’assistance](https://experienceleague.adobe.com/fr?support-solution=General&lang=fr&support-tab=home#support).
 
    1. Indiquez les informations suivantes dans votre demande de support :
 
