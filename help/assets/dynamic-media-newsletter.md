@@ -1,6 +1,6 @@
 ---
 title: Archive de la newsletter Dynamic Media
-description: La newsletter archivée Dynamic Media d’Experience League était un bulletin d’information mensuel. Elle était conçue pour vous aider à vous familiariser avec Dynamic Media et Dynamic Media Classic afin d’en tirer parti immédiatement. Les newsletters archivées contiennent de précieuses ressources d’acquisition de connaissances qui étaient disponibles dans cette newsletter ponctuelle qui est maintenant abandonnée. Elles comprennent des vidéos pratiques et des présentations de solutions. Elles comprennent également des présentations des principales fonctionnalités telles que les paramètres prédéfinis d’image, les paramètres prédéfinis de visionneuse et les profils vidéo.
+description: L’archive de la newsletter Dynamic Media arrêtée comprend des vidéos pratiques, des présentations des solutions et des présentations des paramètres d’image prédéfinis, des paramètres prédéfinis de visionneuse et des profils vidéo.
 keywords: Dynamic Media;newsletter;mises à jour de produit;conseils et astuces;événements;succès client;blog;blogs;images;vidéos;fonctionnalités;capacités
 contentOwner: Rick Brough
 solution: Experience Manager, Experience Manager Assets
@@ -27,10 +27,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: fb0e49081afe4631dcc3d4704a32bde0dc1dec84
 workflow-type: tm+mt
-source-wordcount: '1111'
-ht-degree: 100%
+source-wordcount: '1023'
+ht-degree: 56%
 ---
 # ![Logo de la newsletter Dynamic Media](/help/assets/assets/dynamic-media-newsletter-logo.png)
 
@@ -38,9 +38,9 @@ ht-degree: 100%
 >
 >La newsletter mensuelle est maintenant arrêtée. Cependant, vous pouvez toujours accéder aux archives de la newsletter ci-dessous.
 
-La newsletter Dynamic Media d’Experience League était conçue pour vous aider à vous familiariser rapidement avec Dynamic Media et Dynamic Media Classic afin que vous puissiez commencer à en tirer profit immédiatement.
+La newsletter Dynamic Media d’Adobe Experience League vous aide à en savoir plus sur Dynamic Media et Dynamic Media Classic pour commencer à utiliser le produit efficacement.
 
-Dans cette newsletter unique archivée, vous trouverez des ressources précieuses pour développer vos connaissances, telles que des vidéos pratiques et des présentations de solutions. Il existe également des présentations des principales fonctionnalités telles que les paramètres prédéfinis d’image, les paramètres prédéfinis de visionneuse et les profils vidéo.
+Dans cette newsletter archivée, vous trouverez de précieuses ressources éducatives telles que des vidéos pratiques et des présentations de solutions. Il existe également des présentations des principales fonctionnalités telles que les paramètres prédéfinis d’image, les paramètres prédéfinis de visionneuse et les profils vidéo.
 
 <!--
 ## Get inspired - Stay informed
@@ -71,10 +71,10 @@ Dans cette newsletter unique archivée, vous trouverez des ressources précieuse
 
   Dans ce numéro :
 
-  * Explorez les trois façons dont votre investissement dans les médias riches peut vous aider en ces temps difficiles.
-  * Inscrivez-vous au webinaire pour savoir comment alléger le chargement de votre page avec l’imagerie numérique.
+  * Explorez les trois façons dont votre investissement dans les médias riches peut vous aider pendant ces périodes de perturbation de l’activité.
+  * Pour découvrir comment alléger le chargement de vos pages avec l’imagerie dynamique, inscrivez-vous au webinaire.
   * Regardez les webinaires Skill Builder à la demande pour Dynamic Media Classic.
-  * Regardez les sessions Dynamic Media du sommet Adobe en ligne 2020.
+  * Regardez les sessions Dynamic Media de l’Adobe Summit en ligne 2020.
   * En savoir plus sur les audits gratuits Dynamic Media Classic d’Adobe.
   * Faites la connaissance de `Jon Monroe`, responsable de programme senior pour Adobe Customer Solutions.
 
@@ -82,10 +82,10 @@ Dans cette newsletter unique archivée, vous trouverez des ressources précieuse
 
   Dans ce numéro :
 
-  * Participez à de nouveaux webinaires Skill Builder et devenez un expert Dynamic Media Classic.
-  * Découvrez où trouver Dynamic Media lors du sommet Adobe 2020.
-  * Explorez les puissantes fonctions de recadrage de Dynamic Media.
-  * Profitez d’un audit gratuit d’Adobe pour vous aider à exploiter tout le potentiel de Dynamic Media Classic.
+  * Participez à de nouveaux webinaires de renforcement des compétences et devenez un expert de Dynamic Media Classic.
+  * Découvrez où trouver Dynamic Media lors de l’Adobe Summit 2020.
+  * Découvrez comment utiliser les fonctionnalités de recadrage de Dynamic Media.
+  * Pour vous aider à améliorer votre utilisation de Dynamic Media Classic, utilisez un audit gratuit d’Adobe.
   * Découvrez la nouvelle interface utilisateur Dynamic Media Classic.
   * Faites la connaissance de `Georgia Myers` de l’équipe du compte d’Adobe pour Adobe Experience Cloud.
 
@@ -93,10 +93,10 @@ Dans cette newsletter unique archivée, vous trouverez des ressources précieuse
 
   Dans ce numéro :
 
-  * Cinq nouveaux webinaires Skill Builder pour perfectionner vos compétences dans Dynamic Media Classic.
-  * Un audit gratuit pour vous aider à tirer le meilleur parti de Dynamic Media Classic.
+  * Cinq nouveaux webinaires de renforcement des compétences pour améliorer vos compétences Dynamic Media Classic.
+  * Un audit gratuit pour vous aider à améliorer votre utilisation de Dynamic Media Classic.
   * Une saison record d’achats des fêtes pour les clients utilisant les médias riches Adobe.
-  * Votre guide de sélection d’une solution de gestion des ressources numériques (DAM) qui répondra à vos besoins dès aujourd’hui et vous préparera pour le futur avec les médias riches.
+  * Votre guide de sélection d’une gestion des ressources numériques (DAM) qui répond à vos besoins actuels et vous prépare aux développements futurs dans les médias riches.
   * Faites la connaissance de `Mark Dean`, spécialiste des médias numériques.
 
 * **[Novembre 2019, numéro 11](https://experienceleague.adobe.com/tools/dynamic-media-demo/newsletter/Dynamic_Media_Newsletter_11_2019_Nov.html?lang=fr)**
@@ -106,7 +106,7 @@ Dans cette newsletter unique archivée, vous trouverez des ressources précieuse
   * Actualisation de l’interface utilisateur de Dynamic Media Classic
   * Nouvelles fonctionnalités puissantes de sécurité.
   * Comment Adobe se prépare pour vous faire profiter d’une période de fêtes réussie.
-  * Partagez la newsletter avec vos collègues pour développer l’expertise de votre équipe.
+  * Pour développer l’expertise de votre équipe, partagez la newsletter avec vos collègues.
   * Rencontre avec `Apoorva Gupta`, responsable produit principal chez Dynamic Media.
 
 * **[Octobre 2019, numéro 10](https://experienceleague.adobe.com/tools/dynamic-media-demo/newsletter/Dynamic_Media_Newsletter_10_2019_Oct.html?lang=fr)**
@@ -114,72 +114,71 @@ Dans cette newsletter unique archivée, vous trouverez des ressources précieuse
   Dans ce numéro :
 
   * Comment obtenir des analyses avancées sur les actions des visiteurs dans vos visionneuses de contenu Dynamic Media.
-  * Infographie et conseils sur la manière d’obtenir des résultats étonnants de la diffusion d’images et de vidéos de haute qualité.
-  * Article CMSwire qui vous aide à comprendre comment mettre à jour votre stratégie de médias riches pour répondre aux attentes des clients actuels.
+  * Infographie et conseils pour des résultats de haute qualité issus de la diffusion d’images et de vidéos de haute qualité.
+  * Un article CMSwire vous aide à comprendre comment mettre à jour votre stratégie de médias riches. Il répond aux attentes actuelles des clients.
   * Accès au webinaire de la série Skill Builder, portant sur Dynamic Media et disponible à la demande.
   * Rencontre avec `Nick Peters`, directeur de la section Ingénierie de la fiabilité du site pour Adobe Experience Manager.
-  * Prendre en main Dynamic Media et Dynamic Media Classic dans Experience League.
+  * Découvrez Dynamic Media et Dynamic Media Classic dans Adobe Experience League.
 
 * **[Septembre 2019, numéro 09](https://experienceleague.adobe.com/tools/dynamic-media-demo/newsletter/Dynamic_Media_Newsletter_09_2019_Sept.html?lang=fr)**
 
   Dans ce numéro :
 
-  * Fluidifiez vos expériences client en évitant ces 9 écueils.
+  * Améliorez vos expériences client en résolvant ces 9 problèmes courants.
   * Découvrez comment l’équipe Dynamic Media peut vous aider à vous préparer à une journée de trafic de visiteurs plus élevé que la normale.
-  * Une deuxième chance de suivre deux webinaires de la série Skill Builder.
+  * Une opportunité d’afficher deux webinaires de renforcement des compétences récents.
   * Regardez le webinaire à la demande sur la protection de vos ressources numériques contre le piratage.
   * Faites la connaissance de `Bridget Roman`, responsable principale de marketing produit pour Experience Manager Assets.
-  * Prendre en main Dynamic Media et Dynamic Media Classic dans Experience League.
+  * Découvrez Dynamic Media et Dynamic Media Classic dans Adobe Experience League.
 
 * **[Août 2019, numéro 08](https://experienceleague.adobe.com/tools/dynamic-media-demo/newsletter/Dynamic_Media_Newsletter_08_2019_Aug.html?lang=fr)**
 
   Dans ce numéro :
 
   * Découvrez les fonctionnalités disponibles uniquement lorsque vous effectuez une mise à niveau vers Dynamic Media.
-  * Découvrez une série de webinaires conçus pour vous aider à maîtriser rapidement Experience Manager Assets et Dynamic Media.
-  * Faites vos premiers pas vers une utilisation optimale de Dynamic Media grâce à Experience League.
-  * Découvrez en avant-première une puissante intégration prévue pour septembre et qui vous permettra d’analyser la manière dont vos visiteurs utilisent avec vos médias riches.
-  * Rencontre avec `PieterJan Pieper`, assistant de support technique Dynamic Media.
+  * Découvrez une série de webinaires conçus pour vous en apprendre plus sur Experience Manager Assets et Dynamic Media.
+  * Démarrez votre processus d’utilisation de Dynamic Media sur Adobe Experience League.
+  * Découvrez rapidement une puissante intégration, prévue pour septembre, qui vous permet d’analyser la manière dont les visiteurs interagissent avec vos médias riches.
+  * Faites la connaissance de `PieterJan Pieper`, spécialiste du support technique Dynamic Media.
 
 * **[Juillet 2019, numéro 07](https://experienceleague.adobe.com/tools/dynamic-media-demo/newsletter/Dynamic_Media_Newsletter_07_2019_July.html?lang=fr)**
 
   Dans ce numéro :
 
-  * Découvrez des ressources et informations qui vous permettent de gérer correctement vos ressources à forte valeur ajoutée afin de fournir en toute confiance des expériences qui font que vos visiteurs reviendront.
+  * Les ressources et les informations vous permettent de gérer correctement vos ressources à forte valeur ajoutée. Ils vous aident à proposer en toute confiance des expériences qui encouragent les visites répétées.
   * Découvrez le prochain webinaire sur la protection de vos ressources numériques.
-  * Découvrez les prochaines étapes de l’Adobe Insider Tour.
+  * Prochains lieux de la visite guidée d’Adobe Insider, riche en informations.
   * Découvrez des fonctionnalités intéressantes disponibles lorsque vous disposez de Dynamic Media dans Experience Manager Assets (Experience Manager Assets).
-  * Ajoutez des vidéos à 360 degrés et des miniatures vidéo personnalisées à votre site web.
+  * Ajout de vidéos à 360 degrés et de miniatures vidéo personnalisées à votre site web.
   * Rencontre avec `Andrew Hathaway`, consultant principal en solutions pour Dynamic Media dans Experience Manager Assets.
 
 * **[Juin 2019, numéro 06](https://experienceleague.adobe.com/tools/dynamic-media-demo/newsletter/Dynamic_Media_Newsletter_06_2019_June.html?lang=fr)**
 
   Dans ce numéro :
 
-  * Regardez des vidéos qui mettent en évidence l’utilité de la mise à niveau vers Dynamic Media dans Experience Manager Assets.
-  * Regardez des tutoriels vidéo importants dans Experience League.
+  * Regardez des vidéos qui soulignent les avantages de la mise à niveau vers Dynamic Media dans Experience Manager Assets.
+  * Regardez les principales vidéos pratiques dans Adobe Experience League.
   * Apprenez-en plus sur le prochain Adobe Insider Tour.
-  * Découvrez comment vous pouvez protéger vos ressources numériques contre le piratage.
+  * Découvrez comment protéger vos ressources numériques contre le piratage.
   * Découvrez le recadrage intelligent des images piloté par l’IA.
-  * Rencontre avec `Alex Thiers`, un des principaux acteurs à l’origine des nombreuses fonctionnalités et innovations de Dynamic Media et de Dynamic Media Classic.
+  * Faites la connaissance de `Alex Thiers`, l’un des contributeurs à l’origine des nombreuses fonctionnalités et innovations de Dynamic Media et de Dynamic Media Classic.
 
 * **[Mai 2019, numéro 05](https://experienceleague.adobe.com/tools/dynamic-media-demo/newsletter/Dynamic_Media_Newsletter_05_2019_May.html?lang=fr)**
 
   Dans ce numéro :
 
-  * Explorez les 10 principales fonctionnalités cachées de Dynamic Media Classic dans cet article de blog.
-  * Regardez des tutoriels vidéo importants dans Experience League.
+  * Explorez les dix principales fonctionnalités cachées de Dynamic Media Classic dans un article de blog.
+  * Regardez les principales vidéos pratiques dans Adobe Experience League.
   * Découvrez le prochain Adobe Insider Tour.
   * Pour mettre à jour votre stratégie de média enrichi, lisez cette série de blogs en trois parties.
   * Découvrez le recadrage intelligent des vidéos piloté par l’IA.
 
 * **[Avril 2019, numéro 04](https://experienceleague.adobe.com/tools/dynamic-media-demo/newsletter/Dynamic_Media_Newsletter_04_2019_April.html?lang=fr)**
 
-  Bienvenue au numéro d’inauguration de la newsletter Dynamic Media. La nouvelle newsletter Adobe fourmille d’actualités, d’événements et de ressources. Son contenu est destiné aux utilisateurs de Dynamic Media dans Experience Manager Assets et Adobe Dynamic Media Classic.
+  Bienvenue dans le numéro inaugural de la newsletter Dynamic Media. La nouvelle newsletter mensuelle d’Adobe fourmille d’actualités, d’événements et de ressources. Son contenu est destiné aux utilisateurs de Dynamic Media dans Experience Manager Assets et Adobe Dynamic Media Classic.
 
   Dans ce numéro :
 
-  * Inscrivez-vous au webinaire sur les fonctionnalités cachées de Dynamic Media Classic d’Adobe.
+  * Inscrivez-vous au webinaire sur les fonctionnalités avancées d’Adobe Dynamic Media Classic.
   * Pour vous aider à développer votre stratégie de média enrichi, découvrez les séries de webinaires à la demande d’Adobe.
   * Découvrez les principaux cas d’utilisation des médias riches et les solutions d’Adobe dans ce domaine.
-  * ...et bien plus encore !
