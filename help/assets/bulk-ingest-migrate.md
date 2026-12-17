@@ -56,4 +56,4 @@ Consultez également la section [Configuration de Dynamic Media en mode Scene7]
 1. L’assistance clientèle d’Adobe pour Experience Manager vous fournit les informations d’identification au FTP et l’accès au pack de fonctionnalités 18912.
 1. Une fois reçu le pack de fonctionnalités 18912, installez-le.
 
-   Pour plus d’informations sur l’utilisation des packages et de la distribution logicielle dans Experience Manager, consultez ](/help/sites-administering/package-manager.md)Utilisation des packages[.
+   Pour plus d’informations sur l’utilisation des packages et de la distribution logicielle dans Experience Manager, consultez [&#128279;](/help/sites-administering/package-manager.md)Utilisation des packages.
