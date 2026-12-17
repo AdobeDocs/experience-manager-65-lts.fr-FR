@@ -41,7 +41,7 @@ Reportez-vous à la section [configuration des services de contenu dynamique](#i
 
 >[!NOTE]
 >
->Si nécessaire, vous pouvez envoyer un ticket d’assistance après le [processus d’assistance](https://experienceleague.adobe.com/?lang=fr&support-tab=home#support).
+>Si nécessaire, vous pouvez envoyer un ticket d’assistance après le [processus d’assistance](https://experienceleague.adobe.com/fr?lang=fr&support-tab=home#support).
 
 ## Configuration OAuth pour les utilisateurs et utilisatrices AMS existants {#oauth-config-new-ams-users}
 
@@ -58,7 +58,7 @@ Une configuration OAuth requiert les conditions préalables suivantes :
 
 ### Configuration OAuth pour les utilisateurs AMS et On-Prem existants {#steps-config-oauth-onprem}
 
-L’administrateur système peut effectuer les étapes suivantes. Les clients AMS contactent le représentant Adobe ou soumettent un ticket d’assistance à la suite du [processus d’assistance](https://experienceleague.adobe.com/?lang=fr&support-tab=home#support).
+L’administrateur système peut effectuer les étapes suivantes. Les clients AMS contactent le représentant Adobe ou soumettent un ticket d’assistance à la suite du [processus d’assistance](https://experienceleague.adobe.com/fr?lang=fr&support-tab=home#support).
 
 1. Ajoutez ou mettez à jour les propriétés suivantes dans `com.adobe.granite.auth.oauth.accesstoken.provider.<randomnumbers>.config` :
 
@@ -140,7 +140,7 @@ Un certificat public permet d’authentifier votre profil sur Adobe Developer 
 
    >[!NOTE]
    >
-   >L’URL fournie en tant qu’[!UICONTROL URL de service] n’est pas accessible via le navigateur et génère un message d’erreur 404. La configuration fonctionne correctement avec la même valeur que le paramètre [!UICONTROL URL de service]. Pour connaître le statut général du service et le planning de maintenance, consultez [https://status.adobe.com](https://status.adobe.com).
+   >L’URL fournie en tant qu’[!UICONTROL URL de service] n’est pas accessible via le navigateur et génère un message d’erreur 404. La configuration fonctionne correctement avec la même valeur que le paramètre [!UICONTROL URL de service]. Pour connaître le statut général du service et le planning de maintenance, consultez [https://status.adobe.com/fr-fr](https://status.adobe.com/fr-fr).
 
 1. Cliquez sur **[!UICONTROL Télécharger le certificat public pour l’intégration OAuth]** et téléchargez le fichier de certificat public `AEM-SmartTags.crt`. De plus, vous n’êtes plus tenu de télécharger ce certificat dans le Adobe Developer Console.
 
