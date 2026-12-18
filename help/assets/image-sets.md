@@ -28,16 +28,16 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: d74a0ca06e91959f1df22afe233214d51dd18eb0
 workflow-type: tm+mt
-source-wordcount: '2299'
-ht-degree: 100%
+source-wordcount: '2285'
+ht-degree: 84%
 ---
 # Ensembles d’images {#image-sets}
 
 Les ensembles d’images offrent une expérience de visionnage intégrée en permettant d’afficher différentes vues d’un élément en sélectionnant une miniature. Les ensembles d’images permettent de présenter différentes vues d’un élément. Elles offrent des outils de zoom afin d’examiner les images de plus près.
 
-Les ensembles d’images sont désignés par une bannière comportant le mot `IMAGESET`. En outre, si l’ensemble d’images est publié, la date de publication, indiquée par l’icône représentant la **[!UICONTROL Terre]**, figure sur la bannière avec la date de dernière modification, indiquée par l’icône représentant un **[!UICONTROL crayon]**.
+Une bannière comportant le mot `IMAGESET` désigne les visionneuses d’images. En outre, si la visionneuse d’images est publiée, la date de publication, indiquée par l’icône **[!UICONTROL Monde]**, figure sur la bannière avec la date de dernière modification, indiquée par l’icône **[!UICONTROL Crayon]**.
 
 ![Ensemble d’images](assets/chlimage_1-339.png)
 
@@ -45,7 +45,7 @@ Dans un ensemble d’images, vous pouvez également créer des échantillons en 
 
 Cette application est utile lorsque vous souhaitez afficher un élément avec une couleur, un modèle ou une finition différente. Pour créer un ensemble d’images avec des échantillons de couleur, vous avez besoin d’une image pour chaque couleur, modèle ou finition que vous souhaitez présenter. Vous avez également besoin d’un échantillon de couleur, de motif ou de finition pour chaque couleur, motif ou finition.
 
-Supposons que vous souhaitiez présenter des images de casquettes avec des visières de couleurs différentes ; les visières sont rouge, vert et bleu. Dans ce cas, vous avez besoin de trois prises de vue de la même casquette. Vous avez besoin d’une prise avec une visière rouge, une avec une verte, et une avec une bleue. Vous avez également besoin d’un échantillon de couleur rouge, vert et bleu. Les échantillons de couleurs servent de miniatures sur lesquelles les utilisateurs et utilisatrices sélectionnent la visionneuse des séries d’échantillons pour voir les visières rouge, verte ou bleue.
+Supposons que vous souhaitiez présenter des images de casquettes avec des visières de couleurs différentes ; les visières sont rouge, vert et bleu. Dans ce cas, vous avez besoin de trois prises de vue de la même casquette. Vous avez besoin d&#39;une photo à bec rouge, d&#39;une photo à bec vert et d&#39;une photo à bec bleu. Vous avez également besoin d’un échantillon de couleur rouge, vert et bleu. Les échantillons de couleurs servent de miniatures sur lesquelles les utilisateurs et utilisatrices sélectionnent la visionneuse des séries d’échantillons pour voir les visières rouge, verte ou bleue.
 
 >[!NOTE]
 >
@@ -68,7 +68,7 @@ Voir aussi [Limites de Dynamic Media](/help/assets/limitations.md).
 
 1. [Chargez les images sources originales pour plusieurs vues](#uploading-assets-in-image-sets).
 
-   Commencez par charger les images pour les ensembles d’images. Lorsque vous sélectionnez des images, n’oubliez pas que vos clientes et clients peuvent zoomer sur les images dans la visionneuse d’ensembles d’images. Assurez-vous que les images font au moins 2 000 pixels dans leur dimension la plus grande pour obtenir un détail de zoom optimal. Dynamic Media peut générer des images de jusqu’à 25 mégapixels chacune. Par exemple, vous pouvez utiliser une image de 5 000 x 5 000 mégapixels, ou toute autre combinaison de taille pouvant atteindre 25 mégapixels.
+   Commencez par charger les images pour les ensembles d’images. Lorsque vous sélectionnez des images, n’oubliez pas que vos clientes et clients peuvent zoomer sur les images dans la visionneuse d’ensembles d’images. Assurez-vous que les images font au moins 2 000 pixels dans leur plus grande dimension pour un détail de zoom optimal. Dynamic Media peut générer des images de jusqu’à 25 mégapixels chacune. Par exemple, utilisez une image de 5 000 x 5 000 pixels ou toute autre combinaison de taille allant jusqu’à 25 mégapixels.
 
    Consultez la section [Dynamic Media - Formats d’image matricielle pris en charge](/help/assets/assets-formats.md#supported-raster-image-formats-dynamic-media) pour obtenir une liste des formats pris en charge par les ensembles d’images.
 
@@ -85,7 +85,7 @@ Voir aussi [Limites de Dynamic Media](/help/assets/limitations.md).
    >
    >Les ensembles par lot sont créés par le système IPS (Image Exploitation System) dans le cadre de l’ingestion des ressources et sont disponibles uniquement dans Dynamic Media en mode Scene7.
 
-   Consultez la section [Préparation du chargement de ressources d’ensemble d’images et Chargement des fichiers](#uploading-assets-in-image-sets).
+   Consultez la section [Préparation du chargement de vos fichiers par Assets pour la visionneuse d’images](#uploading-assets-in-image-sets).
 
    Voir [Utilisation de sélecteurs](/help/assets/working-with-selectors.md).
 
@@ -95,22 +95,22 @@ Voir aussi [Limites de Dynamic Media](/help/assets/limitations.md).
 
    Accédez à **[!UICONTROL Outils]** > **[!UICONTROL Ressources]** > **[!UICONTROL Paramètres prédéfinis de la visionneuse]** si vous souhaitez créer ou modifier des paramètres prédéfinis de visionneuse.
 
-1. (Facultatif) [Affichez les ensembles d’images](/help/assets/image-sets.md#viewing-image-sets) créés à l’aide de paramètres prédéfinis de visionneuse par lot.
+1. (Facultatif) [Affichez une visionneuse d’images](/help/assets/image-sets.md#viewing-image-sets) créée à l’aide de paramètres prédéfinis de visionneuse par lot.
 1. [Prévisualisez un ensemble d’images](/help/assets/previewing-assets.md).
 
    Sélectionnez l’ensemble d’images pour pouvoir le prévisualiser. Sélectionnez les icônes des miniatures afin d’examiner votre ensemble d’images dans la visionneuse sélectionnée. Vous pouvez choisir différentes visionneuses dans le menu **[!UICONTROL Visionneuses]** disponible dans le menu déroulant du rail gauche.
 
 1. [Publication d’un ensemble d’images](/help/assets/publishing-dynamicmedia-assets.md).
 
-   La publication d’un ensemble d’images active le code intégré et URL. En outre, vous devez [publier tous les paramètres prédéfinis de visionneuse personnalisés](/help/assets/managing-viewer-presets.md) que vous avez créés. Les paramètres prédéfinis de visionneuse prêts à l’emploi sont déjà publiés.
+   La publication d’un ensemble d’images active le code intégré et URL. En outre, vous devez [publier tous les paramètres prédéfinis de visionneuse personnalisés](/help/assets/managing-viewer-presets.md) que vous avez créés. Les paramètres prédéfinis de visionneuse standard sont déjà publiés.
 
-1. [Liez des URL à l’application web](/help/assets/linking-urls-to-yourwebapplication.md) ou [incorporez la vidéo ou la visionneuse d’images](/help/assets/embed-code.md).
+1. [Lier des URL à votre application web](/help/assets/linking-urls-to-yourwebapplication.md) ou [Incorporer la vidéo ou Adobe Image Viewer](/help/assets/embed-code.md).
 
    Experience Manager Assets crée des appels URL pour les ensembles d’images et les active une fois que vous avez publié l’ensemble d’images. Vous pouvez copier ces URL lorsque vous prévisualisez les ressources. En outre, vous pouvez également les incorporer dans votre site web.
 
    Sélectionnez l’ensemble d’images, puis, dans le menu déroulant du rail de gauche, sélectionnez **[!UICONTROL Visionneuses]**.
 
-   Voir [Liaison d’un ensemble d’images à une page web](/help/assets/linking-urls-to-yourwebapplication.md) et [Intégration de la visionneuse d’images ou de vidéos](/help/assets/embed-code.md).
+   Voir [Liaison d’une visionneuse d’images à une page web](/help/assets/linking-urls-to-yourwebapplication.md) et [Intégration de la vidéo ou d’Adobe Image Viewer](/help/assets/embed-code.md).
 
 Pour modifier des ensembles d’images, consultez la section [Modification d’ensembles d’images](#editing-image-sets). Vous pouvez en outre afficher et modifier les [propriétés de l’ensemble d’images](/help/assets/manage-assets.md#editing-properties).
 
@@ -118,13 +118,13 @@ Si vous rencontrez des problèmes lors de la création des visionneuses, reporte
 
 ## Chargement de ressources dans les ensembles d’images {#uploading-assets-in-image-sets}
 
-Commencez par charger les images pour les ensembles d’images. Lorsque vous sélectionnez des images, n’oubliez pas que vos clientes et clients peuvent zoomer sur les images dans la visionneuse d’ensembles d’images. Assurez-vous que les images font au moins 2 000 pixels dans leur dimension la plus grande. Les ensembles d’images prennent en charge de nombreux formats de fichier image, mais les formats sans perte TIFF, PNG et EPS sont recommandés.
+Commencez par charger les images pour les ensembles d’images. Lorsque vous sélectionnez des images, n’oubliez pas que vos clientes et clients peuvent zoomer sur les images dans la visionneuse d’ensembles d’images. Assurez-vous que les images font au moins 2 000 pixels dans leur plus grande dimension. Les ensembles d’images prennent en charge de nombreux formats de fichier image, mais les formats sans perte TIFF, PNG et EPS sont recommandés.
 
-Vous pouvez charger des images pour les ensembles d’images comme vous le feriez pour [charger une autre ressource dans AEM Assets](/help/assets/manage-assets.md#uploading-assets).
+Chargez les images des visionneuses d’images lorsque vous [chargez une autre ressource dans Assets](/help/assets/manage-assets.md#uploading-assets).
 
 Consultez la section [Dynamic Media - Formats d’image matricielle pris en charge](/help/assets/assets-formats.md#supported-raster-image-formats-dynamic-media) pour obtenir une liste des formats pris en charge par les ensembles d’images.
 
-### Préparation du chargement de ressources d’ensemble d’images {#preparing-image-set-assets-for-upload}
+### Préparation du chargement d’une visionneuse d’images Assets {#preparing-image-set-assets-for-upload}
 
 Avant de créer un ensemble d’images, assurez-vous que la taille et le format des images sont corrects.
 
@@ -148,15 +148,15 @@ Vous pouvez créer des ensembles d’images par le biais de l’interface d’ut
 >[!NOTE]
 >
 >Vous pouvez également créer des ensembles d’images automatiquement par l’intermédiaire des [paramètres prédéfinis de visionneuses par lot](/help/assets/config-dms7.md#creating-batch-set-presets-to-auto-generate-image-sets-and-spin-sets).
->**Important :** les ensembles par lot sont créés par le système IPS (Image Exploitation System) dans le cadre de l’ingestion des ressources et sont disponibles uniquement dans Dynamic Media en mode Scene7.
+>**Important :** l’IPS (Image Production System) crée des ensembles par lot dans le cadre de l’ingestion des ressources et ils sont disponibles uniquement dans Dynamic Media en mode Scene7.
 
 Lorsque vous ajoutez des ressources à votre visionneuse, elles sont automatiquement ajoutées dans l’ordre alphanumérique. Vous pouvez réorganiser ou trier manuellement les ressources après les avoir ajoutées.
 
 >[!NOTE]
 >
->Les ensembles d’images ne sont pas pris en charge pour les ressources dont le nom de fichier contient une virgule « , ».
+>Les visionneuses d’images ne sont pas prises en charge pour les ressources dont le nom de fichier contient une virgule (,).
 
-Lorsque vous créez un ensemble d’images, Adobe recommande les bonnes pratiques suivantes et applique les limites ci-dessous :
+Lorsque vous créez un ensemble d’images, Adobe recommande les bonnes pratiques suivantes et applique les limites suivantes :
 
 | Type de limite | Bonne pratique | Limite imposée |
 | --- | --- | --- |
@@ -187,7 +187,7 @@ Consultez également la section [Limites de Dynamic Media](/help/assets/limitat
 
    Sélectionnez les ressources que vous souhaitez inclure dans l’ensemble d’images. Les ressources sélectionnées sont cochées. Lorsque vous avez terminé, en haut à droite de la page, sélectionnez **[!UICONTROL Sélectionner]**.
 
-   Le sélecteur de ressources vous permet de rechercher des ressources en saisissant un mot-clé, puis en appuyant ou en cliquant sur **[!UICONTROL Entrée]**. Vous pouvez également appliquer des filtres pour affiner vos résultats de recherche. Vous pouvez filtrer par chemin, collection, type de fichier et balise. Sélectionnez le filtre, puis sélectionnez l’icône **[!UICONTROL Filtre]** de la barre d’outils. Modifiez l’affichage en appuyant sur l’icône Affichage et en sélectionnant **[!UICONTROL Vue Colonnes]**, **[!UICONTROL Vue Carte]** ou **[!UICONTROL Vue Liste]**.
+   Le sélecteur de ressources vous permet de rechercher des ressources en saisissant un mot-clé, puis en appuyant ou en cliquant sur **[!UICONTROL Entrée]**. Pour affiner les résultats de la recherche, appliquez des filtres. Vous pouvez filtrer par chemin, collection, type de fichier et balise. Sélectionnez le filtre, puis sélectionnez l’icône **[!UICONTROL Filtre]** de la barre d’outils. Modifiez l’affichage en appuyant sur l’icône Affichage et en sélectionnant **[!UICONTROL Vue Colonnes]**, **[!UICONTROL Vue Carte]** ou **[!UICONTROL Vue Liste]**.
 
    Voir [Utilisation de sélecteurs](/help/assets/working-with-selectors.md).
 
@@ -211,7 +211,7 @@ Consultez également la section [Limites de Dynamic Media](/help/assets/limitat
    >
    >Lors de la création de l’ensemble d’images, vous pouvez modifier la miniature de l’ensemble d’images ou autoriser Experience Manager à la sélectionner automatiquement en fonction des ressources de l’ensemble d’images. Pour sélectionner une miniature, sélectionnez **[!UICONTROL Modifier la miniature]** au-dessus du champ Titre de la page de l’éditeur d’ensemble d’images, puis sélectionnez une image (vous pouvez également accéder à d’autres dossiers pour rechercher des images). Si vous avez sélectionné une miniature et décidez ensuite que vous souhaitez qu’Experience Manager en génère une depuis l’ensemble d’images, sélectionnez **[!UICONTROL Basculer vers]** > **[!UICONTROL Miniature automatique]**.
 
-1. Sélectionnez **[!UICONTROL Enregistrer]**. Le nouvel ensemble d’images apparaît dans le dossier dans lequel vous l’avez créé.
+1. Sélectionnez **[!UICONTROL Enregistrer]**. La visionneuse d’images que vous venez de créer apparaît dans le dossier où vous l’avez créée.
 
 ## Affichage d’un ensemble d’images {#viewing-image-sets}
 
@@ -219,11 +219,11 @@ Vous pouvez créer des ensembles d’images dans l’interface d’utilisation o
 
 >[!IMPORTANT]
 >
->Les ensembles par lot sont créés par le système IPS [Image Exploitation System] dans le cadre de l’ingestion des ressources et sont disponibles uniquement dans Dynamic Media en mode Scene7.)
+>Le système de production d’images [IPS] crée des ensembles par lot dans le cadre de l’ingestion des ressources et ils ne sont disponibles que dans Dynamic Media en mode Scene7.
 
-Notez toutefois que les visionneuses créées à l’aide de paramètres prédéfinis d’ensemble par lot *ne s’affichent pas* dans l’interface utilisateur. Vous pouvez afficher ces visionneuses de trois manières différentes. (Ces méthodes sont disponibles même si vous avez créé les ensembles d’images dans l’interface d’utilisation.)
+Toutefois, les visionneuses créées à l’aide de paramètres prédéfinis d’ensemble par lot n’apparaissent *pas* dans l’interface utilisateur. Vous pouvez afficher ces visionneuses de trois manières différentes. (Ces méthodes sont disponibles même si vous avez créé les ensembles d’images dans l’interface d’utilisation.)
 
-* Ouvrez les propriétés d’une ressource individuelle. Les propriétés indiquent les visionneuses dont la ressource sélectionnée fait partie ou auxquelles elle est référencée. Sélectionnez le nom de la visionneuse si vous souhaitez afficher la totalité de la visionneuse.
+* Ouvrez les propriétés d’une ressource individuelle. Les propriétés indiquent les visionneuses dans lesquelles la ressource sélectionnée est référencée ou dont elle fait partie. Sélectionnez le nom de la visionneuse si vous souhaitez afficher la totalité de la visionneuse.
 
   ![6_5_imageset-assetproperties](assets/6_5_imageset-assetproperties2.png)
 
@@ -233,7 +233,7 @@ Notez toutefois que les visionneuses créées à l’aide de paramètres prédé
 
 * À partir de la recherche, vous pouvez sélectionner **[!UICONTROL Filtre]**, développer **[!UICONTROL Dynamic Media]**, puis sélectionner **[!UICONTROL Jeux]**.
 
-  La recherche renvoie les visionneuses correspondantes qui ont soit été créées manuellement dans l’interface utilisateur, soit automatiquement au moyen de paramètres prédéfinis d’ensemble par lot. Dans le cas des visionneuses automatisées, la requête de recherche est effectuée à l’aide du critère « Commence par », à la différence de la recherche Experience Manager qui repose sur l’utilisation du critère « Contient ». Définir le filtre sur **[!UICONTROL Visionneuses]** est le seul moyen de rechercher des ensembles automatisés.
+  La recherche renvoie les visionneuses correspondantes qui ont soit été créées manuellement dans l’interface utilisateur, soit automatiquement au moyen de paramètres prédéfinis d’ensemble par lot. Dans le cas des visionneuses automatisées, la requête de recherche est effectuée à l’aide du critère « Commence par », ce qui diffère de la recherche Experience Manager, qui repose sur l’utilisation du critère « Contient ». La définition du filtre sur **[!UICONTROL Visionneuses]** constitue la seule méthode de recherche dans des visionneuses automatisées.
 
   ![chlimage_1-134](assets/chlimage_1-134.png)
 
@@ -257,7 +257,7 @@ Vous pouvez effectuer diverses tâches de modification sur les ensembles d’ima
 
    * Pointez sur une ressource d’ensemble d’images, puis sélectionnez **[!UICONTROL Modifier]** (icône de crayon).
    * Pointez sur une ressource d’ensemble d’image, sélectionnez **[!UICONTROL Sélectionner]** (icône de coche), puis **[!UICONTROL Modifier]** sur la barre d’outils.
-   * Sélectionnez une ressource d’ensemble d’images, puis sélectionnez **[!UICONTROL Modifier]** (icône de crayon) dans la barre d’outils.
+   * Select une ressource de visionneuse d’images, puis sélectionnez **[!UICONTROL Modifier]** (icône de crayon) sur la barre d’outils.
 
 1. Pour modifier les images dans l’ensemble d’images, procédez d’une des manières suivantes :
 
@@ -269,7 +269,7 @@ Vous pouvez effectuer diverses tâches de modification sur les ensembles d’ima
      >Si vous supprimez l’image utilisée par Experience Manager pour la miniature en la remplaçant par une autre image, la ressource originale s’affiche toujours.
    * Pour supprimer une ressource, sélectionnez-la et sélectionnez **[!UICONTROL Supprimer l’élément]**.
    * Pour appliquer un paramètre prédéfini, en haut à droite de la page, sélectionnez **[!UICONTROL Paramètre prédéfini]**, puis sélectionnez un paramètre prédéfini de visionneuse.
-   * Pour ajouter ou changer une miniature, sélectionnez l’icône de miniature située à droite de la ressource. Naviguez jusqu’à la nouvelle miniature ou ressource d’échantillon, sélectionnez-la, puis sélectionnez **[!UICONTROL Sélectionner]**.
+   * Pour ajouter ou modifier une miniature, sélectionnez l’icône de miniature située à droite de la ressource. Naviguez jusqu’à la nouvelle miniature ou ressource d’échantillon, sélectionnez-la, puis sélectionnez **[!UICONTROL Sélectionner]**.
    * Pour supprimer un ensemble d’images complet, accédez à cet ensemble, sélectionnez-le, puis sélectionnez **[!UICONTROL Supprimer]**.
 
    >[!NOTE]

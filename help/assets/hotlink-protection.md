@@ -22,17 +22,17 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: d74a0ca06e91959f1df22afe233214d51dd18eb0
 workflow-type: tm+mt
-source-wordcount: '206'
-ht-degree: 100%
+source-wordcount: '195'
+ht-degree: 46%
 ---
-# Activation de la protection de lien dynamique dans Dynamic Media {#activating-hotlink-protection-in-dynamic-media}
+# Configuration de la protection de lien dynamique dans Dynamic Media {#activating-hotlink-protection-in-dynamic-media}
 
-On parle de lien dynamique lorsqu’un site web tiers utilise du code HTML pour afficher une image de votre site web. Il utilise votre bande passante chaque fois que l’image est demandée, car le navigateur du visiteur y accède directement depuis votre serveur. La *protection* de lien dynamique est une méthode qui empêche d’autres sites web d’établir un lien direct vers des images ou du contenu CSS ou javascript figurant sur vos pages web. Ce type de protection contribue à réduire l’utilisation inutile de bande passante sous votre compte Dynamic Media.
+On parle de lien dynamique lorsqu’un site web tiers utilise le code HTML pour afficher une image de votre site web. La bande passante est consommée chaque fois que l’image est demandée, car le navigateur du visiteur y accède directement depuis votre serveur. La *protection* de lien dynamique est une méthode qui empêche d’autres sites web d’établir un lien direct vers des images ou du contenu CSS ou javascript figurant sur vos pages web. Cette configuration permet de réduire l’utilisation inutile de bande passante sous votre compte Dynamic Media.
 
 L’[assistance clientèle d’Experience Manager](https://experienceleague.adobe.com/fr?support-solution=Experience+Manager&lang=fr#support) peut configurer un filtre référent au niveau du réseau de diffusion de contenu (CDN) afin que le contenu Dynamic Media ne soit diffusé que sur des sites web figurant sur votre liste de sites web autorisés.
 
 >[!NOTE]
 >
->Cette fonctionnalité nécessite l’utilisation du réseau CDN prêt à l’emploi fourni avec Adobe Experience Manager Dynamic Media. Aucun autre réseau CDN personnalisé n’est pris en charge avec cette fonctionnalité. Pour activer la protection de lien dynamique, un membre de l’administration doit créer un ticket d’assistance clientèle Adobe afin de demander le changement de configuration pour votre compte Dynamic Media. L’activation de la protection de lien dynamique n’implique aucun frais supplémentaires.
+>Cette fonctionnalité nécessite l’utilisation du réseau CDN standard fourni avec Adobe Experience Manager Dynamic Media. Aucun autre réseau de diffusion de contenu (CDN) personnalisé n’est pris en charge avec cette fonctionnalité. Pour activer la protection de lien dynamique, un administrateur doit envoyer un ticket d’assistance clientèle Adobe pour demander la modification de la configuration de votre compte Dynamic Media. L’activation de la protection de lien dynamique n’entraîne aucun coût supplémentaire.

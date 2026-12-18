@@ -25,14 +25,14 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: d74a0ca06e91959f1df22afe233214d51dd18eb0
 workflow-type: tm+mt
-source-wordcount: '385'
-ht-degree: 91%
+source-wordcount: '387'
+ht-degree: 70%
 ---
-# Incorporation de la visionneuse de vidéos ou d’images Dynamic Media, ou de la visionneuse dimensionnelle dans une page web {#embedding-the-video-or-image-viewer-on-a-web-page}
+# Intégration de la visionneuse de vidéos ou d’Adobe Image Viewer Dynamic Media, ou de la visionneuse Dimensionnel dans une page web {#embedding-the-video-or-image-viewer-on-a-web-page}
 
-Utilisez la fonction **[!UICONTROL Code incorporé]** lorsque vous souhaitez lire une vidéo ou afficher une ressource incorporée dans une page web. Vous copiez le code intégré dans le presse-papiers pour pouvoir le coller dans vos pages web. La modification du code n’est pas autorisée dans la boîte de dialogue **[!UICONTROL Code intégré]**.
+Utilisez la fonction **[!UICONTROL Code incorporé]** lorsque vous souhaitez lire une vidéo ou afficher une ressource incorporée dans une page web. Vous copiez le code intégré dans le presse-papiers pour pouvoir le coller dans vos pages web. La modification du code n&#39;est pas autorisée dans la boîte de dialogue **[!UICONTROL Code incorporé]**.
 
 Vous devez incorporer les URL uniquement si vous *n’utilisez pas* Adobe Experience Manager comme outil de gestion de contenu web. Dans le cas contraire, [vous pouvez ajouter les ressources directement à votre page](adding-dynamic-media-assets-to-pages.md).
 
@@ -50,7 +50,7 @@ Consultez [Diffusion d’images optimisées pour un site réactif](responsive-si
 >
 >Voir [Publication de paramètres d’image prédéfinis](managing-image-presets.md#publishing-image-presets).
 
-**Pour incorporer la visionneuse de vidéos ou d’images ou la visionneuse dimensionnelle Dynamic Media dans une page Web :**
+**Pour incorporer la visionneuse de vidéos ou Adobe Image Viewer Dynamic Media, ou la visionneuse Dimensionnel dans une page web :**
 
 1. Accédez à la ressource vidéo ou d’image *publiée* dont vous souhaitez copier le code intégré.
 
@@ -62,14 +62,14 @@ Consultez [Diffusion d’images optimisées pour un site réactif](responsive-si
 
    Voir [Publication de paramètres d’image prédéfinis](managing-image-presets.md#publishing-image-presets).
 
-1. Dans le rail de gauche, sélectionnez le menu déroulant et sélectionnez ensuite **[!UICONTROL Visionneuses]**.
-1. Dans le rail de gauche, sélectionnez un nom de paramètre prédéfini de la visionneuse. Le paramètre de visionneuse prédéfini est appliqué à la ressource.
+1. Dans le volet de navigation de gauche, sélectionnez le menu déroulant et sélectionnez **[!UICONTROL Visionneuses]**.
+1. Dans le volet de navigation de gauche, sélectionnez un nom de paramètre prédéfini de visionneuse. Le paramètre de visionneuse prédéfini est appliqué à la ressource.
 1. Sélectionnez **[!UICONTROL Incorporer]**.
 1. Dans la boîte de dialogue **[!UICONTROL Code intégré]**, copiez l’ensemble du code dans le Presse-papiers, puis sélectionnez **[!UICONTROL Fermer]**.
 1. Collez le code intégré dans vos pages web.
 
-## Utilisation de HTTP/2 pour diffuser vos ressources Dynamic Media {#using-http-to-deliver-your-dynamic-media-assets}
+## Utilisation du HTTP/2 pour diffuser votre Assets Dynamic Media {#using-http-to-deliver-your-dynamic-media-assets}
 
-HTTP/2 est le nouveau protocole Web mis à jour qui améliore la communication entre les navigateurs et les serveurs. Il permet un transfert plus rapide des informations et réduit la puissance de traitement nécessaire. Les ressources Dynamic Media peuvent désormais être diffusées sur HTTP/2, un protocole qui garantit de meilleurs temps de réponse et de chargement.
+HTTP/2 est le nouveau protocole Web mis à jour qui améliore la communication entre les navigateurs et les serveurs. Il permet un transfert plus rapide des informations et réduit la puissance de traitement nécessaire. La diffusion de Dynamic Media Assets peut désormais s’effectuer via HTTP/2, ce qui offre de meilleurs temps de réponse et de chargement.
 
 Voir [Diffusion du contenu sur HTTP2](http2.md) pour tout savoir sur l’utilisation du protocole HTTP/2 avec votre compte Dynamic Media.
